@@ -262,6 +262,14 @@ document.addEventListener("DOMContentLoaded", () => {
 
             const params = new URLSearchParams(window.location.search);
             pendingLessonId = params.get("lesson");
+            const shouldOpenLogin = params.get("auth") === "login";
+            if (shouldOpenLogin) {
+                params.delete("auth");
+                const cleanUrl = new URL(window.location.href);
+                cleanUrl.searchParams.delete("auth");
+                window.history.replaceState({}, "", cleanUrl);
+                openAuthModal("login");
+            }
 
             const sessionResponse = await fetch("/api/me", {
                 credentials: "same-origin"
