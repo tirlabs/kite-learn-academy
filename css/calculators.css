@@ -148,3 +148,50 @@
   .kl-calculator-layout > form.kl-calculator-input-card,
   .kl-calculator-layout > .kl-result-card{padding:22px}
 }
+
+
+/* Calculator directory typography aligned with the About page */
+body .kl-tools-hero {
+  background: #f4f8ff;
+  border-color: #dce8fb;
+  border-radius: 20px;
+}
+body .kl-tools-hero h1 {
+  font-family: inherit;
+  font-size: clamp(32px, 4.4vw, 44px);
+  line-height: 1.1;
+  font-weight: 900;
+  letter-spacing: -.04em;
+}
+body .kl-tools-hero p,
+body .kl-calculator-intro { font-size: 16px; line-height: 1.7; }
+body .kl-tool-category-heading h2,
+body .kl-calculator-card h2 { font-size: 21px; font-weight: 850; }
+body .kl-tool-card,
+body .kl-calculator-card,
+body .kl-explain-card {
+  border-color: #e5e7eb;
+  border-radius: 16px;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, .025);
+}
+body .kl-tool-card-body strong { font-size: 15px; font-weight: 800; }
+body .kl-tool-card-body > span { font-size: 14px; line-height: 1.6; }
+body .kl-explain-card p,
+body .kl-faq p { font-size: 14px; line-height: 1.65; }
+
+/* Learn landing page: retain its structure and bring its type scale into line. */
+body .kl-learn-hero { background: #f4f8ff; border-color: #dce8fb; }
+body .kl-learn-hero h1 {
+  font-family: inherit;
+  font-size: clamp(32px, 4.4vw, 44px);
+  line-height: 1.1;
+  font-weight: 900;
+  letter-spacing: -.04em;
+}
+body .kl-learn-hero p { font-size: 16px; line-height: 1.7; }
+body .kl-module-head h2 { font-size: 21px; font-weight: 850; }
+body .kl-module-head p { font-size: 15px; line-height: 1.65; }
+body .kl-lesson-link { font-size: 14px; line-height: 1.5; }
+body .kl-learn-principle { background: #f4f8ff; border-color: #dce8fb; }
+body .kl-learn-principle h2 { font-size: 19px; font-weight: 850; }
+body .kl-learn-principle p { font-size: 15px; line-height: 1.7; }
