@@ -43,7 +43,8 @@
         "A building where people work.",
         "A business that must be owned by the government."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "A technology business registered as a company has its own legal identity."
     },
     {
       "type": "quiz",
@@ -54,7 +55,8 @@
         "A company limited by shares.",
         "A company registered under company law."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "A person can run a small business without creating a company."
     },
     {
       "type": "quiz",
@@ -65,7 +67,8 @@
         "The company does not need to follow laws.",
         "The company cannot sign contracts."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "You want the business to have a formal identity of its own, separate from the people who own it."
     },
     {
       "type": "quiz",
@@ -76,7 +79,8 @@
         "An ownership interest represented by those shares.",
         "A guaranteed dividend."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "When you buy shares, you buy an ownership interest in the company."
     },
     {
       "type": "quiz",
@@ -87,7 +91,8 @@
         "A business may operate as a sole proprietorship, partnership, LLP or company.",
         "A company has no responsibilities of its own."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "It may be a sole proprietorship , run by one owner; a partnership , run by two or more partners; a Limited Liability Partnership (LLP) ; or a company."
     }
   ],
   "previousLesson": "data/lessons/lesson_6.json",

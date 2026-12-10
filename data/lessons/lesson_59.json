@@ -47,7 +47,8 @@
         "Value With Average Profit.",
         "Volume Without Any Price."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Volume Weighted Average Price (VWAP) is an indicator that shows the average price at which a stock has traded during the current trading session, while giving more weight to prices where more shares were traded."
     },
     {
       "type": "quiz",
@@ -58,7 +59,8 @@
         "Only the highest and lowest prices.",
         "Only the number of shareholders."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Volume Weighted Average Price (VWAP) is an indicator that shows the average price at which a stock has traded during the current trading session, while giving more weight to prices where more shares were traded."
     },
     {
       "type": "quiz",
@@ -69,7 +71,8 @@
         "VWAP gives greater weight to trades involving more shares.",
         "Because it ignores all smaller trades."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "VWAP follows a similar idea by giving more importance to trades involving higher volume."
     },
     {
       "type": "quiz",
@@ -80,7 +83,8 @@
         "The stock has reached its 52-week low.",
         "It is trading below its volume-weighted average for the session."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "Volume Weighted Average Price (VWAP) is an indicator that shows the average price at which a stock has traded during the current trading session, while giving more weight to prices where more shares were traded."
     },
     {
       "type": "quiz",
@@ -91,7 +95,8 @@
         "It is calculated only once in a company's lifetime.",
         "It guarantees the closing price."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "VWAP is mainly used for intraday analysis because it typically starts calculating again from the beginning of each trading session."
     }
   ],
   "previousLesson": "l58",

@@ -3,7 +3,7 @@
   "title": "Systematic Investment Plan (SIP)",
   "module": " Module 9 - Advanced Investing & Your Journey",
   "order": "Page 94 of 100",
-  "readingTime": 4,
+  "readingTime": 5,
   "difficulty": "Level: Beginner",
   "blocks": [
     {
@@ -39,6 +39,18 @@
       "value": "An SIP does not guarantee profit or protect you from market falls. Regular investing cannot turn an unsuitable fund into a suitable one. Do not continue an amount that creates financial stress simply to maintain a schedule."
     },
     {
+      "type": "p",
+      "value": "When you set up an SIP, you normally choose the mutual fund scheme and plan, amount, frequency, instalment date and payment mandate. The mandate authorises recurring collection from your bank account up to the permitted amount and under its terms. Read the mandate details and confirm it through your bank's authorised process. A mandate is permission for scheduled payments; it does not guarantee that every instalment will be successfully collected."
+    },
+    {
+      "type": "p",
+      "value": "After the first instalment, check whether the mandate is active and whether each instalment is processed. A missed instalment may occur because of insufficient balance, a mandate issue, bank or platform problems, or a non-business day. Check the fund house or platform's status and the scheme's rules. Pausing, modifying or cancelling an SIP and cancelling a bank mandate may be separate steps; follow the instructions for both where required."
+    },
+    {
+      "type": "warning",
+      "value": "Do not assume an SIP is a fixed deposit or a guaranteed return. Keep enough money in the linked bank account on the scheduled date, monitor instalment confirmations and make sure the amount remains affordable. You can stop future instalments according to the applicable process; stopping an SIP does not automatically redeem units already purchased."
+    },
+    {
       "type": "quiz",
       "question": "What is an SIP?",
       "choices": [
@@ -47,7 +59,8 @@
         "A guaranteed-return deposit",
         "A tax on shares"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "A Systematic Investment Plan (SIP) is a method of investing a fixed amount at regular intervals, often monthly, into a mutual fund."
     },
     {
       "type": "quiz",
@@ -58,7 +71,8 @@
         "Exactly the same number every time",
         "No units"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "When NAV is lower, the same amount generally buys more units."
     },
     {
       "type": "quiz",
@@ -69,7 +83,8 @@
         "Guaranteeing every purchase is profitable",
         "Selling all units at one price"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "This is commonly called rupee-cost averaging."
     },
     {
       "type": "quiz",
@@ -80,7 +95,8 @@
         "Yes, if the amount is fixed",
         "Only for equity funds"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "An SIP does not guarantee profit or protect you from market falls."
     },
     {
       "type": "quiz",
@@ -91,7 +107,8 @@
         "A friend's contribution",
         "The latest market rumour"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "When you set up an SIP, you normally choose the mutual fund scheme and plan, amount, frequency, instalment date and payment mandate."
     }
   ],
   "previousLesson": "l93",

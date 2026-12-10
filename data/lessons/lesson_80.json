@@ -11,6 +11,29 @@
       "value": "Listed companies publish financial results at regular intervals during the year. <strong>Quarterly Results</strong> provide an update on a company's financial performance for a three-month period. They help investors follow changes in revenue, expenses, profit and other important measures without waiting for the annual report."
     },
     {
+      "type": "diagram",
+      "layout": "visual-grid",
+      "title": "Compare quarterly results across periods",
+      "records": [
+        {
+          "title": "Quarter 1",
+          "question": "Revenue ₹100 crore · Profit ₹10 crore",
+          "description": "Revenue ₹100 crore · Profit ₹10 crore"
+        },
+        {
+          "title": "Quarter 2",
+          "question": "Revenue ₹115 crore · Profit ₹12 crore",
+          "description": "Revenue ₹115 crore · Profit ₹12 crore"
+        },
+        {
+          "title": "Quarter 3",
+          "question": "Revenue ₹108 crore · Profit ₹9 crore",
+          "description": "Revenue ₹108 crore · Profit ₹9 crore"
+        }
+      ],
+      "caption": "Fictional figures. Compare periods consistently and consider seasonality and one-off items."
+    },
+    {
       "type": "story",
       "value": "<strong>Imagine This:</strong> A student receives progress reports several times during the school year instead of waiting until the final exam. Each report helps the student and parents understand how things are going and where improvement may be needed. Quarterly results give investors a similar periodic update about a company."
     },
@@ -47,7 +70,8 @@
         "Only the daily share price.",
         "The number of employees in each office."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Quarterly Results provide an update on a company's financial performance for a three-month period."
     },
     {
       "type": "quiz",
@@ -58,7 +82,8 @@
         "Comparing a quarter with the same quarter one year earlier.",
         "Comparing the share price with its 52-week high."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "A year-on-year (YoY) comparison compares a period with the same period one year earlier."
     },
     {
       "type": "quiz",
@@ -69,7 +94,8 @@
         "20.0%",
         "50.0%"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "For example: A company reports revenue of ₹500 crore in the latest quarter compared with ₹450 crore in the same quarter last year."
     },
     {
       "type": "quiz",
@@ -80,7 +106,8 @@
         "It is never useful.",
         "Seasonality and other short-term factors can affect one quarter compared with the previous one."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "A quarter-on-quarter (QoQ) comparison compares it with the immediately previous quarter."
     },
     {
       "type": "quiz",
@@ -91,7 +118,8 @@
         "Assume revenue growth guarantees profit growth.",
         "Ignore notes and management explanations."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Look at several periods and understand the reasons behind changes."
     }
   ],
   "previousLesson": "l79",

@@ -3,7 +3,7 @@
   "title": "What is an IPO?",
   "module": " Module 9 - Advanced Investing & Your Journey",
   "order": "Page 91 of 100",
-  "readingTime": 4,
+  "readingTime": 6,
   "difficulty": "Level: Intermediate",
   "blocks": [
     {
@@ -39,6 +39,26 @@
       "value": "Do not apply only because an IPO is heavily discussed or expected to list at a premium. The share price can list below the issue price and can fall further. An IPO application is an investment decision, not a guaranteed short-term opportunity."
     },
     {
+      "type": "p",
+      "value": "<strong>How an individual investor typically applies:</strong> First read the company's offer document and check the issue dates, price band, lot size, minimum application amount, risk factors and use of proceeds. Confirm that the application is in your own name and uses your own PAN, Demat details and eligible bank or UPI arrangement. Submit the bid through an authorised bank or registered intermediary using the currently permitted ASBA process."
+    },
+    {
+      "type": "p",
+      "value": "With UPI-based ASBA, submitting the bid is not the final payment step. A mandate request is sent to the UPI app linked to the bank account. Check that the request matches your IPO application and amount, then approve it using your UPI PIN. The application amount is blocked in the bank account; it is not normally debited at the time the block is created. If shares are allotted, the amount due is debited. Any unutilised amount is unblocked after the allotment process."
+    },
+    {
+      "type": "example",
+      "value": "<strong>Application outcome:</strong> You apply for shares worth ₹15,000 and approve the UPI mandate. If you receive no allotment, the blocked amount is released. If you receive a partial allotment, only the amount due for the allotted shares is debited and the balance is released. Check the application and mandate status rather than relying only on an SMS."
+    },
+    {
+      "type": "p",
+      "value": "After the issue closes, check the allotment status through the registrar or exchange information. If allotted, shares are credited to the Demat account and become tradable after listing, subject to the exchange's listing process. If the mandate remains blocked after the stated process or the application status is unclear, contact the bank, broker or registrar through official channels."
+    },
+    {
+      "type": "warning",
+      "value": "Never approve a UPI collect request or mandate that you did not initiate or whose amount, issuer or details do not match your application. IPO allotment is not guaranteed. Do not apply solely because you expect a listing gain."
+    },
+    {
       "type": "quiz",
       "question": "What is an IPO?",
       "choices": [
@@ -47,7 +67,8 @@
         "A stock exchange closing",
         "A mutual fund buying shares"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "An Initial Public Offering (IPO) is the process through which a company offers its shares to public investors for the first time and seeks to list those shares on a stock exchange."
     },
     {
       "type": "quiz",
@@ -58,7 +79,8 @@
         "The broker",
         "All existing shareholders"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "In a fresh issue, the company creates and sells new shares and receives the proceeds."
     },
     {
       "type": "quiz",
@@ -69,7 +91,8 @@
         "SEBI",
         "Every IPO applicant"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "In an OFS, existing shareholders sell some of their shares and receive the proceeds; the company does not receive that portion of the money."
     },
     {
       "type": "quiz",
@@ -80,7 +103,8 @@
         "A stock price alert",
         "A broker advertisement"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Before an IPO, the company publishes offer documents containing information about its business, financial statements, promoters, risks, litigation, use of proceeds and the proposed offer."
     },
     {
       "type": "quiz",
@@ -91,7 +115,8 @@
         "Allotment and listing gains are not guaranteed",
         "The share cannot list below issue price"
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "Applying does not guarantee allotment, and listing does not guarantee that the market price will be higher than the issue price."
     }
   ],
   "previousLesson": "l90",

@@ -11,6 +11,19 @@
       "value": "A <strong>Bar Chart</strong> gives more price information than a basic line chart. Each bar represents one selected trading period and shows four prices: Open, High, Low and Close. These four values are often shortened to <strong>OHLC</strong>."
     },
     {
+      "type": "diagram",
+      "layout": "plot",
+      "title": "An OHLC bar: four prices in one period",
+      "plotType": "OHLC",
+      "values": [
+        100,
+        108,
+        98,
+        105
+      ],
+      "caption": "Fictional prices. Open, high, low and close are shown for one selected period."
+    },
+    {
       "type": "story",
       "value": "<strong>Imagine This:</strong> Instead of knowing only your final exam score, imagine your teacher also records your first practice score, your highest score, your lowest score and your final score. You would get a fuller picture of how your performance changed. An OHLC bar gives a similar summary of a stock's trading period."
     },
@@ -43,7 +56,8 @@
         "Only trading volume.",
         "Company revenue, profit, assets and debt."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Remember the layout: the vertical bar shows the High and Low, the left tick shows the Open, and the right tick shows the Close."
     },
     {
       "type": "quiz",
@@ -54,7 +68,8 @@
         "The range from the Low to the High.",
         "The number of shares traded."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "The vertical part of the bar stretches from the period's Low to its High."
     },
     {
       "type": "quiz",
@@ -65,7 +80,8 @@
         "At the top of the bar only.",
         "At the bottom of the chart."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Remember the layout: the vertical bar shows the High and Low, the left tick shows the Open, and the right tick shows the Close."
     },
     {
       "type": "quiz",
@@ -76,7 +92,8 @@
         "₹105 to ₹108 only.",
         "₹98 to ₹108."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "The vertical part of the bar stretches from the period's Low to its High."
     },
     {
       "type": "quiz",
@@ -87,7 +104,8 @@
         "One company result announcement.",
         "One calendar year in every chart."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "A bar can represent a minute, an hour, a day, a week or another timeframe selected on the chart."
     }
   ],
   "previousLesson": "l43",

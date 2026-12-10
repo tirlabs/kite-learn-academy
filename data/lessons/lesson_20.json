@@ -35,6 +35,34 @@
       "value": "You now have the basic picture of how the Indian stock market works. In the next module, you will learn how to prepare before buying your first share. Take your time, understand each step and never invest in something you do not understand."
     },
     {
+      "type": "diagram",
+      "layout": "ecosystem",
+      "title": "How the stock market connects its participants",
+      "center": {
+        "title": "Stock exchange",
+        "description": "Matches compatible buy and sell orders"
+      },
+      "nodes": [
+        {
+          "title": "Investor",
+          "description": "Decides to buy or sell shares"
+        },
+        {
+          "title": "Stock broker",
+          "description": "Carries the investor’s order to the exchange"
+        },
+        {
+          "title": "Clearing corporation",
+          "description": "Coordinates the obligations after a trade"
+        },
+        {
+          "title": "Depository",
+          "description": "Maintains electronic records of securities"
+        }
+      ],
+      "caption": "The broker connects the investor to the exchange. Clearing and depository systems support completion and recording of the trade. This is a simplified view of the market infrastructure."
+    },
+    {
       "type": "quiz",
       "question": "Why might a company issue shares?",
       "choices": [
@@ -43,7 +71,8 @@
         "To store investors' money in Demat accounts.",
         "To regulate the stock exchange."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "The company runs its business and may issue shares to raise money."
     },
     {
       "type": "quiz",
@@ -54,7 +83,8 @@
         "Savings account only",
         "Depository account"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "You use your broker's app and Trading Account to place the order."
     },
     {
       "type": "quiz",
@@ -65,7 +95,8 @@
         "SEBI",
         "A stock broker"
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "SEBI is the regulator that sets and enforces rules for India's securities market."
     },
     {
       "type": "quiz",
@@ -76,7 +107,8 @@
         "The buyer automatically becomes the company manager.",
         "The share price is guaranteed to rise."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "If it matches with a seller's order, the trade is executed."
     },
     {
       "type": "quiz",
@@ -87,7 +119,8 @@
         "SEBI buys the share → company delivers cash → broker stores it",
         "NIFTY 50 → bank account → company CEO"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "You use your broker's app and Trading Account to place the order."
     }
   ],
   "previousLesson": "l19",

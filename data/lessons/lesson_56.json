@@ -47,7 +47,8 @@
         "EMA uses only the highest price.",
         "EMA works only on weekly charts."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "The Exponential Moving Average (EMA) is a type of Moving Average that gives more weight to recent prices."
     },
     {
       "type": "quiz",
@@ -58,7 +59,8 @@
         "It always uses a shorter period.",
         "It predicts tomorrow's closing price."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Because recent prices have greater influence on its calculation, an EMA generally reacts more quickly to new price changes than a Simple Moving Average (SMA) using the same period."
     },
     {
       "type": "quiz",
@@ -69,7 +71,8 @@
         "The EMA.",
         "Neither can use closing prices."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "If a stock suddenly rises, the 20-day EMA will generally respond more quickly than the 20-day SMA because the latest prices have more influence on the EMA."
     },
     {
       "type": "quiz",
@@ -80,7 +83,8 @@
         "It guarantees a correct trend signal.",
         "It can give misleading signals when prices move sideways or change frequently."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "It can react faster than an SMA, but it can also produce misleading signals when prices move sideways or change direction frequently."
     },
     {
       "type": "quiz",
@@ -91,7 +95,8 @@
         "EMA is the same calculation as an equal-weight SMA.",
         "EMA measures company revenue."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "The key idea is: EMA is a historical-price indicator and does not guarantee future movement.. Review the lesson section above to see how this applies."
     }
   ],
   "previousLesson": "l55",

@@ -12,6 +12,7 @@ const SUPPORTED_BLOCK_TYPES = new Set([
     "example",
     "warning",
     "fact",
+    "diagram",
     "quiz"
 ]);
 
@@ -201,6 +202,48 @@ function validateLessonShape(lesson, fileName) {
             quizCount += 1;
             stats.totalQuizzes += 1;
             validateQuizBlock(block, blockLabel);
+        } else if (block.type === "diagram") {
+            if (!String(block.title || "").trim()) {
+                addError(`${blockLabel}: diagram must have a title`);
+            }
+            const layout = block.layout || "flow";
+            const diagramItems = layout === "flow" ? block.steps
+                : layout === "timeline" ? block.milestones
+                : layout === "comparison" ? block.records
+                : layout === "ecosystem" ? [...(block.nodes || []), block.center]
+                : layout === "branches" ? [block.start, ...(block.branches || []), block.finish]
+                : layout === "decision" ? [block.start, ...(block.options || []), ...(block.finish || [])]
+                : layout === "application-form" ? block.fields
+                : layout === "dashboard" ? block.sections
+                : layout === "search-results" ? block.results
+                : layout === "order-ticket" ? block.tickets
+                : layout === "mode-comparison" ? block.modes
+                : layout === "visual-grid" ? block.records
+                : layout === "allocation" ? block.records
+                : layout === "atr-explainer" ? block.records
+                : layout === "portfolio-overlap" ? (Array.isArray(block.holdings) && block.holdings.length >= 2 ? block.holdings.map(item => ({title:item.title,description:item.description})) : null)
+                : layout === "plot" ? (Array.isArray(block.values) && block.values.length >= 2 ? block.values.map((v,i)=>({title:`point ${i+1}`,description:String(v)})) : null)
+                : layout === "risk-reward" ? (Number.isFinite(Number(block.entry)) && Number.isFinite(Number(block.stop)) && Number.isFinite(Number(block.target)) && Number(block.stop) < Number(block.entry) && Number(block.target) > Number(block.entry) ? [{title:"Entry",description:String(block.entry)},{title:"Stop-loss",description:String(block.stop)},{title:"Target",description:String(block.target)}] : null)
+                : layout === "price-volume" ? (Array.isArray(block.prices) && Array.isArray(block.volumes) && block.prices.length >= 2 && block.prices.length === block.volumes.length && block.prices.every(v => Number.isFinite(Number(v))) && block.volumes.every(v => Number.isFinite(Number(v)) && Number(v) >= 0) ? block.prices.map((v,i)=>({title:`period ${i+1}`,description:`price ${v}, volume ${block.volumes[i]}`})) : null)
+                : null;
+            if (!diagramItems || diagramItems.length < 2) {
+                addError(`${blockLabel}: diagram layout "${layout}" must contain at least two items`);
+            } else {
+                diagramItems.forEach((item, itemIndex) => {
+                    if (!isPlainObject(item) || !String(item.title || "").trim() || !String(item.description || "").trim()) {
+                        addError(`${blockLabel}: diagram item ${itemIndex + 1} must have a title and description`);
+                    }
+                });
+                if (layout === "allocation") {
+                    const total = (block.records || []).reduce((sum, item) => sum + Number(item.percentage || 0), 0);
+                    if (total !== 100) addError(`${blockLabel}: allocation percentages must total 100 (currently ${total})`);
+                    (block.records || []).forEach((item, itemIndex) => {
+                        if (!Number.isFinite(Number(item.percentage)) || Number(item.percentage) <= 0 || Number(item.percentage) > 100 || !String(item.amount || "").trim()) {
+                            addError(`${blockLabel}: allocation item ${itemIndex + 1} must have a percentage from 1 to 100 and an amount`);
+                        }
+                    });
+                }
+            }
         } else if (!("value" in block) || String(block.value).trim() === "") {
             addWarning(`${blockLabel}: "${block.type}" block has an empty value`);
         }
@@ -266,6 +309,10 @@ function validateQuizBlock(block, blockLabel) {
 
     if (block.correctAnswer < 0 || block.correctAnswer >= block.choices.length) {
         addError(`${blockLabel}: correctAnswer index ${block.correctAnswer} is outside available choices`);
+    }
+
+    if (typeof block.explanation !== "string" || block.explanation.trim() === "") {
+        addError(`${blockLabel}: quiz explanation is missing`);
     }
 }
 

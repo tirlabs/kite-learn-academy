@@ -11,6 +11,83 @@
       "value": "You have now learned the basic parts of a stock chart: its axes, line and bar charts, candlesticks, OHLC values, timeframes and a few common candle patterns. The next step is to bring these ideas together and read a chart in a simple, organised way."
     },
     {
+      "type": "diagram",
+      "layout": "plot",
+      "title": "Putting chart elements together",
+      "plotType": "Candlesticks and volume",
+      "caption": "Fictional daily candles and aligned trading volume. Green candles closed above Open; red candles closed below Open. Volume bars show shares traded, not the direction of price.",
+      "candles": [
+        {
+          "open": 99,
+          "high": 102,
+          "low": 98,
+          "close": 100
+        },
+        {
+          "open": 100,
+          "high": 106,
+          "low": 99,
+          "close": 104
+        },
+        {
+          "open": 104,
+          "high": 105,
+          "low": 100,
+          "close": 102
+        },
+        {
+          "open": 102,
+          "high": 110,
+          "low": 101,
+          "close": 108
+        },
+        {
+          "open": 108,
+          "high": 109,
+          "low": 104,
+          "close": 106
+        },
+        {
+          "open": 106,
+          "high": 113,
+          "low": 105,
+          "close": 111
+        },
+        {
+          "open": 112,
+          "high": 113,
+          "low": 107,
+          "close": 109
+        },
+        {
+          "open": 109,
+          "high": 117,
+          "low": 108,
+          "close": 115
+        }
+      ],
+      "volumes": [
+        34,
+        48,
+        29,
+        72,
+        43,
+        88,
+        40,
+        76
+      ],
+      "values": [
+        100,
+        104,
+        102,
+        108,
+        106,
+        111,
+        109,
+        115
+      ]
+    },
+    {
       "type": "story",
       "value": "<strong>Imagine This:</strong> Learning to read is a gradual process. First you recognise letters, then words, and then sentences. You do not need to understand every book immediately. In the same way, you can begin reading a stock chart by identifying a few basic details before looking for more advanced patterns."
     },
@@ -51,7 +128,8 @@
         "A pattern you saw on social media.",
         "The price you hope the stock will reach."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Being able to read a chart clearly is a useful first step; you do not need to master every pattern or indicator."
     },
     {
       "type": "quiz",
@@ -62,7 +140,8 @@
         "By observing a sequence of prices over the selected period.",
         "By checking the company's logo."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "Step 2 — Observe the broad direction."
     },
     {
       "type": "quiz",
@@ -73,7 +152,8 @@
         "The company's annual profit.",
         "The stock's future target price."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Look at the wicks to see the High and Low reached."
     },
     {
       "type": "quiz",
@@ -84,7 +164,8 @@
         "Every investor has made a profit.",
         "The price generally moved higher during the period shown."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "Let's put it together: Suppose a daily chart shows a stock moving from around ₹100 to ₹115 over several weeks."
     },
     {
       "type": "quiz",
@@ -95,7 +176,8 @@
         "Investment decisions also require understanding the business, valuation, goals and risks.",
         "A stock chart shows the company's entire financial position."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "Before investing, also consider the company's business, financial health, valuation, your goals and the risk you can afford to take."
     }
   ],
   "previousLesson": "l49",

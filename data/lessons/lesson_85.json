@@ -51,7 +51,8 @@
         "Increase the share price",
         "Avoid all market risk"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "A stop loss is a predefined price level at which a trader plans to exit a position if the market moves against them."
     },
     {
       "type": "quiz",
@@ -62,7 +63,8 @@
         "₹600",
         "₹900"
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "If you buy 20 shares at ₹500 and plan to exit at ₹470, the planned loss is ₹30 × 20 = ₹600, before charges."
     },
     {
       "type": "quiz",
@@ -73,7 +75,8 @@
         "The order becomes a dividend",
         "The share is automatically delisted"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "With a stop-market order, reaching the trigger generally sends a market order to sell; execution is prioritised, but the price is not guaranteed."
     },
     {
       "type": "quiz",
@@ -84,7 +87,8 @@
         "It guarantees a profit",
         "It cannot have a trigger price"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "It gives you control over the minimum acceptable sale price, but the order may remain unfilled if the market moves below that limit."
     },
     {
       "type": "quiz",
@@ -95,7 +99,8 @@
         "Traders cannot use stop orders",
         "Long-term investors never review holdings"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "These are different approaches; a tight trading stop is not automatically suitable for every long-term holding."
     }
   ],
   "previousLesson": "l84",

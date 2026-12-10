@@ -51,7 +51,8 @@
         "A guarantee of a future price.",
         "A type of stock exchange order."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Traders study them as possible clues about buying and selling behaviour."
     },
     {
       "type": "quiz",
@@ -62,7 +63,8 @@
         "Open and Close prices that are very close to each other.",
         "A candle that represents one full year."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "A Doji forms when the Open and Close are very close to each other."
     },
     {
       "type": "quiz",
@@ -73,7 +75,8 @@
         "Two candles with identical bodies.",
         "A candle with no opening price."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "A Hammer has a small body near the top of the candle and a relatively long lower wick."
     },
     {
       "type": "quiz",
@@ -84,7 +87,8 @@
         "A Doji followed by another Doji.",
         "A smaller bearish candle followed by a larger bullish candle whose body covers the previous body."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "A Bullish Engulfing pattern generally consists of a smaller bearish candle followed by a larger bullish candle whose body covers the previous candle's body."
     },
     {
       "type": "quiz",
@@ -95,7 +99,8 @@
         "Without considering the wider chart.",
         "As a replacement for understanding investment risk."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Candlestick patterns are similar: they can offer clues, but they need context."
     }
   ],
   "previousLesson": "l48",

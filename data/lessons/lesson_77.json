@@ -47,7 +47,8 @@
         "The number of products sold.",
         "The stock's future price."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "A company's Shareholding Pattern shows how its shares are distributed among different categories of shareholders."
     },
     {
       "type": "quiz",
@@ -58,7 +59,8 @@
         "Promoter and promoter group holdings.",
         "Only company expenses."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "The disclosure commonly separates promoter and promoter group holdings from public shareholding."
     },
     {
       "type": "quiz",
@@ -69,7 +71,8 @@
         "The dividend distribution for the year.",
         "The percentage of shares traded each day."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "It helps investors understand who owns the company and how ownership is divided between promoters, institutional investors, retail and other public shareholders, and other categories where applicable."
     },
     {
       "type": "quiz",
@@ -80,7 +83,8 @@
         "The annual report was printed.",
         "Investors traded shares, or the company issued shares or completed a corporate action."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "A change can happen because shareholders buy or sell shares, the company issues new shares, or other corporate actions alter the share count."
     },
     {
       "type": "quiz",
@@ -91,7 +95,8 @@
         "Yes, it guarantees dividend payments.",
         "No, because institutional holdings are not disclosed."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Institutional ownership can show that professional investors have taken positions in a company, but it does not guarantee that the company is a good investment."
     }
   ],
   "previousLesson": "l76",

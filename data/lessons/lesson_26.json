@@ -27,6 +27,26 @@
       "value": "<strong>For example:</strong> A share is trading around ₹1,020. You place a Limit Buy Order at ₹1,000. Your order can be matched if a seller is willing to sell at ₹1,000 or less. If sellers continue asking for more than ₹1,000, your order may remain open."
     },
     {
+      "type": "diagram",
+      "layout": "order-ticket",
+      "title": "The same order with two different order types",
+      "tickets": [
+        {
+          "title": "Market buy",
+          "description": "Quantity: 10 shares",
+          "detail": "No limit price entered",
+          "outcome": "The order seeks execution at the best available prices. The final execution price may differ from the last traded price."
+        },
+        {
+          "title": "Limit buy",
+          "description": "Quantity: 10 shares",
+          "detail": "Limit price: ₹1,000",
+          "outcome": "The order can execute at ₹1,000 or lower, but may remain pending if sellers are not available at that price."
+        }
+      ],
+      "caption": "Fictional order-entry illustration. Order fields and available options vary by broker and exchange. This is an explanation, not a recommendation to place either order."
+    },
+    {
       "type": "p",
       "value": "Limit Orders are useful when price control matters more than immediate execution. But setting a limit does not mean the trade will happen. You must still check the order status and decide what to do if the order remains open."
     },
@@ -43,7 +63,8 @@
         "Buy at any available price immediately.",
         "Avoid all investment risk."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "A Limit Order lets you set the price at which you are willing to buy or sell a share."
     },
     {
       "type": "quiz",
@@ -54,7 +75,8 @@
         "The maximum price you are willing to pay.",
         "The highest price ever reached by the share."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "When you place a Limit Buy Order , you set the highest price you are willing to pay."
     },
     {
       "type": "quiz",
@@ -65,7 +87,8 @@
         "The previous day's closing price.",
         "The company's original issue price."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "When you place a Limit Sell Order , you set the lowest price you are willing to accept."
     },
     {
       "type": "quiz",
@@ -76,7 +99,8 @@
         "You receive a guaranteed profit.",
         "The order may remain open, expire or be cancelled."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "But setting a limit does not mean the trade will happen."
     },
     {
       "type": "quiz",
@@ -87,7 +111,8 @@
         "A Market Order guarantees an exact price.",
         "There is no difference."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Limit Orders are useful when price control matters more than immediate execution."
     }
   ],
   "previousLesson": "l25",

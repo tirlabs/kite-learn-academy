@@ -11,6 +11,27 @@
       "value": "<strong>Support</strong> is a price area where a stock has previously found buying interest. When the price moves down towards this area, buyers may become more willing to buy, which can slow the decline or lead to a bounce. Support is a way of describing a possible area of demand on a chart."
     },
     {
+      "type": "diagram",
+      "layout": "plot",
+      "title": "Support is an area, not a guaranteed floor",
+      "plotType": "Support zone",
+      "values": [
+        530,
+        520,
+        505,
+        519,
+        532,
+        520,
+        502,
+        518,
+        529,
+        521,
+        505,
+        527
+      ],
+      "caption": "Fictional price path. The shaded area represents a possible support zone, not a guaranteed reversal."
+    },
+    {
       "type": "story",
       "value": "<strong>Imagine This:</strong> Drop a basketball onto the floor. The floor stops it from falling further and the ball bounces back. A support area can look similar on a stock chart: the price reaches an area where buying interest has appeared before. Unlike a floor, however, support is not a physical barrier."
     },
@@ -47,7 +68,8 @@
         "The highest price a stock has ever reached.",
         "The amount of money a broker holds."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Support is a price area where a stock has previously found buying interest."
     },
     {
       "type": "quiz",
@@ -58,7 +80,8 @@
         "Buying interest may increase around that area.",
         "All sellers are prevented from placing orders."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "These decisions can increase buying interest around that area."
     },
     {
       "type": "quiz",
@@ -69,7 +92,8 @@
         "Its market capitalization.",
         "Its annual profit."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "For example: Suppose a stock falls towards ₹500 on three different occasions and then moves higher each time."
     },
     {
       "type": "quiz",
@@ -80,7 +104,8 @@
         "The stock exchange publishes a fixed support price.",
         "Buying and selling activity can cause the price to react around an area."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "Support is usually better understood as a zone rather than one exact number."
     },
     {
       "type": "quiz",
@@ -91,7 +116,8 @@
         "The company has stopped trading forever.",
         "The price cannot move any lower."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "If the price moves below a support area, the earlier buying interest may not be strong enough to hold it."
     }
   ],
   "previousLesson": "l51",

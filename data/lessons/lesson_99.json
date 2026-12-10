@@ -127,7 +127,8 @@
         "React to every headline",
         "Ignore valuation"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Putting the rules together: Before buying a share, explain the business, check its financial health and valuation, decide how much to invest, identify the risks and record what would make you review the decision."
     },
     {
       "type": "quiz",
@@ -138,7 +139,8 @@
         "It ensures every holding rises",
         "It removes the need for research"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Diversification reduces some risks but cannot prevent every loss."
     },
     {
       "type": "quiz",
@@ -149,7 +151,8 @@
         "Setting a position limit",
         "Checking cash flow"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Do not buy only because a price is rising or other people appear to be making money."
     },
     {
       "type": "quiz",
@@ -160,7 +163,8 @@
         "Buy more automatically",
         "Assume the price must recover"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "When prices fall, review the facts and your original reason for investing before deciding what to do."
     },
     {
       "type": "quiz",
@@ -171,7 +175,8 @@
         "To replace financial statements",
         "To predict daily prices"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "To make them easier to use, they are grouped into four parts: understand what you own, manage risk, make decisions calmly, and keep reviewing your investments."
     }
   ],
   "previousLesson": "l98",

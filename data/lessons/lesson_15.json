@@ -43,7 +43,8 @@
         "To guarantee a profit.",
         "To decide the company's business strategy."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Your broker helps you access the stock exchange and place orders."
     },
     {
       "type": "quiz",
@@ -54,7 +55,8 @@
         "Changes the company's share count.",
         "Guarantees a seller will accept any price."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "When you place an order, your broker sends it to the exchange you selected."
     },
     {
       "type": "quiz",
@@ -65,7 +67,8 @@
         "The order may remain open or be handled according to its conditions.",
         "SEBI automatically buys the share."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "If not, your order may remain open, be partly completed or be cancelled, depending on the order type and conditions."
     },
     {
       "type": "quiz",
@@ -76,7 +79,8 @@
         "Whether it promises daily profits.",
         "Whether your friends use it."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Before opening an account, check that the broker is registered, understand its charges and read the terms carefully."
     },
     {
       "type": "quiz",
@@ -87,7 +91,8 @@
         "A broker provides access and order services, but cannot guarantee a trade or a profit.",
         "A broker owns the shares after you buy them."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "The broker does not decide whether a share is a good investment, and it cannot guarantee that your order will be completed at the price you want."
     }
   ],
   "previousLesson": "l14",

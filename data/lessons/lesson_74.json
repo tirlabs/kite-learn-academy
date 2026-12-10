@@ -47,7 +47,8 @@
         "How much revenue is earned per customer.",
         "The total market value of a company."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Return on Equity (ROE) measures how effectively a company generates profit using the shareholders' equity invested in the business."
     },
     {
       "type": "quiz",
@@ -58,7 +59,8 @@
         "10%",
         "100%"
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "Let's calculate it: A company earns ₹20 crore in profit attributable to equity shareholders."
     },
     {
       "type": "quiz",
@@ -69,7 +71,8 @@
         "Because it includes the market price of shares.",
         "Because it removes all debt."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Average equity is often used because the equity balance may change during the year."
     },
     {
       "type": "quiz",
@@ -80,7 +83,8 @@
         "Debt guarantees higher profits.",
         "Borrowing can reduce the equity base and make ROE appear higher while increasing risk."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "ROE can also be increased by using more debt, because borrowing can reduce the amount of equity needed to finance a business."
     },
     {
       "type": "quiz",
@@ -91,7 +95,8 @@
         "Assume high ROE guarantees future returns.",
         "Ignore the balance sheet."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Look at ROE over several years and compare it with similar businesses."
     }
   ],
   "previousLesson": "l73",

@@ -39,7 +39,8 @@
         "Investing means keeping cash at home.",
         "There is no difference."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Before choosing between saving and investing, ask yourself two questions: When will I need this money?"
     },
     {
       "type": "quiz",
@@ -50,7 +51,8 @@
         "Keeping the money stable and accessible.",
         "Choosing whatever rose most last week."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "Saving is mainly about keeping money safe and available for when you need it."
     },
     {
       "type": "quiz",
@@ -61,7 +63,8 @@
         "They will never need savings.",
         "Long-term investing guarantees profit."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Separately, you invest a monthly amount towards a goal that is many years away."
     },
     {
       "type": "quiz",
@@ -72,7 +75,8 @@
         "Some investments can lose value, and risks differ between products.",
         "Every investment can be sold instantly at the expected price."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "The key idea is: Some investments can lose value, and risks differ between products.. Review the lesson section above to see how this applies."
     },
     {
       "type": "quiz",
@@ -83,7 +87,8 @@
         "Emergency savings are useful only for older people.",
         "Investments never change in value."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Savings can help with emergencies and near-term goals."
     }
   ],
   "previousLesson": "data/lessons/lesson_2.json",

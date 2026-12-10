@@ -11,6 +11,17 @@
       "value": "<strong>Bollinger Bands</strong> are a chart indicator that help you observe how a stock's price is moving compared with its recent average and how much its price is fluctuating. The bands expand when price movements become more variable and contract when movements become quieter."
     },
     {
+      "type": "diagram",
+      "layout": "plot",
+      "title": "How Bollinger Bands change with price volatility",
+      "caption": "Illustrative example only. The bands widen when recent price movements become more spread out and narrow when they become less spread out. They do not show whether price will rise or fall.",
+      "plotType": "Bollinger Bands",
+      "values": [
+        100,
+        101
+      ]
+    },
+    {
       "type": "story",
       "value": "<strong>Imagine This:</strong> Think of a road that has lane boundaries. On a quiet road, traffic may stay within a narrow area. When traffic becomes more unpredictable, vehicles may spread across a wider area. Bollinger Bands create a changing range around a moving average to help visualise price behaviour."
     },
@@ -47,7 +58,8 @@
         "The number of shareholders.",
         "The guaranteed direction of the next price move."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Bollinger Bands create a changing range around a moving average to help visualise price behaviour."
     },
     {
       "type": "quiz",
@@ -58,7 +70,8 @@
         "Middle band, upper band and lower band.",
         "Revenue, profit and assets."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "Bollinger Bands usually consist of three lines: a middle band , which is commonly a 20-period Simple Moving Average, an upper band and a lower band ."
     },
     {
       "type": "quiz",
@@ -69,7 +82,8 @@
         "A company has stopped trading.",
         "The stock has reached its 52-week high."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "It indicates that recent price volatility has become relatively low."
     },
     {
       "type": "quiz",
@@ -80,7 +94,8 @@
         "The bands stop updating.",
         "Price may remain near the upper band for some time."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "During a strong uptrend, price can remain near the upper band."
     },
     {
       "type": "quiz",
@@ -91,7 +106,8 @@
         "Use them instead of understanding the company.",
         "Assume a squeeze reveals the direction of the next move."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Use Bollinger Bands to observe volatility and how price behaves around its recent average."
     }
   ],
   "previousLesson": "l60",

@@ -43,7 +43,8 @@
         "The highest dividend paid in its history.",
         "The highest price predicted for next year."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "A stock's 52-Week High is the highest price at which it has traded during the past 52 weeks."
     },
     {
       "type": "quiz",
@@ -54,7 +55,8 @@
         "No, it is a rolling period of 52 weeks.",
         "No, it covers only the last 52 trading days."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "The period is a rolling 52 weeks, not necessarily the calendar year from January to December."
     },
     {
       "type": "quiz",
@@ -65,7 +67,8 @@
         "It must be overvalued.",
         "It must rise to ₹800."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "However, a stock near its 52-week high is not automatically expensive, and a stock near its 52-week low is not automatically cheap."
     },
     {
       "type": "quiz",
@@ -76,7 +79,8 @@
         "No, because the stock exchange prevents further falls.",
         "No, you need to study the business and its valuation."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "However, a stock near its 52-week high is not automatically expensive, and a stock near its 52-week low is not automatically cheap."
     },
     {
       "type": "quiz",
@@ -87,7 +91,8 @@
         "Only if the company changes its name.",
         "Only after the calendar year ends."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "A stock can move above its previous high or below its previous low when new information and trading activity change the price."
     }
   ],
   "previousLesson": "l36",

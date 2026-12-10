@@ -47,7 +47,8 @@
         "The company's annual profit.",
         "The number of shares outstanding."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "The Average True Range (ATR) is an indicator that measures how much a stock typically moves during a selected period."
     },
     {
       "type": "quiz",
@@ -58,7 +59,8 @@
         "A lower share price.",
         "Less trading activity in every case."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "A higher ATR means the stock has recently experienced larger price ranges; a lower ATR means its ranges have generally been smaller."
     },
     {
       "type": "quiz",
@@ -69,7 +71,8 @@
         "₹6",
         "₹10"
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "For example: Suppose a stock's current High is ₹110, its Low is ₹104 and the previous Close is ₹106."
     },
     {
       "type": "quiz",
@@ -80,7 +83,8 @@
         "It predicts the next closing price.",
         "No, it measures movement size, not direction."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "Remember the key distinction: ATR measures the size of price movement, not its direction."
     },
     {
       "type": "quiz",
@@ -91,7 +95,8 @@
         "ATR is unrelated to price movement.",
         "All stocks have the same normal range."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "A stock with a higher share price may naturally have a higher ATR, so comparing ATR values across different-priced stocks without context can be misleading."
     }
   ],
   "previousLesson": "l61",

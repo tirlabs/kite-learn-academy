@@ -55,7 +55,8 @@
         "To avoid studying companies.",
         "To find a guaranteed buy signal."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "You have now learned several tools used in Technical Analysis: trends, support and resistance, chart patterns, moving averages, momentum indicators and volume."
     },
     {
       "type": "quiz",
@@ -66,7 +67,8 @@
         "The company's office location.",
         "The next year's target price."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Step 1 — Identify the stock and timeframe."
     },
     {
       "type": "quiz",
@@ -77,7 +79,8 @@
         "Price reactions can occur around an area rather than at one precise number.",
         "They are guaranteed circuit limits."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "Look for zones where the stock has previously found support or faced resistance."
     },
     {
       "type": "quiz",
@@ -88,7 +91,8 @@
         "The price cannot fall below support.",
         "It may be a recovery within the uptrend, but the outcome is uncertain."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "It pulls back towards a previous support zone, then forms a bullish candle with higher-than-usual volume."
     },
     {
       "type": "quiz",
@@ -99,7 +103,8 @@
         "It removes all market risk.",
         "It means you never need to review the chart."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Step 5 — Write down what would change your view."
     }
   ],
   "previousLesson": "l64",

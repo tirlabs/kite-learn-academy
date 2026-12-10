@@ -47,7 +47,8 @@
         "The number of shares traded in one day.",
         "The company's total debt."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Promoter Holding refers to the shares held by the promoter and promoter group in the company."
     },
     {
       "type": "quiz",
@@ -58,7 +59,8 @@
         "60%",
         "90%"
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "Promoter holding helps investors understand how much of a listed company remains with its promoters."
     },
     {
       "type": "quiz",
@@ -69,7 +71,8 @@
         "No, the percentage is fixed forever.",
         "Yes, but only when the company pays a dividend."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "If the company later issues new shares to other investors, the promoter percentage may fall even if the promoters do not sell any shares."
     },
     {
       "type": "quiz",
@@ -80,7 +83,8 @@
         "The company has issued bonus shares.",
         "Promoters have offered their shares as security for a loan or obligation."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "Pledging means promoters have offered their shares as security for a loan or other obligation."
     },
     {
       "type": "quiz",
@@ -91,7 +95,8 @@
         "It means public investors cannot buy shares.",
         "It proves that the company has no debt."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "However, a high stake does not guarantee good management or governance."
     }
   ],
   "previousLesson": "l77",

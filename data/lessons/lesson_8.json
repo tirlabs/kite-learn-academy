@@ -43,7 +43,8 @@
         "It must be listed on a stock exchange.",
         "It must have only one owner."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "In India, a private company has restrictions set by company law."
     },
     {
       "type": "quiz",
@@ -54,7 +55,8 @@
         "The company has more than 100 employees.",
         "The company is owned by the government."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "A company is listed when its securities have been admitted to trading on a recognised stock exchange."
     },
     {
       "type": "quiz",
@@ -65,7 +67,8 @@
         "Only if it has no shareholders.",
         "Only if it becomes a private company."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Remember these two separate ideas: private or public describes the company's legal category; listed or unlisted describes whether its securities are admitted to trading on a stock exchange."
     },
     {
       "type": "quiz",
@@ -76,7 +79,8 @@
         "Their transfer is subject to legal and company-specific restrictions.",
         "They always give guaranteed returns."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "Remember these two separate ideas: private or public describes the company's legal category; listed or unlisted describes whether its securities are admitted to trading on a stock exchange."
     },
     {
       "type": "quiz",
@@ -87,7 +91,8 @@
         "A guarantee that the company will never fail.",
         "A job in the company."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Listing also brings extra responsibilities, such as sharing important information with the public and following stock-exchange and securities rules."
     }
   ],
   "previousLesson": "data/lessons/lesson_7.json",

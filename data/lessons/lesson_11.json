@@ -43,7 +43,8 @@
         "To guarantee that every investor makes a profit.",
         "To decide how much every company must earn."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "This makes trading more organised than asking other people one by one if they want to buy or sell a share."
     },
     {
       "type": "quiz",
@@ -54,7 +55,8 @@
         "By changing the price of its products.",
         "By making investors open savings accounts."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "A company can raise money by issuing shares to investors."
     },
     {
       "type": "quiz",
@@ -65,7 +67,8 @@
         "The investor who sells the shares.",
         "The company's employees."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "It helps companies raise money when they issue shares and gives investors a place to trade those shares with one another."
     },
     {
       "type": "quiz",
@@ -76,7 +79,8 @@
         "Guarantee that share prices only rise.",
         "Decide what products a company should make."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "The exchange's system can match it with a suitable sell order from another investor."
     },
     {
       "type": "quiz",
@@ -87,7 +91,8 @@
         "It helps people trade, but share prices can still rise or fall.",
         "It is used only by very wealthy people."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "The key idea is: It helps people trade, but share prices can still rise or fall.. Review the lesson section above to see how this applies."
     }
   ],
   "previousLesson": "l10",

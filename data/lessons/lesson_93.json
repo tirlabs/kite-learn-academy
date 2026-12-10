@@ -3,7 +3,7 @@
   "title": "Exchange Traded Funds (ETFs)",
   "module": " Module 9 - Advanced Investing & Your Journey",
   "order": "Page 93 of 100",
-  "readingTime": 4,
+  "readingTime": 5,
   "difficulty": "Level: Beginner",
   "blocks": [
     {
@@ -39,6 +39,18 @@
       "value": "An ETF does not guarantee the return of its index or underlying asset. Prices can move during the day, liquidity may be limited and market losses are possible. Understand the product before treating it as a simple or risk-free basket."
     },
     {
+      "type": "p",
+      "value": "<strong>Buying and selling an ETF in practice:</strong> Search for the ETF's exact name and symbol in your broker app, then confirm its exchange, underlying index or asset, and security type. Check the bid and ask prices, trading volume and spread. Enter the quantity and consider a limit order so you control the maximum buying price or minimum selling price. Review the order status and executed quantity."
+    },
+    {
+      "type": "p",
+      "value": "After buying, the ETF units are held in your Demat account after the applicable settlement process, much like listed shares. To sell, open Holdings, select the ETF and place a sell order. If the ETF has low trading activity or a wide spread, you may not get the price you expect or the order may remain unexecuted. Compare the exchange price with the ETF's indicative value where available, but remember that it can trade at a premium or discount."
+    },
+    {
+      "type": "tip",
+      "value": "Before buying an ETF, check its underlying holdings, expense ratio, tracking difference, liquidity and bid-ask spread. A low unit price does not make an ETF cheaper or better than another ETF."
+    },
+    {
       "type": "quiz",
       "question": "How are ETF units generally bought and sold?",
       "choices": [
@@ -47,7 +59,8 @@
         "Only once a year",
         "Through a fixed deposit"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "An Exchange Traded Fund (ETF) is a fund that holds a collection of investments and whose units are bought and sold on a stock exchange."
     },
     {
       "type": "quiz",
@@ -58,7 +71,8 @@
         "Gold prices only",
         "The repo rate"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Suppose a Nifty 50 ETF holds shares designed to represent the index."
     },
     {
       "type": "quiz",
@@ -69,7 +83,8 @@
         "Brokerage paid to a bank",
         "Number of units held"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "The ETF's return may differ from the index because of expenses, cash holdings, portfolio changes and tracking difference."
     },
     {
       "type": "quiz",
@@ -80,7 +95,8 @@
         "It reveals the fund manager's age",
         "It sets index constituents"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Before buying an ETF, check its underlying holdings, expense ratio, tracking difference, liquidity and bid-ask spread."
     },
     {
       "type": "quiz",
@@ -91,7 +107,8 @@
         "ETFs cannot fall",
         "An ETF always exactly matches its index"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "The key idea is: ETF prices can move during the day and may differ from underlying value. Review the lesson section above to see how this applies."
     }
   ],
   "previousLesson": "l92",

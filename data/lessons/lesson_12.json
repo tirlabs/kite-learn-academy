@@ -43,7 +43,8 @@
         "New Share Enterprise",
         "National Securities Entity"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "NSE stands for National Stock Exchange ."
     },
     {
       "type": "quiz",
@@ -54,7 +55,8 @@
         "Provides a system for buyers' and sellers' orders to meet.",
         "Stores money in savings accounts."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "Instead of buyers and sellers having to meet face to face, they can place orders through registered brokers."
     },
     {
       "type": "quiz",
@@ -65,7 +67,8 @@
         "By sending cash directly to the NSE office.",
         "By asking the NIFTY 50."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "For example: If you want to buy shares of a company listed on the NSE, you search for the company in your broker's app, choose how many shares you want and place an order."
     },
     {
       "type": "quiz",
@@ -76,7 +79,8 @@
         "An index that follows a selected group of 50 companies.",
         "The name of India's only stock exchange."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "It follows a selected group of 50 large and liquid companies listed on the exchange."
     },
     {
       "type": "quiz",
@@ -87,7 +91,8 @@
         "NIFTY 50 matches every buy and sell order.",
         "NSE guarantees that listed shares will rise."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "The key idea is: NSE is an exchange, while NIFTY 50 is an index.. Review the lesson section above to see how this applies."
     }
   ],
   "previousLesson": "l11",

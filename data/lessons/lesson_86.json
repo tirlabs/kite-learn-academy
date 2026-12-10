@@ -11,6 +11,60 @@
       "value": "Asset allocation means dividing your investment money among broad asset classes, such as equity, fixed-income investments, gold and cash. It is different from simply choosing individual shares. The mix determines how much of your portfolio is exposed to the behaviour and risks of each type of asset."
     },
     {
+      "type": "diagram",
+      "layout": "allocation",
+      "title": "One portfolio, divided among asset classes",
+      "totalLabel": "Illustrative portfolio value",
+      "totalValue": "₹1,00,000",
+      "records": [
+        {
+          "title": "Equity",
+          "percentage": 60,
+          "amount": "₹60,000",
+          "description": "Growth potential with market risk.",
+          "color": "blue"
+        },
+        {
+          "title": "Fixed income",
+          "percentage": 30,
+          "amount": "₹30,000",
+          "description": "Interest or income, with credit and interest-rate risks.",
+          "color": "gold"
+        },
+        {
+          "title": "Cash",
+          "percentage": 10,
+          "amount": "₹10,000",
+          "description": "Liquidity for near-term needs.",
+          "color": "green"
+        }
+      ],
+      "caption": "Fictional allocation to show how a portfolio can be divided. This is not a suggested allocation."
+    },
+    {
+      "type": "diagram",
+      "layout": "visual-grid",
+      "title": "Asset allocation: different roles in a portfolio",
+      "records": [
+        {
+          "title": "Equity",
+          "question": "Can support long-term growth, with market risk and price fluctuations.",
+          "description": "Can support long-term growth, with market risk and price fluctuations."
+        },
+        {
+          "title": "Debt",
+          "question": "May provide income or stability, but carries interest-rate and credit risks.",
+          "description": "May provide income or stability, but carries interest-rate and credit risks."
+        },
+        {
+          "title": "Cash and liquid assets",
+          "question": "Can support near-term needs and liquidity, though inflation can reduce purchasing power.",
+          "description": "Can support near-term needs and liquidity, though inflation can reduce purchasing power."
+        }
+      ],
+      "caption": "Conceptual categories only, not a suggested allocation. Appropriate allocation depends on goals, time horizon and risk capacity."
+    },
+    {
       "type": "story",
       "value": "<strong>Imagine This:</strong> When preparing for a long journey, you may keep some money for daily spending, some in a bank account and some reserved for emergencies. Each portion has a different purpose. Asset allocation gives different parts of your investment money different roles too."
     },
@@ -47,7 +101,8 @@
         "Choosing a broker",
         "Predicting daily market movement"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Asset allocation means dividing your investment money among broad asset classes, such as equity, fixed-income investments, gold and cash."
     },
     {
       "type": "quiz",
@@ -58,7 +113,8 @@
         "A stock chart",
         "A market index"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Asset allocation means dividing your investment money among broad asset classes, such as equity, fixed-income investments, gold and cash."
     },
     {
       "type": "quiz",
@@ -69,7 +125,8 @@
         "It cannot hold securities",
         "It always invests in gold"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "A mutual fund is an investment vehicle, not a single asset class by itself."
     },
     {
       "type": "quiz",
@@ -80,7 +137,8 @@
         "The number of companies listed",
         "A friend's portfolio"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "The right allocation depends on the goal, the time available, the need for liquidity and the investor's ability and willingness to tolerate losses."
     },
     {
       "type": "quiz",
@@ -91,7 +149,8 @@
         "It becomes an equity share",
         "It guarantees a negative return"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Gold may behave differently from shares, while cash provides liquidity but can lose purchasing power over time."
     }
   ],
   "previousLesson": "l85",

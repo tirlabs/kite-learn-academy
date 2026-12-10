@@ -11,6 +11,29 @@
       "value": "When you look at a stock's live market information, you may see two important prices: the Bid Price and the Ask Price. They show the prices currently being offered by buyers and sellers. These prices help you understand what buyers are prepared to pay and what sellers are asking to receive."
     },
     {
+      "type": "diagram",
+      "layout": "visual-grid",
+      "title": "Understanding the bid–ask spread",
+      "records": [
+        {
+          "title": "Best bid · ₹499.90",
+          "question": "The highest price a buyer is currently offering.",
+          "description": "The highest price a buyer is currently offering."
+        },
+        {
+          "title": "Best ask · ₹500.10",
+          "question": "The lowest price a seller is currently asking.",
+          "description": "The lowest price a seller is currently asking."
+        },
+        {
+          "title": "Spread · ₹0.20",
+          "question": "The difference between the best ask and best bid. The spread can change as orders change.",
+          "description": "The difference between the best ask and best bid. The spread can change as orders change."
+        }
+      ],
+      "caption": "Fictional prices for learning purposes; not a live quote."
+    },
+    {
       "type": "story",
       "value": "<strong>Imagine This:</strong> You want to sell your used bicycle. A buyer offers ₹4,500, but you want at least ₹4,700. The buyer's offer is similar to a bid, while your requested price is similar to an ask. A sale can happen when the offers become compatible."
     },
@@ -43,7 +66,8 @@
         "The price at which the stock closed last year.",
         "The company's original issue price."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "The Bid Price is the highest price currently offered by a buyer."
     },
     {
       "type": "quiz",
@@ -54,7 +78,8 @@
         "The average price paid by all investors.",
         "The price selected by the company."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "The Ask Price is the lowest price currently requested by a seller."
     },
     {
       "type": "quiz",
@@ -65,7 +90,8 @@
         "₹1",
         "₹0"
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "The difference between the best Ask Price and the best Bid Price is called the Bid-Ask Spread ."
     },
     {
       "type": "quiz",
@@ -76,7 +102,8 @@
         "The stock guarantees a profit.",
         "The best buying and selling prices are closer together."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "The difference between the best Ask Price and the best Bid Price is called the Bid-Ask Spread ."
     },
     {
       "type": "quiz",
@@ -87,7 +114,8 @@
         "The company must pay the difference.",
         "The exchange must raise the ask price."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "If a buyer places an order willing to pay ₹1,000.20, it may match with the seller offering shares at that price, provided the quantity and other order conditions are compatible."
     }
   ],
   "previousLesson": "l33",

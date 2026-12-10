@@ -43,7 +43,8 @@
         "Cancel the order at the end of the day.",
         "Guarantee the last displayed price."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "When you place a Market Order , you are asking to buy or sell a share at the best price currently available in the market."
     },
     {
       "type": "quiz",
@@ -54,7 +55,8 @@
         "The company changes its name.",
         "The Demat account sets a new price."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "The price you see on your screen can change before your order reaches the exchange or gets matched."
     },
     {
       "type": "quiz",
@@ -65,7 +67,8 @@
         "Getting the order executed at available prices.",
         "Holding shares for a fixed number of years."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "You are giving priority to getting the order executed rather than choosing the exact price."
     },
     {
       "type": "quiz",
@@ -76,7 +79,8 @@
         "A watchlist with many shares.",
         "A fast-moving or thinly traded share."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "A Market Order gives priority to execution, not price control."
     },
     {
       "type": "quiz",
@@ -87,7 +91,8 @@
         "Only when the market is open.",
         "Only when you buy one share."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "It also does not guarantee that every part of a large order will be filled at one price."
     }
   ],
   "previousLesson": "l24",

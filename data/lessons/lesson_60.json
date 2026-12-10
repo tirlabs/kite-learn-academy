@@ -51,7 +51,8 @@
         "Because many signals can overlap or conflict without adding useful understanding.",
         "Because charts cannot display more than one indicator."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "Using too many indicators without understanding their purpose can feel exactly the same."
     },
     {
       "type": "quiz",
@@ -62,7 +63,8 @@
         "A company's balance sheet.",
         "Market capitalization."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "RSI helps study momentum and possible overbought or oversold conditions."
     },
     {
       "type": "quiz",
@@ -73,7 +75,8 @@
         "A circuit limit.",
         "EMA."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "EMA gives more weight to recent prices."
     },
     {
       "type": "quiz",
@@ -84,7 +87,8 @@
         "Can I add as many indicators as possible?",
         "Will this indicator replace company research?"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Before adding an indicator, ask what question you want it to help answer."
     },
     {
       "type": "quiz",
@@ -95,7 +99,8 @@
         "To support analysis by organising market information, while recognising their limitations.",
         "To remove every form of investment risk."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "Indicators are tools that support analysis, not replacements for understanding the company, market conditions, investment goals or risk."
     }
   ],
   "previousLesson": "l59",

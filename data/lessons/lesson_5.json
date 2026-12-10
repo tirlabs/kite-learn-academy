@@ -43,7 +43,8 @@
         "What your friends are buying.",
         "How often the price changes."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "The key idea is: Your goal, time period, risk, access needs and costs.. Review the lesson section above to see how this applies."
     },
     {
       "type": "quiz",
@@ -54,7 +55,8 @@
         "A share in one specific company in every case.",
         "A product that cannot lose value."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "A mutual fund collects money from many investors and invests it according to a stated plan."
     },
     {
       "type": "quiz",
@@ -65,7 +67,8 @@
         "Stability and access when you need the money.",
         "The chance of unlimited loss."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "Suppose you need money for a course fee in six months."
     },
     {
       "type": "quiz",
@@ -76,7 +79,8 @@
         "To guarantee the highest return.",
         "To avoid learning how investments work."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "The stock market is one of several ways to invest, and in this course we will understand how it works."
     },
     {
       "type": "quiz",
@@ -87,7 +91,8 @@
         "Check the provider, terms and risks carefully; treat the promise as a warning sign.",
         "Assume the promise must be true."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "Be careful when someone promises very high returns with no risk."
     }
   ],
   "previousLesson": "data/lessons/lesson_4.json",

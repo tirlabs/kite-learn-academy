@@ -47,7 +47,8 @@
         "The number of shares traded daily.",
         "The market price compared with EPS."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Return on Capital Employed (ROCE) measures how efficiently a company generates operating profit from the long-term capital used in its business."
     },
     {
       "type": "quiz",
@@ -58,7 +59,8 @@
         "Dividend per share.",
         "Cash balance."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "A commonly used formula is: ROCE = EBIT ÷ Capital Employed × 100 ."
     },
     {
       "type": "quiz",
@@ -69,7 +71,8 @@
         "20%",
         "50%"
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "Let's calculate it: A company reports EBIT of ₹30 crore and capital employed of ₹200 crore."
     },
     {
       "type": "quiz",
@@ -80,7 +83,8 @@
         "Because capital employed includes only cash.",
         "Different calculations may use different definitions of capital employed."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "Different sources may use different definitions of capital employed or EBIT."
     },
     {
       "type": "quiz",
@@ -91,7 +95,8 @@
         "Only companies that pay no dividends.",
         "Companies whose shares are not listed."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "ROCE is often useful when comparing companies that need significant capital to operate, such as manufacturers, infrastructure businesses and utilities."
     }
   ],
   "previousLesson": "l74",

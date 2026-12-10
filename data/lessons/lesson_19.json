@@ -43,7 +43,8 @@
         "A company that issues shares.",
         "A market regulator."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "An individual who invests their own money is often called a retail investor ."
     },
     {
       "type": "quiz",
@@ -54,7 +55,8 @@
         "Direct Individual Investor",
         "Depository Information Institution"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Foreign Institutional Investors (FIIs) is a commonly used term for large foreign institutions investing in Indian markets."
     },
     {
       "type": "quiz",
@@ -65,7 +67,8 @@
         "A foreign tourist visiting India.",
         "A company employee checking a share price."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Domestic Institutional Investors (DIIs) are institutions based in India, such as mutual funds, insurance companies and certain other financial organisations."
     },
     {
       "type": "quiz",
@@ -76,7 +79,8 @@
         "IPO (Initial Public Offering)",
         "NAV (Net Asset Value)"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Foreign Institutional Investors (FIIs) is a commonly used term for large foreign institutions investing in Indian markets."
     },
     {
       "type": "quiz",
@@ -87,7 +91,8 @@
         "Different participants have different roles, goals and investment sizes.",
         "Retail investors do not take part in the stock market."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "The stock market also has different participants."
     }
   ],
   "previousLesson": "l18",

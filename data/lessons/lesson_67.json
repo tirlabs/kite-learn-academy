@@ -47,7 +47,8 @@
         "The total value of company buildings.",
         "The amount of debt owed to banks."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Revenue is the money a company earns from selling its products or providing its services during a period, before deducting expenses."
     },
     {
       "type": "quiz",
@@ -58,7 +59,8 @@
         "₹60,000",
         "₹90,000"
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "In one day, you serve 200 meals and each meal costs ₹300."
     },
     {
       "type": "quiz",
@@ -69,7 +71,8 @@
         "Banks cannot earn revenue.",
         "Software companies do not earn revenue."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "The type of revenue depends on the company's business model."
     },
     {
       "type": "quiz",
@@ -80,7 +83,8 @@
         "No, companies cannot sell on credit.",
         "Yes, depending on when revenue is recognised under accounting rules."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "Depending on accounting rules and the nature of a transaction, revenue may be recognised when goods or services are delivered, even if payment is received later."
     },
     {
       "type": "quiz",
@@ -91,7 +95,8 @@
         "Revenue tells you the company's exact market value.",
         "Revenue guarantees future growth."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "When you read a company's results, first check whether revenue is growing."
     }
   ],
   "previousLesson": "l66",

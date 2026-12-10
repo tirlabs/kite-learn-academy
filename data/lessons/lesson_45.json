@@ -11,6 +11,19 @@
       "value": "A <strong>Candlestick Chart</strong> displays the same four prices as an OHLC bar: Open, High, Low and Close. It uses a candle-shaped body and thin lines called wicks or shadows. Many investors and traders use candlestick charts because the visual format makes each period's price movement easier to scan."
     },
     {
+      "type": "diagram",
+      "layout": "plot",
+      "title": "Candlestick anatomy",
+      "plotType": "Candlestick",
+      "values": [
+        100,
+        108,
+        98,
+        105
+      ],
+      "caption": "Fictional prices. The candle body shows open and close; the wicks show the high and low."
+    },
+    {
       "type": "story",
       "value": "<strong>Imagine This:</strong> Think of a candle with a thick body and a thin wick extending above or below it. In a candlestick chart, the body shows the relationship between the opening and closing prices, while the wicks show how far the price travelled beyond the body during that period."
     },
@@ -47,7 +60,8 @@
         "Bid, Ask, Spread and Volume.",
         "Market Cap, dividend, EPS and PE."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "A Candlestick Chart displays the same four prices as an OHLC bar: Open, High, Low and Close."
     },
     {
       "type": "quiz",
@@ -58,7 +72,8 @@
         "The number of shares traded.",
         "The previous day's closing price."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Read a candle in this order: compare Open and Close to understand the body, then look at the upper and lower wicks to see the full price range."
     },
     {
       "type": "quiz",
@@ -69,7 +84,8 @@
         "The High and Low reached during the period beyond the body.",
         "The stock's 52-week range."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "Read a candle in this order: compare Open and Close to understand the body, then look at the upper and lower wicks to see the full price range."
     },
     {
       "type": "quiz",
@@ -80,7 +96,8 @@
         "It cannot be shown on a chart.",
         "Red or another falling colour, because it closed below its Open."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "If it closes below its opening price, it is commonly shown in red or another falling colour."
     },
     {
       "type": "quiz",
@@ -91,7 +108,8 @@
         "The stock traded only at higher prices all day.",
         "The company made a profit that day."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "A daily candle covers one trading day, while a weekly candle covers one trading week."
     }
   ],
   "previousLesson": "l44",

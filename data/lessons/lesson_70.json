@@ -47,7 +47,8 @@
         "The total value of its assets.",
         "The profit remaining after tax."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Debt is money a company borrows and is required to repay, usually with interest."
     },
     {
       "type": "quiz",
@@ -58,7 +59,8 @@
         "To avoid reporting revenue.",
         "Because shareholders are not allowed to invest."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Companies may borrow from banks, issue bonds or use other forms of borrowing to fund operations, purchase equipment, build facilities or expand their business."
     },
     {
       "type": "quiz",
@@ -69,7 +71,8 @@
         "Borrowing can fund investments that generate returns greater than the borrowing cost.",
         "Companies with debt cannot fail."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "Borrowing can help a company invest in projects that may generate returns greater than the cost of borrowing."
     },
     {
       "type": "quiz",
@@ -80,7 +83,8 @@
         "Its debt disappears.",
         "It may face financial distress or need to restructure or sell assets."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "If the company cannot meet its obligations, it may need to borrow more, sell assets, restructure its debt or face financial distress."
     },
     {
       "type": "quiz",
@@ -91,7 +95,8 @@
         "Only the company's share price.",
         "The number of products it advertises."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Investors often examine total debt, cash balances, interest costs and the company's ability to generate cash."
     }
   ],
   "previousLesson": "l69",

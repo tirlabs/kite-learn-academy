@@ -63,7 +63,8 @@
         "A random monthly amount",
         "A target return copied from someone"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "A personal investment plan connects your money decisions to your life goals."
     },
     {
       "type": "quiz",
@@ -74,7 +75,8 @@
         "To increase brokerage",
         "To replace all insurance"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "The key idea is: To meet unexpected expenses without being forced to sell volatile investments. Review the lesson section above to see how this applies."
     },
     {
       "type": "quiz",
@@ -85,7 +87,8 @@
         "It guarantees returns",
         "It removes market risk"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Worked example: Imagine you have two goals."
     },
     {
       "type": "quiz",
@@ -96,7 +99,8 @@
         "Broker, app, chart and rumour",
         "Price high, buy, sell and repeat"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "A simple plan can be written as: Goal → Target date → Amount needed → Monthly contribution → Investment approach → Review date."
     },
     {
       "type": "quiz",
@@ -107,7 +111,8 @@
         "Never",
         "Only when a friend says so"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Revisit the plan when your income, responsibilities, goals or the facts about an investment change—not simply because the market moves each day."
     }
   ],
   "previousLesson": "l97",

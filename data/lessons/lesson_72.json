@@ -11,6 +11,29 @@
       "value": "The <strong>Price to Earnings Ratio</strong>, usually called the <strong>P/E Ratio</strong>, helps investors understand how much the market price of a share represents for every ₹1 of the company's earnings per share. It is one way to compare a company's share price with its earnings."
     },
     {
+      "type": "diagram",
+      "layout": "visual-grid",
+      "title": "What the P/E ratio compares",
+      "records": [
+        {
+          "title": "Share price",
+          "question": "₹200",
+          "description": "₹200"
+        },
+        {
+          "title": "Earnings per share",
+          "question": "₹10",
+          "description": "₹10"
+        },
+        {
+          "title": "P/E ratio",
+          "question": "₹200 ÷ ₹10 = 20. Investors are paying ₹20 for each ₹1 of annual earnings per share.",
+          "description": "₹200 ÷ ₹10 = 20. Investors are paying ₹20 for each ₹1 of annual earnings per share."
+        }
+      ],
+      "caption": "Fictional numbers. A P/E ratio should not be interpreted in isolation."
+    },
+    {
       "type": "story",
       "value": "<strong>Imagine This:</strong> Two houses earn the same monthly rent, but one costs ₹50 lakh and the other costs ₹1 crore. The second house costs more compared with the income it generates. Investors use the P/E Ratio in a similar way when comparing a share price with the company's earnings."
     },
@@ -47,7 +70,8 @@
         "Debt with cash balance.",
         "Dividend with number of employees."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "The basic formula is: P/E Ratio = Market Price per Share ÷ Earnings Per Share ."
     },
     {
       "type": "quiz",
@@ -58,7 +82,8 @@
         "15",
         "150"
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "If a share trades at ₹200 and its EPS is ₹10, its P/E Ratio is 20."
     },
     {
       "type": "quiz",
@@ -69,7 +94,8 @@
         "The company has no shareholders.",
         "The stock cannot fall."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "A higher P/E may reflect expectations of stronger future growth, confidence in the business or a share price that is high compared with current earnings."
     },
     {
       "type": "quiz",
@@ -80,7 +106,8 @@
         "P/E is calculated using revenue.",
         "Companies in different industries can have different growth, capital needs and risk profiles."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "P/E comparisons are usually more useful between companies in the same industry with similar business models."
     },
     {
       "type": "quiz",
@@ -91,7 +118,8 @@
         "It means the company has no debt.",
         "It proves that earnings will grow."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "A low P/E does not automatically mean a stock is cheap, and a high P/E does not automatically mean it is expensive."
     }
   ],
   "previousLesson": "l71",

@@ -47,7 +47,8 @@
         "To avoid looking at the price chart.",
         "To make every indicator show the same value."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Technical indicators are tools that describe different aspects of price behaviour."
     },
     {
       "type": "quiz",
@@ -58,7 +59,8 @@
         "Trend, support/resistance, momentum and volume.",
         "Only the latest closing price."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "For example, use price structure or a Moving Average to understand the trend, support and resistance to identify important price areas, RSI to observe momentum, and volume to assess trading participation."
     },
     {
       "type": "quiz",
@@ -69,7 +71,8 @@
         "The company has no business risk.",
         "They may provide supporting context, but they do not guarantee the next move."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "Even when several tools point in the same direction, prices can reverse."
     },
     {
       "type": "quiz",
@@ -80,7 +83,8 @@
         "They remove the need for analysis.",
         "They show the company's full financial statements."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Adding too many can create confusion, encourage selective interpretation or make it difficult to identify what really matters."
     },
     {
       "type": "quiz",
@@ -91,7 +95,8 @@
         "Ignore price action and company information.",
         "Treat every signal as a certain prediction."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Choose a small set of tools with different purposes."
     }
   ],
   "previousLesson": "l63",

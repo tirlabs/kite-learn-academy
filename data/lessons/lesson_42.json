@@ -43,7 +43,8 @@
         "Trading volume only.",
         "Company profit."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "On a typical stock price chart, the X-axis represents time ."
     },
     {
       "type": "quiz",
@@ -54,7 +55,8 @@
         "The stock's price.",
         "The company's age."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "The Y-axis represents the stock price , usually displayed in rupees for stocks traded in India."
     },
     {
       "type": "quiz",
@@ -65,7 +67,8 @@
         "The stock must reach ₹250 next week.",
         "There were exactly 250 buyers."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "For example: If a point lines up with 10 April on the X-axis and ₹500 on the Y-axis, it represents a displayed price of about ₹500 at that time."
     },
     {
       "type": "quiz",
@@ -76,7 +79,8 @@
         "The scale predicts the next price.",
         "Different scales and time ranges can change how movements appear."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "Always check the labels and scale before interpreting a chart."
     },
     {
       "type": "quiz",
@@ -87,7 +91,8 @@
         "Assume the chart is showing a daily view.",
         "Ignore the price scale."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Understanding these two axes is the first step in reading where a price movement happened and what price it reached."
     }
   ],
   "previousLesson": "l41",

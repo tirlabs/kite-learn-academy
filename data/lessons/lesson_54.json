@@ -11,6 +11,24 @@
       "value": "A stock sometimes moves beyond a price area that has been important on its chart. When it moves above resistance, traders often call it a <strong>Breakout</strong>. When it falls below support, they often call it a <strong>Breakdown</strong>. Both terms describe a move beyond a previously watched price zone."
     },
     {
+      "type": "diagram",
+      "layout": "visual-grid",
+      "title": "Breakout and breakdown: two possible outcomes",
+      "records": [
+        {
+          "title": "Breakout",
+          "question": "Price moves above a previously observed resistance area. A move can fail and return below it.",
+          "description": "Price moves above a previously observed resistance area. A move can fail and return below it."
+        },
+        {
+          "title": "Breakdown",
+          "question": "Price moves below a previously observed support area. A move can fail and recover above it.",
+          "description": "Price moves below a previously observed support area. A move can fail and recover above it."
+        }
+      ],
+      "caption": "Conceptual examples only. Neither pattern guarantees a future move."
+    },
+    {
       "type": "story",
       "value": "<strong>Imagine This:</strong> A locked door blocks your path. Once the door opens, you can move into the next room. A breakout is similar: the stock moves above an area that had previously limited its upward movement. A breakdown is the opposite, when it moves below an area where buyers had previously appeared."
     },
@@ -47,7 +65,8 @@
         "When a stock stops trading.",
         "When a company pays a dividend."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "When it moves above resistance, traders often call it a Breakout ."
     },
     {
       "type": "quiz",
@@ -58,7 +77,8 @@
         "When price falls below a support area.",
         "When volume becomes zero."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "When it falls below support, they often call it a Breakdown ."
     },
     {
       "type": "quiz",
@@ -69,7 +89,8 @@
         "A market holiday.",
         "A guaranteed reversal."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "When it moves above resistance, traders often call it a Breakout ."
     },
     {
       "type": "quiz",
@@ -80,7 +101,8 @@
         "Because the price cannot change after closing.",
         "Because the price may move above resistance briefly and then fall back."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "When it moves above resistance, traders often call it a Breakout ."
     },
     {
       "type": "quiz",
@@ -91,7 +113,8 @@
         "Ignore the volume and wider market.",
         "Buy without considering the possible loss."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "When you see a breakout or breakdown, first identify the earlier support or resistance zone."
     }
   ],
   "previousLesson": "l53",

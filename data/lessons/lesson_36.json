@@ -43,7 +43,8 @@
         "The amount of cash in the company's bank account.",
         "The price of one share when it was first issued."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "To understand the market value of a listed company's equity, investors look at Market Capitalization , often shortened to Market Cap."
     },
     {
       "type": "quiz",
@@ -54,7 +55,8 @@
         "Current share price × Outstanding shares.",
         "Dividend × Number of shareholders."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "Market Capitalization is calculated by multiplying the current market price of one share by the total number of the company's outstanding shares."
     },
     {
       "type": "quiz",
@@ -65,7 +67,8 @@
         "₹5 crore",
         "₹10,000 crore"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Let's work it out: A company has 10 crore outstanding shares and each share is trading at ₹100."
     },
     {
       "type": "quiz",
@@ -76,7 +79,8 @@
         "It always falls.",
         "It increases."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "If the share price rises to ₹110 and the number of shares stays the same, its market capitalization becomes ₹1,100 crore."
     },
     {
       "type": "quiz",
@@ -87,7 +91,8 @@
         "Yes, it guarantees regular dividends.",
         "No, because Market Cap is unrelated to share prices."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "These labels help investors compare companies, but they do not tell you whether a company is financially healthy, fairly valued or suitable for your needs."
     }
   ],
   "previousLesson": "l35",

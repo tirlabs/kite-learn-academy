@@ -11,6 +11,34 @@
       "value": "Every listed company publishes an <strong>Annual Report</strong> that explains its business performance, financial results, risks and plans. It is one of the most useful documents for investors who want to understand a company beyond its share price and short news updates."
     },
     {
+      "type": "diagram",
+      "layout": "visual-grid",
+      "title": "What you may find inside an annual report",
+      "records": [
+        {
+          "title": "Business overview",
+          "question": "What the company does and the markets it serves.",
+          "description": "What the company does and the markets it serves."
+        },
+        {
+          "title": "Management discussion",
+          "question": "Management’s explanation of performance, opportunities and risks.",
+          "description": "Management’s explanation of performance, opportunities and risks."
+        },
+        {
+          "title": "Financial statements",
+          "question": "Profit and loss, balance sheet and cash-flow information.",
+          "description": "Profit and loss, balance sheet and cash-flow information."
+        },
+        {
+          "title": "Governance and disclosures",
+          "question": "Auditor information, board details, shareholding and other disclosures.",
+          "description": "Auditor information, board details, shareholding and other disclosures."
+        }
+      ],
+      "caption": "Section names and report structure can vary between companies."
+    },
+    {
       "type": "story",
       "value": "<strong>Imagine This:</strong> At the end of every school year, students receive a report card summarising their performance. An Annual Report is the company's report card. It explains what the company did during the year, what results it achieved and what challenges it faced."
     },
@@ -51,7 +79,8 @@
         "A list of all stock market trades.",
         "A guarantee of future company performance."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Every listed company publishes an Annual Report that explains its business performance, financial results, risks and plans."
     },
     {
       "type": "quiz",
@@ -62,7 +91,8 @@
         "Management Discussion and Analysis (MD&A).",
         "The company's product advertisement."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "The Management Discussion and Analysis section provides management's explanation of the business environment, performance, opportunities and risks."
     },
     {
       "type": "quiz",
@@ -73,7 +103,8 @@
         "They guarantee the next year's profit.",
         "They replace the auditor's report."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "The notes to accounts provide details behind reported figures, including accounting policies, debt, commitments, related-party transactions and other disclosures."
     },
     {
       "type": "quiz",
@@ -84,7 +115,8 @@
         "An assurance that the stock is risk-free.",
         "The auditor's opinion on the financial statements and related matters."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "It contains the auditor's opinion on the financial statements and may draw attention to matters that investors should read carefully."
     },
     {
       "type": "quiz",
@@ -95,7 +127,8 @@
         "To find a guaranteed dividend.",
         "To avoid reading financial statements."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Reading several years of reports can help reveal changes in strategy, financial performance, risks and management explanations."
     }
   ],
   "previousLesson": "l78",

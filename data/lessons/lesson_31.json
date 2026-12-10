@@ -11,6 +11,29 @@
       "value": "A stock's market price is shaped by demand and supply. Demand is the willingness of buyers to purchase a stock at different prices. Supply is the willingness of sellers to sell it. When buyers are willing to pay more and compete for the available shares, the price may move up. When sellers are more eager to sell and buyers are not willing to pay as much, the price may move down."
     },
     {
+      "type": "diagram",
+      "layout": "visual-grid",
+      "title": "Demand and supply: two forces meeting in the market",
+      "records": [
+        {
+          "title": "More buyers than available sellers",
+          "question": "Buyers compete for available shares; the price they are willing to pay may rise.",
+          "description": "Buyers compete for available shares; the price they are willing to pay may rise."
+        },
+        {
+          "title": "More sellers than interested buyers",
+          "question": "Sellers compete to find buyers; the price they accept may fall.",
+          "description": "Sellers compete to find buyers; the price they accept may fall."
+        },
+        {
+          "title": "Balanced interest",
+          "question": "When buying and selling interest are closer, prices may move within a narrower range.",
+          "description": "When buying and selling interest are closer, prices may move within a narrower range."
+        }
+      ],
+      "caption": "Conceptual illustration only. Actual prices depend on orders and market conditions."
+    },
+    {
       "type": "story",
       "value": "<strong>Imagine This:</strong> A local shop has 10 concert tickets left, but 50 people still want to buy them. Some buyers may offer more than the listed price to get a ticket. The seller may then be able to ask for a higher price. If there are 50 tickets available but only 10 interested buyers, sellers may need to lower their prices to find buyers."
     },
@@ -39,7 +62,8 @@
         "The amount of profit a company earned last year.",
         "The number of shares a company has issued."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Demand is the willingness of buyers to purchase a stock at different prices."
     },
     {
       "type": "quiz",
@@ -50,7 +74,8 @@
         "The number of customers buying a company's products.",
         "The dividend paid by a company."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Supply is the willingness of sellers to sell it."
     },
     {
       "type": "quiz",
@@ -61,7 +86,8 @@
         "The traded price may move higher.",
         "The number of shares must become zero."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "When buyers are willing to pay more and compete for the available shares, the price may move up."
     },
     {
       "type": "quiz",
@@ -72,7 +98,8 @@
         "The stock exchange has guaranteed them a profit.",
         "They want the company's revenue to increase."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "If there are 50 tickets available but only 10 interested buyers, sellers may need to lower their prices to find buyers."
     },
     {
       "type": "quiz",
@@ -83,7 +110,8 @@
         "The previous day's price cannot change.",
         "The exchange matches compatible buy and sell orders."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "The market price changes as compatible buy and sell orders are matched."
     }
   ],
   "previousLesson": "l30",

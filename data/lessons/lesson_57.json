@@ -11,6 +11,29 @@
       "value": "The <strong>Relative Strength Index (RSI)</strong> is a momentum indicator. It helps traders observe how strongly and quickly a stock's price has been moving. RSI is displayed on a scale from 0 to 100 and is often used to consider whether a stock may be overbought or oversold."
     },
     {
+      "type": "diagram",
+      "layout": "visual-grid",
+      "title": "RSI scale and commonly watched reference levels",
+      "records": [
+        {
+          "title": "Below 30",
+          "question": "Often described as the oversold zone; it does not automatically mean a price must rise.",
+          "description": "Often described as the oversold zone; it does not automatically mean a price must rise."
+        },
+        {
+          "title": "30 to 70",
+          "question": "The middle range. RSI should be interpreted with market context.",
+          "description": "The middle range. RSI should be interpreted with market context."
+        },
+        {
+          "title": "Above 70",
+          "question": "Often described as the overbought zone; it does not automatically mean a price must fall.",
+          "description": "Often described as the overbought zone; it does not automatically mean a price must fall."
+        }
+      ],
+      "caption": "Reference levels are commonly used conventions, not buy or sell instructions."
+    },
+    {
       "type": "story",
       "value": "<strong>Imagine This:</strong> If you sprint continuously for a long distance, you may become tired and slow down. A stock that has risen quickly may also pause or pull back. RSI helps traders observe the strength of recent price movement, but it cannot tell exactly when a pause will happen."
     },
@@ -47,7 +70,8 @@
         "The amount of dividend paid.",
         "The number of shares issued."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "RSI helps traders observe the strength of recent price movement, but it cannot tell exactly when a pause will happen."
     },
     {
       "type": "quiz",
@@ -58,7 +82,8 @@
         "0 to 100.",
         "0 to 10."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "RSI is usually calculated using gains and losses over a selected number of periods."
     },
     {
       "type": "quiz",
@@ -69,7 +94,8 @@
         "The stock is guaranteed to fall.",
         "The stock has stopped trading."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Traditionally, an RSI reading above 70 is described as potentially overbought, while a reading below 30 is described as potentially oversold."
     },
     {
       "type": "quiz",
@@ -80,7 +106,8 @@
         "The stock is at its 52-week high.",
         "The stock may be oversold."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "Traditionally, an RSI reading above 70 is described as potentially overbought, while a reading below 30 is described as potentially oversold."
     },
     {
       "type": "quiz",
@@ -91,7 +118,8 @@
         "It always gives the same reading for every stock.",
         "It replaces the need to understand price behaviour."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "RSI can remain in these zones during strong trends."
     }
   ],
   "previousLesson": "l56",

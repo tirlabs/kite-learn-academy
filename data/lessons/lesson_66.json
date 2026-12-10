@@ -3,7 +3,7 @@
   "title": "Reading Company Information",
   "module": " Module 7 - Fundamental Analysis",
   "order": "Page 66 of 100",
-  "readingTime": "5 mins read",
+  "readingTime": "6 mins read",
   "difficulty": "Level: Intermediate",
   "blocks": [
     {
@@ -39,6 +39,22 @@
       "value": "When researching a company, begin with three questions: What does it sell? How does it make money? What do its latest financial statements tell you? Build your understanding step by step."
     },
     {
+      "type": "example",
+      "value": "<strong>Putting the information together — a fictional company:</strong> Imagine Sunrise Foods Ltd. sells packaged food. Its revenue rises from ₹100 crore to ₹120 crore, while its profit after tax rises from ₹8 crore to ₹9 crore. It has 10 crore shares, so its EPS is ₹0.90. At a share price of ₹18, its P/E is 20. The company also has ₹30 crore of debt. These figures give you questions to investigate: why did revenue grow, did costs rise faster, how much cash did operations generate, can the company service its debt, and is a P/E of 20 reasonable for its growth and risks?"
+    },
+    {
+      "type": "p",
+      "value": "A practical company review connects the lessons in this module rather than treating each ratio as a separate answer. Start with what the company sells and how it earns revenue. Check whether profit and cash flow support the story. Review assets, liabilities and debt. Then examine EPS, valuation ratios, returns on capital, dividends, promoter and other shareholding, annual reports and recent results. Compare more than one year or quarter and compare the company with relevant peers."
+    },
+    {
+      "type": "tip",
+      "value": "Write down both the positive evidence and the risks. For example: 'Revenue is growing' is incomplete unless you also ask whether profit margins, cash flow and debt are moving in a healthy direction. A checklist helps you avoid making a decision from one attractive ratio."
+    },
+    {
+      "type": "warning",
+      "value": "This fictional example is for learning the analysis process, not a recommendation or a valuation rule. A low P/E does not automatically mean a share is cheap, and a high P/E does not automatically mean it is expensive. Industry, business quality, growth, cash flows, accounting, governance and risks all matter."
+    },
+    {
       "type": "quiz",
       "question": "What does Fundamental Analysis mainly study?",
       "choices": [
@@ -47,7 +63,8 @@
         "Only the colour of a stock chart.",
         "The number of trades each minute."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Fundamental Analysis looks at the business behind the share."
     },
     {
       "type": "quiz",
@@ -58,7 +75,8 @@
         "An annual report.",
         "A social media comment."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "It commonly includes the company's business overview, management discussion, financial statements, notes to accounts, auditor's report and other disclosures."
     },
     {
       "type": "quiz",
@@ -69,7 +87,8 @@
         "Only in forwarded messages.",
         "Company investor-relations websites and official stock exchange filings."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "For Indian listed companies, official stock exchange filings and the company's investor-relations website are useful places to find disclosures."
     },
     {
       "type": "quiz",
@@ -80,7 +99,8 @@
         "They replace the financial statements.",
         "They show the exact future share price."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "It may highlight positive developments, so read the financial statements, notes and risk disclosures as well."
     },
     {
       "type": "quiz",
@@ -91,7 +111,8 @@
         "How many social media followers does it have?",
         "Which stock is trending online?"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "When researching a company, begin with three questions: What does it sell?"
     }
   ],
   "previousLesson": "l65",

@@ -43,7 +43,8 @@
         "Prints money for the government.",
         "Avoids serving customers."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "A business is an activity that provides goods or services."
     },
     {
       "type": "quiz",
@@ -54,7 +55,8 @@
         "A tree growing in a forest.",
         "A notebook kept in a drawer."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "The key idea is: A bakery selling bread.. Review the lesson section above to see how this applies."
     },
     {
       "type": "quiz",
@@ -65,7 +67,8 @@
         "₹40,000",
         "₹70,000"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "It has ₹15,000 left before any other applicable expenses or taxes."
     },
     {
       "type": "quiz",
@@ -76,7 +79,8 @@
         "Revenue and profit are always the same.",
         "Customers do not affect revenue."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "If expenses are higher than revenue, the business makes a loss."
     },
     {
       "type": "quiz",
@@ -87,7 +91,8 @@
         "How to guarantee its share price.",
         "How to stop recording expenses."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "If people do not need the product, cannot afford it or can get it more easily somewhere else, they may not buy it."
     }
   ],
   "previousLesson": "data/lessons/lesson_5.json",

@@ -11,6 +11,19 @@
       "value": "Every standard candlestick summarises four important prices for its selected period: <strong>Open, High, Low and Close</strong>. Together, they are known as <strong>OHLC</strong>. Understanding these four values helps you read what happened during a trading day, week or any other chart timeframe."
     },
     {
+      "type": "diagram",
+      "layout": "plot",
+      "title": "How four prices summarise one trading period",
+      "plotType": "OHLC explained",
+      "values": [
+        100,
+        108,
+        98,
+        105
+      ],
+      "caption": "Fictional example. High and Low mark the full price range; Open and Close form the candle body. One daily candle summarises a trading day; one weekly candle summarises a trading week."
+    },
+    {
       "type": "story",
       "value": "<strong>Imagine This:</strong> Think about a cricket innings. You note the score at the start, the highest score reached, the lowest point in the match situation and the final score. These are not the same thing, but together they give you a summary of the innings. OHLC gives a similar summary of a stock's price period."
     },
@@ -43,7 +56,8 @@
         "Opening, Highest, Latest and Current.",
         "Offer, High, Limit and Cost."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "The Open and Close form the body of the candlestick; the distance from the body to the High or Low forms the wicks."
     },
     {
       "type": "quiz",
@@ -54,7 +68,8 @@
         "The final traded price for the selected period.",
         "The previous year's closing price."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "The Close is the final traded price for that period."
     },
     {
       "type": "quiz",
@@ -65,7 +80,8 @@
         "₹105",
         "₹108"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Let's read one example: Open ₹100, High ₹108, Low ₹98 and Close ₹105."
     },
     {
       "type": "quiz",
@@ -76,7 +92,8 @@
         "The High and Low are the same in every candle.",
         "The High is at least as high as Open and Close; the Low is at most as low as both."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "The Open and Close form the body of the candlestick; the distance from the body to the High or Low forms the wicks."
     },
     {
       "type": "quiz",
@@ -87,7 +104,8 @@
         "The company's full financial year.",
         "One individual trade."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "On a weekly chart they summarise the entire week."
     }
   ],
   "previousLesson": "l45",

@@ -47,7 +47,8 @@
         "The exchange name",
         "Number of app notifications"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "A short-term price movement does not necessarily tell you whether a company's long-term business is strong."
     },
     {
       "type": "quiz",
@@ -58,7 +59,8 @@
         "Short-term money must be in shares",
         "Long-term money has no risk"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Imagine This: Money needed for a school fee next month has a very different purpose from money being saved for a goal twenty years away."
     },
     {
       "type": "quiz",
@@ -69,7 +71,8 @@
         "Only for large companies",
         "Only when dividends are paid"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Short-term investing generally involves a shorter holding period, while long-term investing means holding investments for several years or longer."
     },
     {
       "type": "quiz",
@@ -80,7 +83,8 @@
         "Guaranteed returns",
         "No need to manage risk"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "It can require frequent monitoring and may involve more transaction costs, emotional pressure and the risk of reacting to noise."
     },
     {
       "type": "quiz",
@@ -91,7 +95,8 @@
         "Invest it all in one trending share",
         "Ignore the deadline"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Keep money needed soon in suitable, accessible options, and choose a longer-term approach only for money that can genuinely remain invested."
     }
   ],
   "previousLesson": "l96",

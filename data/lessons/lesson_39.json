@@ -43,7 +43,8 @@
         "How often a company pays dividends.",
         "How many years a company has existed."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Liquidity describes how easily you can buy or sell a stock without causing a significant change in its price."
     },
     {
       "type": "quiz",
@@ -54,7 +55,8 @@
         "A stock with many active buyers and sellers and available quantity.",
         "A stock that cannot be traded on an exchange."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "A highly liquid stock usually has many active buyers and sellers, with enough shares available to trade."
     },
     {
       "type": "quiz",
@@ -65,7 +67,8 @@
         "The stock exchange does not allow large companies to trade.",
         "The share price is guaranteed to rise."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "In one stock, there are many sell orders close to the current price, so your order may be filled without moving the price much."
     },
     {
       "type": "quiz",
@@ -76,7 +79,8 @@
         "Its last annual dividend alone.",
         "The Bid-Ask Spread and available quantity in the order book."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "Liquidity is influenced by several things: how many buyers and sellers are active, how many shares are available at different prices, and how wide the Bid-Ask Spread is."
     },
     {
       "type": "quiz",
@@ -87,7 +91,8 @@
         "Yes, the exchange guarantees a profit.",
         "No, liquidity means the company has no shareholders."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Liquidity is not the same as profitability."
     }
   ],
   "previousLesson": "l38",

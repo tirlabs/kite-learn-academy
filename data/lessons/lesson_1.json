@@ -43,7 +43,8 @@
         "Goods had no value.",
         "People were not allowed to trade."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Buying even simple things became frustrating because both people had to want exactly what the other had."
     },
     {
       "type": "quiz",
@@ -54,7 +55,8 @@
         "To make buying, selling and comparing value easier.",
         "To replace all goods and services."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "Third, it is a store of value — we can keep some money and use it later."
     },
     {
       "type": "quiz",
@@ -65,7 +67,8 @@
         "Trading apples for milk.",
         "Giving a gift to a friend."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Second, it is a unit of account — it gives us a common way to compare prices."
     },
     {
       "type": "quiz",
@@ -76,7 +79,8 @@
         "Because people trust that others will accept it in payment.",
         "Because its value can never change."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "The form of money has changed, but the main idea is the same: people accept it because they trust that others will accept it too."
     },
     {
       "type": "quiz",
@@ -87,7 +91,8 @@
         "Money is one way to hold value, while wealth can include other assets too.",
         "Anyone with money owns a business."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "Money is one way to hold and exchange value."
     }
   ],
   "previousLesson": null,

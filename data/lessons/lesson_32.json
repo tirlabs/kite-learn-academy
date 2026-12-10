@@ -39,7 +39,8 @@
         "Better-than-expected business results.",
         "A permanent shutdown of its operations."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "These include better-than-expected financial results, growing sales, successful new products, expansion into new markets, improving profit margins or a stronger outlook from the company."
     },
     {
       "type": "quiz",
@@ -50,7 +51,8 @@
         "They are guaranteed a dividend.",
         "The stock exchange requires them to buy."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Some investors may revise their view of the company's future and place more buy orders."
     },
     {
       "type": "quiz",
@@ -61,7 +63,8 @@
         "The stock cannot be traded.",
         "Every shareholder receives extra shares."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "These include better-than-expected financial results, growing sales, successful new products, expansion into new markets, improving profit margins or a stronger outlook from the company."
     },
     {
       "type": "quiz",
@@ -72,7 +75,8 @@
         "No, investors cannot act on expectations.",
         "Yes, investors may buy based on what they expect to happen."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "Sales grow, and the company may earn higher profits in the future."
     },
     {
       "type": "quiz",
@@ -83,7 +87,8 @@
         "The stock is currently trading at higher prices, but this alone does not prove it is a good investment.",
         "The company must pay a dividend."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "It does not, by itself, prove that the company is financially strong or that the stock is a good investment."
     }
   ],
   "previousLesson": "l31",

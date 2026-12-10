@@ -27,6 +27,24 @@
       "value": "<strong>For example:</strong> You buy a share at ₹500 in the morning and sell it at ₹507 later that day. Before charges and taxes, the difference is ₹7 per share. But if the price falls to ₹493 and you sell, the difference is a loss of ₹7 per share. The result is not known when you first place the trade."
     },
     {
+      "type": "diagram",
+      "layout": "mode-comparison",
+      "title": "Delivery and intraday: two different purposes",
+      "modes": [
+        {
+          "title": "Delivery (often labelled CNC)",
+          "description": "Buy shares with the intention of owning them beyond the trading day. After settlement, eligible shares are credited to the Demat account.",
+          "detail": "Focus: ownership and investment."
+        },
+        {
+          "title": "Intraday (often labelled MIS)",
+          "description": "Buy and sell within the same trading day. Open positions generally need to be closed according to broker rules and cut-off times.",
+          "detail": "Focus: short-term trading and higher time-sensitive risk."
+        }
+      ],
+      "caption": "CNC and MIS are labels used by some brokers, not universal names. Product rules, cut-off times and features vary. Intraday trading can lead to rapid losses."
+    },
+    {
       "type": "p",
       "value": "Intraday trading needs a clear plan, quick decisions and careful risk control. It is not an easy shortcut to making money. Beginners should first understand how the market, orders and investing work. Never use money needed for important expenses to experiment with risky trades."
     },
@@ -47,7 +65,8 @@
         "Opening a Demat Account.",
         "Buying a fixed deposit."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Intraday trading means buying and selling a share on the same trading day."
     },
     {
       "type": "quiz",
@@ -58,7 +77,8 @@
         "To benefit from price movements during the day.",
         "To avoid all price changes."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "The trader tries to benefit from price changes that happen during the day and usually closes the position before the market session ends."
     },
     {
       "type": "quiz",
@@ -69,7 +89,8 @@
         "The trade becomes a delivery investment automatically.",
         "SEBI guarantees the original amount."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Intraday traders work with share prices in a similar way, except that prices can move very quickly and losses can happen just as quickly as gains."
     },
     {
       "type": "quiz",
@@ -80,7 +101,8 @@
         "Managed Investor Service",
         "Margin Intraday Square-off"
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "Some brokers use the label MIS (Margin Intraday Square-off) for intraday orders."
     },
     {
       "type": "quiz",
@@ -91,7 +113,8 @@
         "Prices can move quickly and losses can happen just as quickly.",
         "It does not require any decisions."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "Intraday traders work with share prices in a similar way, except that prices can move very quickly and losses can happen just as quickly as gains."
     }
   ],
   "previousLesson": "l27",

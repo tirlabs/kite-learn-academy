@@ -43,7 +43,8 @@
         "An investor opens a broker app.",
         "A share is added to a watchlist."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "When a buyer and seller agree through the exchange's system, a trade is executed ."
     },
     {
       "type": "quiz",
@@ -54,7 +55,8 @@
         "The stock exchange's trading system.",
         "The bank's cashier."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "This means the buy and sell orders have matched."
     },
     {
       "type": "quiz",
@@ -65,7 +67,8 @@
         "The order may remain open until it can be matched or is cancelled or expires.",
         "Your Demat account closes."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "If sellers are asking for more than ₹200, it may remain open until a matching seller appears or the order expires or is cancelled."
     },
     {
       "type": "quiz",
@@ -76,7 +79,8 @@
         "The broker chooses a new share for the buyer.",
         "The exchange guarantees a profit."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "After a trade is executed, the clearing and settlement process makes sure the buyer pays and the seller delivers the shares."
     },
     {
       "type": "quiz",
@@ -87,7 +91,8 @@
         "A watchlist entry means you own the share.",
         "A seller does not need to deliver shares."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "The order, trade and final holding are related, but they are not the same thing."
     }
   ],
   "previousLesson": "l17",

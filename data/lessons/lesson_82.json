@@ -11,6 +11,34 @@
       "value": "Diversification means spreading your investments across different companies, industries or asset classes instead of depending on a single investment. The purpose is to reduce concentration risk: the damage that can happen when too much of your money is exposed to one company, sector or type of asset."
     },
     {
+      "type": "diagram",
+      "layout": "visual-grid",
+      "title": "Diversification across companies and sectors",
+      "records": [
+        {
+          "title": "Banking",
+          "question": "One source of business and economic exposure.",
+          "description": "One source of business and economic exposure."
+        },
+        {
+          "title": "Information technology",
+          "question": "A different set of customers, costs and business drivers.",
+          "description": "A different set of customers, costs and business drivers."
+        },
+        {
+          "title": "Healthcare",
+          "question": "Different demand patterns and risks.",
+          "description": "Different demand patterns and risks."
+        },
+        {
+          "title": "Consumer goods",
+          "question": "Another set of business and market influences.",
+          "description": "Another set of business and market influences."
+        }
+      ],
+      "caption": "Illustrative sectors only. Diversification can reduce concentration risk but cannot eliminate investment risk."
+    },
+    {
       "type": "story",
       "value": "<strong>Imagine This:</strong> If you carry ten eggs in one basket and drop it, you may lose all ten. If you divide them among several baskets, one accident is less likely to destroy the entire supply. Diversification applies the same idea to investing: avoid putting all your financial eggs in one place."
     },
@@ -47,7 +75,8 @@
         "Ensure all holdings rise together",
         "Avoid researching investments"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "The purpose is to reduce concentration risk: the damage that can happen when too much of your money is exposed to one company, sector or type of asset."
     },
     {
       "type": "quiz",
@@ -58,7 +87,8 @@
         "They have different company names",
         "They trade at different prices"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Ten IT companies may all be affected by similar technology spending conditions."
     },
     {
       "type": "quiz",
@@ -69,7 +99,8 @@
         "A fund cannot lose value",
         "A fund's name reveals every holding"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Two mutual funds may also hold many of the same large companies."
     },
     {
       "type": "quiz",
@@ -80,7 +111,8 @@
         "Only when holding five stocks",
         "Only for large portfolios"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "During a broad market decline, many shares and funds may fall together."
     },
     {
       "type": "quiz",
@@ -91,7 +123,8 @@
         "Only the fund names",
         "Only recent returns"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Diversification means spreading your investments across different companies, industries or asset classes instead of depending on a single investment."
     }
   ],
   "previousLesson": "l81",

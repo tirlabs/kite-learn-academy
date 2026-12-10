@@ -11,6 +11,29 @@
       "value": "Stock exchanges use price bands and other trading controls for certain securities to help manage unusually sharp price movements. Two terms you may see are <strong>Upper Circuit</strong> and <strong>Lower Circuit</strong>. They refer to the upper and lower price limits within which a stock is permitted to trade during a session, where such limits apply."
     },
     {
+      "type": "diagram",
+      "layout": "visual-grid",
+      "title": "Upper and lower price limits",
+      "records": [
+        {
+          "title": "Upper price limit",
+          "question": "The applicable upper boundary for trading during the relevant session.",
+          "description": "The applicable upper boundary for trading during the relevant session."
+        },
+        {
+          "title": "Trading range",
+          "question": "Prices may move within the permitted range; the limits are not price targets.",
+          "description": "Prices may move within the permitted range; the limits are not price targets."
+        },
+        {
+          "title": "Lower price limit",
+          "question": "The applicable lower boundary. The permitted range and trading rules depend on exchange rules and the security.",
+          "description": "The applicable lower boundary. The permitted range and trading rules depend on exchange rules and the security."
+        }
+      ],
+      "caption": "Illustrative explanation only. Applicable price bands and trading rules vary by security and exchange."
+    },
+    {
       "type": "story",
       "value": "<strong>Imagine This:</strong> A road may have a speed limit to help manage traffic and reduce the danger of extreme driving. In a similar way, a stock's applicable price band sets a boundary for how far its trading price can move during a session. It does not decide whether the company is good or bad."
     },
@@ -47,7 +70,8 @@
         "The price at which every investor must sell.",
         "The company's target price."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "The Upper Circuit is the highest permitted trading price for the session under the applicable price band."
     },
     {
       "type": "quiz",
@@ -58,7 +82,8 @@
         "₹205",
         "₹210"
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "For example: Suppose a stock's previous close is ₹100 and its applicable price band is 10% on either side."
     },
     {
       "type": "quiz",
@@ -69,7 +94,8 @@
         "The stock price automatically returns to its previous close.",
         "The company must buy all outstanding shares."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "If it reaches its Lower Circuit, sellers may want to exit, but there may be few or no buyers."
     },
     {
       "type": "quiz",
@@ -80,7 +106,8 @@
         "No, the applicable limits can differ according to exchange rules and the security.",
         "No, because stocks have no trading limits."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "Price bands are not identical for every stock and can vary according to exchange rules and the security."
     },
     {
       "type": "quiz",
@@ -91,7 +118,8 @@
         "They prove that a company is financially strong.",
         "They are trading controls, not a guarantee against loss or a buy/sell signal."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "Think of circuit limits as trading boundaries for a session, not as a signal to buy or sell."
     }
   ],
   "previousLesson": "l37",

@@ -63,7 +63,8 @@
         "A promise markets will rise",
         "A qualification to predict prices"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Congratulations on completing all 100 lessons."
     },
     {
       "type": "quiz",
@@ -74,7 +75,8 @@
         "Ignoring risk",
         "Borrowing to invest"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Asking these questions is more valuable than rushing into a trade."
     },
     {
       "type": "quiz",
@@ -85,7 +87,8 @@
         "Assume every market claim is true",
         "Ignore changes in goals"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "In the same way, completing this course does not make you an expert investor; it gives you a starting point to understand financial ideas and ask better questions."
     },
     {
       "type": "quiz",
@@ -96,7 +99,8 @@
         "Only in the first year",
         "Only when using charts"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Completing a course does not guarantee investment success or make anyone an expert."
     },
     {
       "type": "quiz",
@@ -107,7 +111,8 @@
         "Trade every day",
         "Follow rumours"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "In the same way, completing this course does not make you an expert investor; it gives you a starting point to understand financial ideas and ask better questions."
     }
   ],
   "previousLesson": "l99",

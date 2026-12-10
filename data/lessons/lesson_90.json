@@ -51,7 +51,8 @@
         "Guarantee profits",
         "Copy another investor"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "An investment strategy brings together the ideas you have learned into a clear way of making decisions."
     },
     {
       "type": "quiz",
@@ -62,7 +63,8 @@
         "A random target price",
         "The latest rumour"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Start with your goal and time horizon."
     },
     {
       "type": "quiz",
@@ -73,7 +75,8 @@
         "Only social media followers",
         "Only today's price movement"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "You review its recent revenue and profit, check debt and cash flow, compare its valuation with the business outlook, and identify possible risks."
     },
     {
       "type": "quiz",
@@ -84,7 +87,8 @@
         "To avoid reading company information",
         "To ensure the company pays dividends"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "You then decide whether it fits your portfolio and what allocation is sensible."
     },
     {
       "type": "quiz",
@@ -95,7 +99,8 @@
         "Never after the first purchase",
         "Only when a friend suggests it"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Revisit it periodically and when important circumstances change."
     }
   ],
   "previousLesson": "l89",

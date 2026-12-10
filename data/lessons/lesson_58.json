@@ -11,6 +11,29 @@
       "value": "The <strong>Moving Average Convergence Divergence (MACD)</strong> is a technical indicator used to study trend direction and momentum. It compares two Exponential Moving Averages (EMAs) to help traders observe whether momentum may be strengthening or weakening."
     },
     {
+      "type": "diagram",
+      "layout": "visual-grid",
+      "title": "The three parts of MACD",
+      "records": [
+        {
+          "title": "MACD line",
+          "question": "The difference between two exponential moving averages.",
+          "description": "The difference between two exponential moving averages."
+        },
+        {
+          "title": "Signal line",
+          "question": "An average of the MACD line, used for comparison.",
+          "description": "An average of the MACD line, used for comparison."
+        },
+        {
+          "title": "Histogram",
+          "question": "Shows the distance between the MACD line and signal line.",
+          "description": "Shows the distance between the MACD line and signal line."
+        }
+      ],
+      "caption": "Conceptual illustration. Indicator settings can differ."
+    },
+    {
       "type": "story",
       "value": "<strong>Imagine This:</strong> While riding a bicycle downhill, your direction tells you where you are going, while your speed tells you how quickly you are moving. MACD is designed to help traders look at both the direction and momentum of price movement."
     },
@@ -47,7 +70,8 @@
         "Dividend eligibility.",
         "The number of outstanding shares."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "The Moving Average Convergence Divergence (MACD) is a technical indicator used to study trend direction and momentum."
     },
     {
       "type": "quiz",
@@ -58,7 +82,8 @@
         "The stock's high and low only.",
         "The bid price and ask price."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "The MACD Line is the difference between these two averages."
     },
     {
       "type": "quiz",
@@ -69,7 +94,8 @@
         "A 9-period EMA of the MACD Line.",
         "The 26-week highest price."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "A standard MACD setup uses a 12-period EMA and a 26-period EMA."
     },
     {
       "type": "quiz",
@@ -80,7 +106,8 @@
         "The stock has become risk-free.",
         "It may indicate improving upward momentum."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "For example: If the MACD Line crosses above the Signal Line, some traders interpret it as a possible improvement in upward momentum."
     },
     {
       "type": "quiz",
@@ -91,7 +118,8 @@
         "It measures only company profit.",
         "It cannot be displayed on a daily chart."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "In a sideways market, the lines can cross repeatedly and produce signals that do not lead to a sustained move."
     }
   ],
   "previousLesson": "l57",

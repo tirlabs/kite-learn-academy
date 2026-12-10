@@ -11,6 +11,35 @@
       "value": "A portfolio is the complete collection of investments you own. Building a good portfolio is not simply about collecting shares that look attractive individually. It is about choosing investments that work together, match your goals and spread exposure across different sources of risk."
     },
     {
+      "type": "diagram",
+      "layout": "portfolio-overlap",
+      "title": "Look inside your portfolio to spot overlapping investments",
+      "portfolioLabel": "One investor portfolio",
+      "holdings": [
+        {
+          "title": "Direct share",
+          "subtitle": "Nova Energy",
+          "description": "One company held directly.",
+          "kind": "direct"
+        },
+        {
+          "title": "Mutual Fund A",
+          "subtitle": "Alpha Bank · Nova Tech",
+          "description": "Fund A owns shares in two companies.",
+          "kind": "fund"
+        },
+        {
+          "title": "Mutual Fund B",
+          "subtitle": "Alpha Bank · Nova Pharma",
+          "description": "Fund B also owns Alpha Bank.",
+          "kind": "fund"
+        }
+      ],
+      "overlap": "Alpha Bank appears in both funds. You have exposure to it through two different investments.",
+      "takeaway": "Count the underlying companies and risks, not just the number of funds or investment names.",
+      "caption": "Fictional example. Fund holdings are simplified to show overlap; actual funds may hold many securities and their portfolios can change."
+    },
+    {
       "type": "story",
       "value": "<strong>Imagine This:</strong> A football team cannot succeed with only strikers. It also needs defenders, midfielders and a goalkeeper. Each player has a role, and the team needs balance. A portfolio is similar: different investments can serve different purposes, such as growth, stability and liquidity."
     },
@@ -47,7 +76,8 @@
         "A list of market headlines",
         "A company's annual report"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "A portfolio is the complete collection of investments you own."
     },
     {
       "type": "quiz",
@@ -58,7 +88,8 @@
         "To guarantee that prices rise",
         "To avoid setting goals"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "A portfolio is similar: different investments can serve different purposes, such as growth, stability and liquidity."
     },
     {
       "type": "quiz",
@@ -69,7 +100,8 @@
         "They are purchased on separate dates",
         "They have different NAVs"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Two different funds may own many of the same shares."
     },
     {
       "type": "quiz",
@@ -80,7 +112,8 @@
         "Only its popularity",
         "Only the date it was purchased"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "If one holding grows much larger than the others, it can change the portfolio's risk even if you did not buy more of it."
     },
     {
       "type": "quiz",
@@ -91,7 +124,8 @@
         "Yes, if every holding is a share",
         "Only during bull markets"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Too many investments can make monitoring difficult, while too few or highly similar holdings can create concentration."
     }
   ],
   "previousLesson": "l86",

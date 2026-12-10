@@ -43,7 +43,8 @@
         "Savings and Equity Bureau of India",
         "Securities and Earnings Bank of India"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "In India, the main regulator for the securities market is the Securities and Exchange Board of India (SEBI) ."
     },
     {
       "type": "quiz",
@@ -54,7 +55,8 @@
         "To guarantee profits on investments.",
         "To decide which company must become successful."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "In India, the main regulator for the securities market is the Securities and Exchange Board of India (SEBI) ."
     },
     {
       "type": "quiz",
@@ -65,7 +67,8 @@
         "Suspected market manipulation or misleading information.",
         "A company's choice of office furniture."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "SEBI can look into suspected wrongdoing, such as market manipulation or misleading information."
     },
     {
       "type": "quiz",
@@ -76,7 +79,8 @@
         "No, investments can still rise or fall in value.",
         "Yes, if an investor uses a broker's app."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "It cannot promise that a company will do well, that a share price will rise or that investors will never lose money."
     },
     {
       "type": "quiz",
@@ -87,7 +91,8 @@
         "They stop companies from competing.",
         "They remove the need for investors to learn."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "These rules help make sure that important information is shared and that market participants follow fair practices."
     }
   ],
   "previousLesson": "l13",

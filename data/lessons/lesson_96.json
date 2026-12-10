@@ -51,7 +51,8 @@
         "A broker password",
         "A type of mutual fund"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "A corporate action is an event announced by a company that affects its shareholders or the company's share structure."
     },
     {
       "type": "quiz",
@@ -62,7 +63,8 @@
         "All shareholders must sell",
         "The exchange closes"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Bonus issue: Eligible shareholders receive additional shares without paying for those shares."
     },
     {
       "type": "quiz",
@@ -73,7 +75,8 @@
         "It stays exactly the same",
         "It becomes zero"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Stock split: Each existing share is divided into a larger number of shares, with the face value per share reduced proportionately."
     },
     {
       "type": "quiz",
@@ -84,7 +87,8 @@
         "Sell shares at a guaranteed profit",
         "Avoid market risk"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Rights issue: Eligible existing shareholders are offered an opportunity to buy additional shares, usually at specified terms."
     },
     {
       "type": "quiz",
@@ -95,7 +99,8 @@
         "To avoid checking holdings",
         "To guarantee an allotment"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "When a corporate action is announced, read the official company or stock-exchange notice."
     }
   ],
   "previousLesson": "l95",

@@ -47,7 +47,8 @@
         "The amount of cash a company keeps.",
         "The guaranteed return from a share."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Volatility describes how much and how quickly a stock's price moves over a period of time."
     },
     {
       "type": "quiz",
@@ -58,7 +59,8 @@
         "A stock moving between ₹100 and ₹130 in a week.",
         "Both stocks must have the same volatility."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "Stock B moves between ₹100 and ₹130 during the same period."
     },
     {
       "type": "quiz",
@@ -69,7 +71,8 @@
         "No, volatility means prices only fall.",
         "Only when a company pays a dividend."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Volatility is about the size and pattern of price movements, not whether the direction is upward or downward."
     },
     {
       "type": "quiz",
@@ -80,7 +83,8 @@
         "No, volatility measures price movement, while investment risk includes other possible losses and problems.",
         "No, because volatility is unrelated to prices."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "Volatility is not the same as the overall risk of an investment."
     },
     {
       "type": "quiz",
@@ -91,7 +95,8 @@
         "Ignore the possible downside.",
         "Understand the reasons for the movement and consider whether you can handle the risk."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "Consider whether you can handle the possible changes before investing."
     }
   ],
   "previousLesson": "l39",

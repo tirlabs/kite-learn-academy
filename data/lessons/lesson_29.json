@@ -3,7 +3,7 @@
   "title": "Order Book, Holdings & Positions",
   "module": " Module 3 - Buying Your First Stock",
   "order": "Page 29 of 100",
-  "readingTime": "2 mins read",
+  "readingTime": "5 mins read",
   "difficulty": "Level: Beginner",
   "blocks": [
     {
@@ -39,6 +39,57 @@
       "value": "Remember: Orders shows the instructions you placed, Holdings generally shows securities you own, and Positions shows your current market positions. If something is unclear, check the status and details in your broker's app."
     },
     {
+      "type": "p",
+      "value": "An order can be rejected, remain open, be partly executed or be fully executed. If only part of your quantity is matched, the completed quantity is a trade and the remaining quantity may stay open. You can usually modify or cancel the remaining open quantity, subject to exchange rules and the order's status. A cancellation request is not complete until the app confirms the cancellation; a trade already executed cannot be cancelled."
+    },
+    {
+      "type": "example",
+      "value": "<strong>Partial execution:</strong> You place a buy order for 10 shares. Sellers are available for only 6 at your limit price, so 6 shares are executed and 4 remain open. Check the executed quantity and remaining quantity separately. If you cancel the remaining 4, you still own the 6 shares that were already traded, subject to settlement."
+    },
+    {
+      "type": "p",
+      "value": "For most equity cash-market trades in India, the standard rolling settlement cycle is T+1: T is the trade day and settlement normally takes place on the next working day. Saturdays, Sundays and exchange or bank holidays affect the calendar. An optional T+0 cycle is available only for eligible securities and participating arrangements; it is not the default for every share or every investor. Check the exchange and broker information for the particular trade."
+    },
+    {
+      "type": "p",
+      "value": "After a trade is executed, the broker should provide a trade confirmation and a contract note. Securities are credited to the buyer's Demat account through the settlement process. You may see a trade in the app before it appears as a settled holding. Check the trade date, settlement status and Demat statement rather than assuming that an order confirmation and a settled holding are the same thing."
+    },
+    {
+      "type": "tip",
+      "value": "If an order is rejected, read the rejection reason before trying again. Common reasons can include insufficient funds or margin, an invalid price or quantity, a trading restriction, a circuit limit or a security-specific rule. Do not repeatedly resubmit without understanding the reason."
+    },
+    {
+      "type": "diagram",
+      "layout": "branches",
+      "title": "An order can have different outcomes",
+      "start": {
+        "title": "Order placed",
+        "description": "You submit the stock, quantity, order type and price if applicable."
+      },
+      "branches": [
+        {
+          "label": "Fully or partly executed",
+          "title": "Trade record created",
+          "description": "The executed quantity appears in your trade records. Any unfilled quantity may remain open or be cancelled."
+        },
+        {
+          "label": "Still pending",
+          "title": "Order remains open",
+          "description": "No trade has happened for the unfilled quantity. Check the order status."
+        },
+        {
+          "label": "Rejected or cancelled",
+          "title": "No execution for that quantity",
+          "description": "Check the reason or cancellation status before placing another order."
+        }
+      ],
+      "finish": {
+        "title": "Settlement and account updates",
+        "description": "Executed trades go through clearing and settlement. Funds ledger and Demat holdings update as applicable."
+      },
+      "caption": "An order being placed is not the same as a trade being executed. Check the final order status and transaction records."
+    },
+    {
       "type": "quiz",
       "question": "What does the Order Book show?",
       "choices": [
@@ -47,7 +98,8 @@
         "Only the money in your bank account.",
         "The company's annual report."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "The Order Book shows the buy and sell orders you have placed."
     },
     {
       "type": "quiz",
@@ -58,7 +110,8 @@
         "Holdings",
         "Search"
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "If it is matched and the trade is settled, the shares are credited to your Demat Account and generally appear in Holdings."
     },
     {
       "type": "quiz",
@@ -69,7 +122,8 @@
         "Only your favourite companies.",
         "Only your bank deposits."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "This often includes intraday trades and may also show other open or unsettled positions, depending on the broker and product."
     },
     {
       "type": "quiz",
@@ -80,7 +134,8 @@
         "The order has been cancelled.",
         "The order has not been fully completed yet."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "An order can be rejected, remain open, be partly executed or be fully executed."
     },
     {
       "type": "quiz",
@@ -91,7 +146,8 @@
         "A Watchlist proves that you own a share.",
         "A rejected order means the shares are in your Demat Account."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Remember: Orders shows the instructions you placed, Holdings generally shows securities you own, and Positions shows your current market positions."
     }
   ],
   "previousLesson": "l28",

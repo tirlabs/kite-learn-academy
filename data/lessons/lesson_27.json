@@ -43,7 +43,8 @@
         "They are transferred to the broker's personal account.",
         "They become a bank deposit."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "In a delivery trade, you generally pay for the shares and, after settlement, they are held in your Demat Account."
     },
     {
       "type": "quiz",
@@ -54,7 +55,8 @@
         "Current National Capital",
         "Cash Not Confirmed"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Some brokers use the label CNC (Cash and Carry) for delivery orders in shares."
     },
     {
       "type": "quiz",
@@ -65,7 +67,8 @@
         "To own shares as an investment beyond the trading day.",
         "To make every trade an intraday trade."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "Delivery investing is about owning shares rather than trying to finish a trade on the same day."
     },
     {
       "type": "quiz",
@@ -76,7 +79,8 @@
         "Yes, if it is in the NIFTY 50.",
         "No, the business and share price can still change."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "You may choose to hold them for several years, review the company from time to time and sell if your decision or needs change."
     },
     {
       "type": "quiz",
@@ -87,7 +91,8 @@
         "It guarantees that the share price will rise.",
         "It means the shares are held only in a bank account."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "In a delivery trade, you generally pay for the shares and, after settlement, they are held in your Demat Account."
     }
   ],
   "previousLesson": "l26",

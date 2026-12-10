@@ -47,7 +47,8 @@
         "Dividend with share price.",
         "Debt with annual sales."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "The basic formula is: P/B Ratio = Market Price per Share ÷ Book Value per Share ."
     },
     {
       "type": "quiz",
@@ -58,7 +59,8 @@
         "2",
         "100"
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "Let's calculate it: A company has book value per share of ₹100 and its stock trades at ₹150."
     },
     {
       "type": "quiz",
@@ -69,7 +71,8 @@
         "The company has guaranteed losses.",
         "The stock cannot be traded."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "The basic formula is: P/B Ratio = Market Price per Share ÷ Book Value per Share ."
     },
     {
       "type": "quiz",
@@ -80,7 +83,8 @@
         "Their share prices do not change.",
         "Important value from brands, software or other intangible resources may not be fully reflected in book value."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "It can be less informative for businesses whose value comes mainly from brands, software, research, people or other intangible resources that may not be fully reflected in book value."
     },
     {
       "type": "quiz",
@@ -91,7 +95,8 @@
         "It guarantees the minimum share price.",
         "It includes only cash in the bank."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Book value is an accounting measure, not necessarily the amount you could receive by selling all the company's assets."
     }
   ],
   "previousLesson": "l72",

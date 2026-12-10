@@ -3,7 +3,7 @@
   "title": "Taxes on Stock Market Investments",
   "module": " Module 9 - Advanced Investing & Your Journey",
   "order": "Page 95 of 100",
-  "readingTime": 4,
+  "readingTime": 7,
   "difficulty": "Level: Intermediate",
   "blocks": [
     {
@@ -39,6 +39,57 @@
       "value": "Tax rates, thresholds, exemptions and reporting requirements can change. This lesson explains basic concepts, not current tax rates or personal tax advice. Check the latest Income Tax Department guidance or consult a qualified tax professional for your situation."
     },
     {
+      "type": "p",
+      "value": "<strong>Reading a contract note:</strong> A contract note is the broker's formal record of trades executed for your account. It normally identifies the trade date, security, buy or sell side, quantity, execution price, trade or order references, brokerage and applicable statutory or exchange charges. Check that the client code, security, quantity, price and trades match the orders you placed. A contract note is generally issued within 24 hours of the trade; keep it for your records."
+    },
+    {
+      "type": "example",
+      "value": "<strong>Simple trade-cost example:</strong> Suppose you buy shares for a total traded value of ₹10,000. Your contract note may show brokerage and applicable charges such as STT, exchange transaction charges, GST, stamp duty and other levies. When you later sell, additional charges may apply, including a depository participant debit charge where applicable. The exact items and amounts depend on the transaction, exchange, broker tariff and current rules. Add the actual charges from your contract note; do not rely on a generic online estimate."
+    },
+    {
+      "type": "p",
+      "value": "<strong>Understanding the funds ledger:</strong> The broker's ledger records money credited to and debited from your trading account. Entries may include funds added or withdrawn, purchase and sale obligations, brokerage, taxes, other charges, and adjustments. Compare ledger entries with your contract notes and bank transfers. A Demat transaction statement is different: it records securities credited to or debited from your Demat account. A holdings screen is a current view, while statements provide a record of transactions over a period."
+    },
+    {
+      "type": "p",
+      "value": "After a sale, distinguish between the trade value, the net funds credited after charges, the amount available for further trading and the amount currently withdrawable. These may differ because of settlement timing, open orders, obligations, broker processes or funds already used. Check the ledger and withdrawal screen for the actual amount and availability date."
+    },
+    {
+      "type": "p",
+      "value": "If a contract note or statement contains a trade you do not recognise, an incorrect quantity or price, an unexplained charge or an unauthorised securities debit, raise it promptly with the broker or depository through official contact details. Keep the contract note, order/trade references, screenshots and relevant statements. If the issue is not resolved, use the exchange or SEBI investor grievance mechanism applicable to the complaint."
+    },
+    {
+      "type": "tip",
+      "value": "Keep a monthly record folder containing contract notes, funds ledger, Demat transaction statements, bank proofs, dividend records and tax-related documents. Reconcile the broker's records with your own orders and bank account regularly."
+    },
+    {
+      "type": "warning",
+      "value": "Charge names and rates can change, and brokers may have different brokerage plans. This lesson explains what to look for, not a fixed fee schedule. Always check your broker's current tariff sheet and the actual contract note for the trade."
+    },
+    {
+      "type": "diagram",
+      "layout": "comparison",
+      "title": "Three records, three different checks",
+      "records": [
+        {
+          "title": "Contract note",
+          "question": "What trade took place?",
+          "description": "Executed trades, trade details and applicable charges."
+        },
+        {
+          "title": "Broker ledger",
+          "question": "What happened to my money?",
+          "description": "Money credited or debited, charges and the resulting account balance."
+        },
+        {
+          "title": "Demat statement",
+          "question": "What happened to my shares?",
+          "description": "Securities credited to or debited from your Demat account."
+        }
+      ],
+      "caption": "Compare these records with your order and trade history. The contract note explains the trade; the ledger explains money movements; the Demat statement explains securities movements."
+    },
+    {
       "type": "quiz",
       "question": "Which factor can affect the tax treatment of an investment gain?",
       "choices": [
@@ -47,7 +98,8 @@
         "The colour of the app",
         "The day of the week only"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "The treatment depends on the type of income, the investment, how long it was held, the transaction and the tax rules that apply for the relevant financial year."
     },
     {
       "type": "quiz",
@@ -58,7 +110,8 @@
         "Opening a Demat account",
         "Depositing cash"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "They are not the same as a capital gain from selling an investment."
     },
     {
       "type": "quiz",
@@ -69,7 +122,8 @@
         "A dividend is brokerage",
         "A capital gain is paid by the exchange"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "They are not the same as a capital gain from selling an investment."
     },
     {
       "type": "quiz",
@@ -80,7 +134,8 @@
         "To change share prices",
         "To avoid every tax"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Keep a monthly record folder containing contract notes, funds ledger, Demat transaction statements, bank proofs, dividend records and tax-related documents."
     },
     {
       "type": "quiz",
@@ -91,7 +146,8 @@
         "Ignore the holding period",
         "Use a social media comment"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "The treatment depends on the type of income, the investment, how long it was held, the transaction and the tax rules that apply for the relevant financial year."
     }
   ],
   "previousLesson": "l94",

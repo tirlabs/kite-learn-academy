@@ -47,7 +47,8 @@
         "The interest paid on a bank loan.",
         "The market price of a share."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "A Dividend is a distribution of a portion of a company's profits or accumulated reserves to its shareholders, subject to applicable laws and approvals."
     },
     {
       "type": "quiz",
@@ -58,7 +59,8 @@
         "₹300",
         "₹3,000"
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "If a company declares a dividend of ₹5 per share and you own 100 eligible shares, the gross dividend would be ₹500, before any applicable tax withholding."
     },
     {
       "type": "quiz",
@@ -69,7 +71,8 @@
         "Revenue with debt.",
         "EPS with number of employees."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "The Dividend Yield compares the annual dividend per share with the current market price per share."
     },
     {
       "type": "quiz",
@@ -80,7 +83,8 @@
         "It is decided by the stock exchange.",
         "The board generally recommends it for shareholder approval at the AGM."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "In India, a final dividend recommended by the board is generally placed before shareholders for approval at the Annual General Meeting."
     },
     {
       "type": "quiz",
@@ -91,7 +95,8 @@
         "It means the company has no debt.",
         "It proves that future dividends will increase."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "A high dividend yield can also result from a falling share price, so investigate why the yield is high."
     }
   ],
   "previousLesson": "l75",

@@ -11,6 +11,32 @@
       "value": "Trading volume tells you how many shares changed hands during a period. <strong>Volume Analysis</strong> means studying that activity alongside price movement. It can help you understand whether a price move involved relatively high or low participation compared with the stock's usual trading activity."
     },
     {
+      "type": "diagram",
+      "layout": "price-volume",
+      "title": "Read price movement and trading volume together",
+      "prices": [
+        100,
+        103,
+        101,
+        106,
+        108,
+        105,
+        111,
+        109
+      ],
+      "volumes": [
+        18,
+        25,
+        16,
+        38,
+        30,
+        52,
+        44,
+        35
+      ],
+      "caption": "Fictional example. Each volume bar aligns with the same period in the price chart. Volume shows how many shares were traded, not how many buyers or sellers there were."
+    },
+    {
       "type": "story",
       "value": "<strong>Imagine This:</strong> Two public meetings make the same announcement. One is attended by 20 people and the other by 2,000. The second meeting involved much more participation. In the stock market, volume helps you see how many shares were traded while a price movement was taking place."
     },
@@ -47,7 +73,8 @@
         "Counting only the number of buyers.",
         "Predicting the exact closing price."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Volume Analysis means studying that activity alongside price movement."
     },
     {
       "type": "quiz",
@@ -58,7 +85,8 @@
         "The move has attracted stronger trading participation.",
         "The stock cannot fall again."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "When a stock rises and volume is higher than usual, some traders see this as evidence that the upward move has attracted stronger participation."
     },
     {
       "type": "quiz",
@@ -69,7 +97,8 @@
         "The company must have reported a loss.",
         "The exchange has stopped matching orders."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "If the price rises on unusually low volume, they may be more cautious because fewer shares were traded during the move."
     },
     {
       "type": "quiz",
@@ -80,7 +109,8 @@
         "The number of people who viewed the stock.",
         "The quantity of shares traded; each completed trade has both a buyer and seller."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "Also remember that every completed trade has both a buyer and a seller; volume measures shares traded, not a simple count of buyers versus sellers."
     },
     {
       "type": "quiz",
@@ -91,7 +121,8 @@
         "Without considering the company or market.",
         "As a direct measure of company profit."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Volume Analysis means studying that activity alongside price movement."
     }
   ],
   "previousLesson": "l62",

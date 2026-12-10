@@ -75,7 +75,8 @@
         "Considering valuation",
         "Matching investments to goals"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Investing without research — Buying without understanding what the business does or how it makes money."
     },
     {
       "type": "quiz",
@@ -86,7 +87,8 @@
         "It removes market risk",
         "It guarantees dividend income"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Chasing rising prices — Buying mainly because a share is going up and fearing that you will miss out (FOMO)."
     },
     {
       "type": "quiz",
@@ -97,7 +99,8 @@
         "Only if it is a small company",
         "Only when markets are closed"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "One common mistake is confusing a good company with a good investment at any price."
     },
     {
       "type": "quiz",
@@ -108,7 +111,8 @@
         "Sell every holding immediately",
         "Buy more automatically"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Review company announcements, financial results and the original reason for investing rather than relying only on the chart or a message from someone else."
     },
     {
       "type": "quiz",
@@ -119,7 +123,8 @@
         "It prevents diversification",
         "It removes tax obligations"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Risking essential money — Investing money needed for rent, fees, medical needs or other near-term expenses."
     }
   ],
   "previousLesson": "l88",

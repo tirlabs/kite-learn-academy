@@ -3,7 +3,7 @@
   "title": "Opening a Demat & Trading Account",
   "module": " Module 3 - Buying Your First Stock",
   "order": "Page 22 of 100",
-  "readingTime": "2 mins read",
+  "readingTime": "4 mins read",
   "difficulty": "Level: Beginner",
   "blocks": [
     {
@@ -23,6 +23,34 @@
       "value": "You may also need to provide a photograph, signature, bank proof or other details depending on the broker and your situation. The exact documents and verification steps can change. Always follow the current instructions on the broker's official website or app. Never share your passwords, PINs or one-time passwords with someone claiming to help you open an account."
     },
     {
+      "type": "diagram",
+      "layout": "application-form",
+      "title": "What information might an account application ask for?",
+      "fields": [
+        {
+          "title": "Personal details",
+          "description": "Name, date of birth and contact details."
+        },
+        {
+          "title": "Identity and address",
+          "description": "PAN and the identity/address details required for KYC."
+        },
+        {
+          "title": "Bank details",
+          "description": "Your own bank account information for payment and settlement."
+        },
+        {
+          "title": "Supporting details",
+          "description": "Photograph, signature or other documents, if required."
+        },
+        {
+          "title": "Verification and consent",
+          "description": "Complete the accepted verification steps and review the account documents before submitting."
+        }
+      ],
+      "caption": "Illustrative information categories only. Actual fields, documents and verification methods vary by broker, account type and applicable requirements."
+    },
+    {
       "type": "example",
       "value": "<strong>For example:</strong> You apply through a broker's official app. You enter your details, complete the identity checks, provide the required bank information and accept the account documents. The broker reviews your application. Once it is approved and activated, you can log in and use the account according to its terms."
     },
@@ -35,6 +63,54 @@
       "value": "Use only the broker's official website or app, provide correct details and complete the verification yourself. Do not rush into your first trade just because your account is ready."
     },
     {
+      "type": "p",
+      "value": "Before submitting the application, check that you are using the broker's official website or app and that the broker is registered with SEBI. Read the tariff sheet, account terms and the rights and obligations document. Ask which charges apply to account opening, annual maintenance, transactions and depository services. Save copies of the completed forms and account-opening confirmation."
+    },
+    {
+      "type": "p",
+      "value": "After activation, check that you can log in securely and that your name, PAN, bank account, mobile number and email address are correct. Enable available security features, use a unique password and never share your login details, OTP or TPIN. Keep your mobile number and email updated so that you receive transaction alerts."
+    },
+    {
+      "type": "example",
+      "value": "<strong>Before your first purchase:</strong> Confirm that the account is active, your bank account is linked, you understand how to add funds, you can find the broker's help and support details, and you know where to view contract notes and account statements. You can learn the app without placing a trade."
+    },
+    {
+      "type": "p",
+      "value": "A Demat account can also have a nominee. A nominee is the person you designate to help facilitate the transfer of securities after your death, subject to the applicable legal process. Review the nomination option during account opening or later, and update it if your circumstances change. Understand the broker or depository's current nomination or opt-out procedure."
+    },
+    {
+      "type": "tip",
+      "value": "Keep a simple account-opening folder: KYC and account documents, tariff sheet, client ID, broker and DP contact details, nomination status and instructions for accessing statements. Never store passwords or TPIN in an unprotected document."
+    },
+    {
+      "type": "diagram",
+      "layout": "timeline",
+      "title": "From application to an active account",
+      "milestones": [
+        {
+          "title": "Choose a registered broker",
+          "description": "Compare services, charges and support; verify registration."
+        },
+        {
+          "title": "Complete KYC",
+          "description": "Provide required identity, address, PAN and bank details."
+        },
+        {
+          "title": "Complete verification",
+          "description": "Finish the broker’s in-person, video or digital verification process."
+        },
+        {
+          "title": "Account activation",
+          "description": "Receive confirmation and securely set up access."
+        },
+        {
+          "title": "Prepare to invest",
+          "description": "Understand the app, add funds when ready and review security settings."
+        }
+      ],
+      "caption": "Exact steps and verification methods vary by broker. Account activation does not mean you must immediately place an order."
+    },
+    {
       "type": "quiz",
       "question": "What is the main purpose of KYC when opening an account?",
       "choices": [
@@ -43,7 +119,8 @@
         "To guarantee investment returns.",
         "To choose shares for the customer."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Keep a simple account-opening folder: KYC and account documents, tariff sheet, client ID, broker and DP contact details, nomination status and instructions for accessing statements."
     },
     {
       "type": "quiz",
@@ -54,7 +131,8 @@
         "Vehicle registration number",
         "School roll number"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "In India, this usually involves your PAN, identity and address details, mobile number, email address and bank account information."
     },
     {
       "type": "quiz",
@@ -65,7 +143,8 @@
         "To connect the account for payments and settlements as required.",
         "To replace your PAN."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "Before your first purchase: Confirm that the account is active, your bank account is linked, you understand how to add funds, you can find the broker's help and support details, and you know where to view contract notes and account statements."
     },
     {
       "type": "quiz",
@@ -76,7 +155,8 @@
         "Send it to the company whose shares you want.",
         "Keep it private and never share it with callers or strangers."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "Enable available security features, use a unique password and never share your login details, OTP or TPIN."
     },
     {
       "type": "quiz",
@@ -87,7 +167,8 @@
         "Ignore all account documents.",
         "Assume every investment is safe."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Take time to understand the app, charges, account terms and risks first."
     }
   ],
   "previousLesson": "l21",

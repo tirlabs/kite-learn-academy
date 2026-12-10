@@ -43,7 +43,8 @@
         "1992",
         "2005"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "The key idea is: 1875. Review the lesson section above to see how this applies."
     },
     {
       "type": "quiz",
@@ -54,7 +55,8 @@
         "A Demat account.",
         "A type of bank deposit."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Keep these two ideas separate: BSE is a stock exchange; SENSEX is an index."
     },
     {
       "type": "quiz",
@@ -65,7 +67,8 @@
         "The selected group of shares in the index has moved up overall.",
         "The BSE has become a company."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "This tells you that the index's selected group has moved up overall."
     },
     {
       "type": "quiz",
@@ -76,7 +79,8 @@
         "Only if the company is owned by the government.",
         "Only when its share price is below ₹10."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "A company can have its shares listed on both the NSE and the BSE."
     },
     {
       "type": "quiz",
@@ -87,7 +91,8 @@
         "The company has two different names.",
         "The SENSEX sets the price on both exchanges."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "The two exchanges run separate trading systems, so the prices and number of buy or sell orders may differ slightly at a particular moment."
     }
   ],
   "previousLesson": "l12",

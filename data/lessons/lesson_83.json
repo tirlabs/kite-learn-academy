@@ -47,7 +47,8 @@
         "Predicting a share's closing price",
         "Calculating company revenue"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Position sizing means deciding how much money to invest in one stock or other investment."
     },
     {
       "type": "quiz",
@@ -58,7 +59,8 @@
         "20%",
         "50%"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "That is a 2% fall in the original ₹5,00,000 portfolio, assuming the other investments do not change."
     },
     {
       "type": "quiz",
@@ -69,7 +71,8 @@
         "₹10,000",
         "₹20,000"
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "If you invest ₹50,000 and that share falls by 20%, the holding loses ₹10,000."
     },
     {
       "type": "quiz",
@@ -80,7 +83,8 @@
         "It removes market risk",
         "It guarantees an exit price"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Position sizing means deciding how much money to invest in one stock or other investment."
     },
     {
       "type": "quiz",
@@ -91,7 +95,8 @@
         "A friend's investment amount",
         "The share's previous high"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "The appropriate size depends on your total portfolio, financial goals, time horizon, confidence in your research and ability to handle a loss."
     }
   ],
   "previousLesson": "l82",

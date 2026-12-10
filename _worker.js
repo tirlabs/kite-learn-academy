@@ -111,6 +111,22 @@ async function handleApiRequest(request, env) {
     return getStudentProgress(request, env);
   }
 
+  if (url.pathname === "/api/feedback/rating" && request.method === "GET") {
+    return getStudentRating(request, env);
+  }
+
+  if (url.pathname === "/api/feedback/prompt" && request.method === "GET") {
+    return getStudentFeedbackPromptState(request, env);
+  }
+
+  if (url.pathname === "/api/feedback/prompt" && request.method === "POST") {
+    return recordStudentFeedbackPrompt(request, env);
+  }
+
+  if (url.pathname === "/api/feedback/rating" && request.method === "POST") {
+    return saveStudentRating(request, env);
+  }
+
   if (url.pathname === "/api/progress/lesson" && request.method === "POST") {
     return updateLessonProgress(request, env);
   }
@@ -826,6 +842,104 @@ async function getStudentProgress(request, env) {
   }
 }
 
+
+// Feedback prompt history: one prompt per learning milestone, stored per account.
+async function getStudentFeedbackPromptState(request, env) {
+  try {
+    const auth = await requireVerifiedStudent(request, env);
+    if (auth.error) return auth.error;
+    const [rating, rows] = await Promise.all([
+      env.DB.prepare("SELECT 1 AS present FROM student_feedback WHERE user_id = ? LIMIT 1").bind(auth.user.user_id).first(),
+      env.DB.prepare("SELECT milestone FROM student_feedback_prompts WHERE user_id = ? ORDER BY milestone").bind(auth.user.user_id).all()
+    ]);
+    return jsonResponse({
+      ok: true,
+      hasRating: !!rating,
+      promptedMilestones: (rows.results || []).map(row => Number(row.milestone))
+    });
+  } catch (error) {
+    console.error("Get feedback prompt state error:", error);
+    return jsonResponse({ error: "Unable to load feedback prompt state." }, 500);
+  }
+}
+
+async function recordStudentFeedbackPrompt(request, env) {
+  if (!isSameOriginRequest(request)) return jsonResponse({ error: "Invalid request origin." }, 403);
+  try {
+    const auth = await requireVerifiedStudent(request, env);
+    if (auth.error) return auth.error;
+    const body = await readJsonBody(request, 1024);
+    const milestone = Number(body.milestone);
+    if (![5, 15, 30, 50, 70, 90].includes(milestone)) {
+      return jsonResponse({ error: "Invalid feedback prompt milestone." }, 400);
+    }
+    const rating = await env.DB.prepare("SELECT 1 AS present FROM student_feedback WHERE user_id = ? LIMIT 1").bind(auth.user.user_id).first();
+    if (rating) return jsonResponse({ ok: true, skipped: true });
+    const completed = await env.DB.prepare("SELECT COUNT(*) AS total FROM lesson_progress WHERE user_id = ? AND status = 'completed'").bind(auth.user.user_id).first();
+    if (Number(completed?.total || 0) < milestone) return jsonResponse({ error: "Learning milestone has not been reached." }, 409);
+    const promptedAt = new Date().toISOString();
+    for (const reachedMilestone of [5, 15, 30, 50, 70, 90].filter(value => value <= milestone)) {
+      await env.DB.prepare(`
+        INSERT OR IGNORE INTO student_feedback_prompts (user_id, milestone, prompted_at)
+        VALUES (?, ?, ?)
+      `).bind(auth.user.user_id, reachedMilestone, promptedAt).run();
+    }
+    return jsonResponse({ ok: true });
+  } catch (error) {
+    console.error("Record feedback prompt error:", error);
+    return jsonResponse({ error: "Unable to record feedback prompt." }, 500);
+  }
+}
+
+// Student experience rating: one editable rating per learner.
+async function getStudentRating(request, env) {
+  try {
+    const auth = await requireVerifiedStudent(request, env);
+    if (auth.error) return auth.error;
+    const rating = await env.DB.prepare(`
+      SELECT rating, comment, created_at, updated_at
+      FROM student_feedback
+      WHERE user_id = ?
+      LIMIT 1
+    `).bind(auth.user.user_id).first();
+    return jsonResponse({ ok: true, rating: rating || null });
+  } catch (error) {
+    console.error("Get student rating error:", error);
+    return jsonResponse({ error: "Unable to load your feedback." }, 500);
+  }
+}
+
+async function saveStudentRating(request, env) {
+  if (!isSameOriginRequest(request)) {
+    return jsonResponse({ error: "Invalid request origin." }, 403);
+  }
+  try {
+    const auth = await requireVerifiedStudent(request, env);
+    if (auth.error) return auth.error;
+    const body = await readJsonBody(request, 2048);
+    const rating = body.rating;
+    const comment = typeof body.comment === "string" ? body.comment.trim() : "";
+    if (!Number.isInteger(rating) || rating < 1 || rating > 5) {
+      return jsonResponse({ error: "Please choose a rating from 1 to 5 stars." }, 400);
+    }
+    if (comment.length > 500) {
+      return jsonResponse({ error: "Feedback must be 500 characters or fewer." }, 400);
+    }
+    const now = new Date().toISOString();
+    await env.DB.prepare(`
+      INSERT INTO student_feedback (user_id, rating, comment, created_at, updated_at)
+      VALUES (?, ?, ?, ?, ?)
+      ON CONFLICT(user_id) DO UPDATE SET
+        rating = excluded.rating,
+        comment = excluded.comment,
+        updated_at = excluded.updated_at
+    `).bind(auth.user.user_id, rating, comment || null, now, now).run();
+    return jsonResponse({ ok: true, message: "Thank you. Your feedback has been saved." });
+  } catch (error) {
+    console.error("Save student rating error:", error);
+    return jsonResponse({ error: "Unable to save your feedback. Please try again." }, 500);
+  }
+}
 
 // POST /api/progress/lesson
 // action: "access" or "complete"

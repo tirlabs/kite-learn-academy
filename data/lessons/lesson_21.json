@@ -43,7 +43,8 @@
         "Control the prices of all shares.",
         "Decide which companies can make a profit."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "A stock broker gives you access to a trading platform where you can search for shares and place buy or sell orders."
     },
     {
       "type": "quiz",
@@ -54,7 +55,8 @@
         "Whether it promises daily returns.",
         "Whether its name is popular."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Also look at how easy it is to use the app, how you can contact customer support and how the broker explains important account and order information."
     },
     {
       "type": "quiz",
@@ -65,7 +67,8 @@
         "To avoid opening a bank account.",
         "To make sure every order is completed."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Read its fee list and understand brokerage, account charges and other costs that may apply."
     },
     {
       "type": "quiz",
@@ -76,7 +79,8 @@
         "No, they are examples; you should compare current services yourself.",
         "No, none of them provide broking services."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "These are examples of brokers or broking platforms available in India, not a ranking or recommendation."
     },
     {
       "type": "quiz",
@@ -87,7 +91,8 @@
         "Choose the one with the simplest logo.",
         "Compare registration, total costs, ease of use and support."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "As a beginner, choose a broker that is properly registered, explains its charges clearly, offers a platform you can understand and provides support when you need it."
     }
   ],
   "previousLesson": "l20",

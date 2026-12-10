@@ -47,7 +47,8 @@
         "What remains after relevant expenses are deducted from revenue.",
         "The total number of customers."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "Profit is what remains after a company subtracts the relevant expenses from its revenue."
     },
     {
       "type": "quiz",
@@ -58,7 +59,8 @@
         "₹1,00,000",
         "₹1,80,000"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "The remaining ₹20,000 is its profit for that month, using this simplified example."
     },
     {
       "type": "quiz",
@@ -69,7 +71,8 @@
         "Only the money received from customers.",
         "The company's total assets."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Net Profit is the amount left after all recognised expenses, including interest and taxes, are accounted for."
     },
     {
       "type": "quiz",
@@ -80,7 +83,8 @@
         "25%",
         "20%"
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "If a company earns ₹20 crore in net profit on ₹100 crore of revenue, its net profit margin is 20%."
     },
     {
       "type": "quiz",
@@ -91,7 +95,8 @@
         "Because profit does not appear in financial statements.",
         "Because cash flow predicts the share price exactly."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "A company can report accounting profit but still face cash-flow difficulties."
     }
   ],
   "previousLesson": "l67",

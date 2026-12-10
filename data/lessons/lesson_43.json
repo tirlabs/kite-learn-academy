@@ -11,6 +11,22 @@
       "value": "A <strong>Line Chart</strong> is one of the simplest ways to view a stock's price movement. It connects a series of price points with a continuous line. In many commonly used stock charts, the line represents the closing price for each selected period."
     },
     {
+      "type": "diagram",
+      "layout": "plot",
+      "title": "A line chart: price across time",
+      "plotType": "Closing price",
+      "values": [
+        100,
+        103,
+        101,
+        106,
+        108,
+        105,
+        111
+      ],
+      "caption": "Fictional closing prices. A line chart commonly connects one selected price for each period."
+    },
+    {
       "type": "story",
       "value": "<strong>Imagine This:</strong> Every evening, you write down the day's temperature. At the end of the month, you mark each reading on a graph and connect the points. The line makes it easy to see whether the temperature generally rose or fell. A stock line chart works in a similar way."
     },
@@ -43,7 +59,8 @@
         "The company's monthly expenses.",
         "The highest prices of every stock in the market."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "The line chart connects those four closing prices."
     },
     {
       "type": "quiz",
@@ -54,7 +71,8 @@
         "That day's closing price.",
         "The number of trades."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "On a daily line chart, the point commonly represents that day's closing price."
     },
     {
       "type": "quiz",
@@ -65,7 +83,8 @@
         "It guarantees accurate predictions.",
         "It displays all four OHLC values."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Use a line chart when you want to see the broad price direction without too much detail."
     },
     {
       "type": "quiz",
@@ -76,7 +95,8 @@
         "It cannot display a price trend.",
         "It usually does not show the full high-low range for each period."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "This simplicity is also their limitation: a basic line chart does not show the full range of prices traded during each period."
     },
     {
       "type": "quiz",
@@ -87,7 +107,8 @@
         "A bar or candlestick chart.",
         "A company organisation chart."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "If you need those details, a bar chart or candlestick chart may be more useful."
     }
   ],
   "previousLesson": "l42",

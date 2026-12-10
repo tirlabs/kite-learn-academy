@@ -3,7 +3,7 @@
   "title": "Mutual Funds",
   "module": " Module 9 - Advanced Investing & Your Journey",
   "order": "Page 92 of 100",
-  "readingTime": 4,
+  "readingTime": 6,
   "difficulty": "Level: Beginner",
   "blocks": [
     {
@@ -39,6 +39,26 @@
       "value": "Mutual fund returns are not guaranteed. Equity funds can fall sharply, and debt funds are not risk-free. Past performance does not assure future results; avoid choosing a fund only because it recently topped a return ranking."
     },
     {
+      "type": "p",
+      "value": "<strong>How to make a mutual fund investment:</strong> Complete the required KYC first and use the official website or app of the asset management company, a recognised mutual fund transaction platform or a registered intermediary. Select the exact scheme, category, plan (Direct or Regular), option (such as Growth or Income Distribution cum Capital Withdrawal), investment amount and payment method. Review the scheme information document, key information memorandum, riskometer, benchmark, expense ratio, exit load and minimum investment before confirming."
+    },
+    {
+      "type": "p",
+      "value": "Direct and Regular are two plans of the same scheme with the same portfolio and fund manager, but their expense ratios differ because the Regular Plan includes distribution costs. Choose based on whether you want to invest directly or use a distributor's services. Do not assume one plan is automatically right for everyone."
+    },
+    {
+      "type": "p",
+      "value": "After investing, check the transaction confirmation and the mutual fund statement or folio. Verify the scheme, plan, option, amount, transaction date, units allotted and NAV applied. To redeem, select the units or amount, check any exit load and applicable cut-off rules, confirm the bank account registered for payout and retain the redemption confirmation. The amount and time taken for payout depend on the scheme, transaction and applicable rules."
+    },
+    {
+      "type": "tip",
+      "value": "A mutual fund is not bought like an ordinary share at a live exchange price. The applicable NAV and transaction date depend on when a valid request and funds are received under the scheme's rules. Check the transaction confirmation rather than assuming the NAV visible when you clicked is the NAV you received."
+    },
+    {
+      "type": "warning",
+      "value": "Use only official or authorised transaction channels. Before confirming, double-check the scheme name, Direct or Regular plan, Growth or distribution option and bank details. A wrong scheme or plan can be difficult to correct after processing."
+    },
+    {
       "type": "quiz",
       "question": "What does a mutual fund do?",
       "choices": [
@@ -47,7 +67,8 @@
         "Keeps all money as cash",
         "Acts as a stock exchange"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "A mutual fund pools money from many investors and invests it in a portfolio of assets such as shares, bonds or money-market instruments."
     },
     {
       "type": "quiz",
@@ -58,7 +79,8 @@
         "The stock exchange index",
         "Brokerage on a trade"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "The value of each unit is called its Net Asset Value (NAV), which broadly reflects the fund's assets minus liabilities divided by the number of units."
     },
     {
       "type": "quiz",
@@ -69,7 +91,8 @@
         "Fixed deposit",
         "Savings account"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Before selecting a fund, understand its category and objective."
     },
     {
       "type": "quiz",
@@ -80,7 +103,8 @@
         "Invest in one company only",
         "Avoid all market risk"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "What matters is the fund's portfolio, objective, performance relative to a suitable benchmark, costs and risks."
     },
     {
       "type": "quiz",
@@ -91,7 +115,8 @@
         "It tells you the fund's age",
         "It determines the stock exchange"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Check its portfolio, benchmark, expense ratio, risk level, consistency across different market conditions and whether it fits your goal and time horizon."
     }
   ],
   "previousLesson": "l91",

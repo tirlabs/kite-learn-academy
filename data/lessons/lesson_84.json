@@ -11,6 +11,15 @@
       "value": "Every investment involves a balance between the amount you could lose and the gain you hope to make. This is commonly described as risk versus reward. Comparing the two helps you decide whether a possible return is worth the uncertainty you must accept."
     },
     {
+      "type": "diagram",
+      "layout": "risk-reward",
+      "title": "Compare planned risk with potential reward",
+      "entry": 100,
+      "stop": 95,
+      "target": 115,
+      "caption": "Fictional long-trade example. The ₹5 planned risk and ₹15 potential reward give a 1:3 ratio before costs. A stop or target is not guaranteed to execute at its exact price."
+    },
+    {
       "type": "story",
       "value": "<strong>Imagine This:</strong> You are offered two delivery jobs. One pays ₹500 for a short, familiar route. The other pays ₹1,000 but involves a much longer journey through uncertain road conditions. The higher payment may look attractive, but you would compare the extra reward with the extra time, cost and risk."
     },
@@ -47,7 +56,8 @@
         "Risk and reward are both zero",
         "A guaranteed 3% return"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "In trading, the risk-reward ratio compares the planned loss with the potential gain."
     },
     {
       "type": "quiz",
@@ -58,7 +68,8 @@
         "₹15",
         "₹20"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Your planned risk is ₹5 per share and your potential reward is ₹15."
     },
     {
       "type": "quiz",
@@ -69,7 +80,8 @@
         "₹15",
         "₹20"
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "Your planned risk is ₹5 per share and your potential reward is ₹15."
     },
     {
       "type": "quiz",
@@ -80,7 +92,8 @@
         "It guarantees the probability of success",
         "It measures only company revenue"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "In trading, the risk-reward ratio compares the planned loss with the potential gain."
     },
     {
       "type": "quiz",
@@ -91,7 +104,8 @@
         "The colour of the chart",
         "The number of social media posts"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "In trading, the risk-reward ratio compares the planned loss with the potential gain."
     }
   ],
   "previousLesson": "l83",

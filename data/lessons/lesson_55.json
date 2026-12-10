@@ -11,6 +11,23 @@
       "value": "Stock prices move up and down every day, which can make a chart look noisy. A <strong>Moving Average</strong> smooths some of these short-term movements and helps you see the broader direction more clearly. It is a calculation based on prices over a selected number of periods."
     },
     {
+      "type": "diagram",
+      "layout": "plot",
+      "title": "A moving average follows the price trend",
+      "plotType": "Price and moving average",
+      "values": [
+        100,
+        104,
+        102,
+        108,
+        106,
+        111,
+        109,
+        115
+      ],
+      "caption": "Fictional price series with a smoothed moving-average line. The average reacts with a delay."
+    },
+    {
       "type": "story",
       "value": "<strong>Imagine This:</strong> Standing on a beach, you see individual waves constantly move up and down. But if you look at the sea from farther away, you can notice its overall movement. A Moving Average works in a similar way by smoothing individual price changes."
     },
@@ -47,7 +64,8 @@
         "To smooth price movements and help observe the trend.",
         "To determine the number of shareholders."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "Investors and traders may compare the current price with a moving average or compare two moving averages with different periods."
     },
     {
       "type": "quiz",
@@ -58,7 +76,8 @@
         "The highest price of the last 20 calendar months.",
         "The number of trades in 20 minutes."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "A Simple Moving Average (SMA) is calculated by adding the closing prices over a selected number of periods and dividing by the number of periods."
     },
     {
       "type": "quiz",
@@ -69,7 +88,8 @@
         "The company changes its share count.",
         "The price is fixed for 20 days."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "The next trading day, the oldest price drops out of the 5-day calculation and the new closing price is included."
     },
     {
       "type": "quiz",
@@ -80,7 +100,8 @@
         "A 20-day average compared with a 200-day average.",
         "A longer-period average, such as a 200-day average."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "A Moving Average smooths some of these short-term movements and helps you see the broader direction more clearly."
     },
     {
       "type": "quiz",
@@ -91,7 +112,8 @@
         "It ignores all historical prices.",
         "It is available only after the market closes for a year."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "However, a moving average is based on past prices, so it is a lagging indicator rather than a tool that knows future prices."
     }
   ],
   "previousLesson": "l54",

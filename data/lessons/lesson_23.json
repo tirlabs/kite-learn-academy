@@ -3,7 +3,7 @@
   "title": "Understanding the Trading App",
   "module": " Module 3 - Buying Your First Stock",
   "order": "Page 23 of 100",
-  "readingTime": "3 mins read",
+  "readingTime": "4 mins read",
   "difficulty": "Level: Beginner",
   "blocks": [
     {
@@ -23,6 +23,38 @@
       "value": "<strong>Holdings</strong> generally shows shares and other investments held in your Demat account for delivery. <strong>Positions</strong> usually shows your current trading positions, such as intraday trades and other open positions. The <strong>Funds</strong> or <strong>Balance</strong> section shows money available for trading and related balances. The exact names and details can vary between brokers."
     },
     {
+      "type": "diagram",
+      "layout": "dashboard",
+      "title": "A simplified view of a trading app",
+      "sections": [
+        {
+          "title": "Watchlist",
+          "description": "Follow shares without buying them."
+        },
+        {
+          "title": "Search",
+          "description": "Find a company or security."
+        },
+        {
+          "title": "Orders",
+          "description": "Check buy/sell instructions and their status."
+        },
+        {
+          "title": "Holdings",
+          "description": "View securities held in your Demat account."
+        },
+        {
+          "title": "Positions",
+          "description": "View current or open trading positions."
+        },
+        {
+          "title": "Funds / Balance",
+          "description": "Review available, used and unsettled money."
+        }
+      ],
+      "caption": "Fictional, brand-neutral learning illustration. Actual screen designs, labels and features differ between brokers."
+    },
+    {
       "type": "example",
       "value": "<strong>For example:</strong> You add a company's share to your Watchlist to follow its price. You have not bought it yet. Later, you place a buy order. You can check Orders to see whether it has been completed. After the purchase is settled and the shares are credited, you can usually find them under Holdings."
     },
@@ -35,6 +67,22 @@
       "value": "Remember the difference: a Watchlist tracks shares you are interested in, Orders shows instructions you have placed, Holdings shows securities you own, and Positions shows your current market positions. Check the status and details instead of guessing."
     },
     {
+      "type": "p",
+      "value": "The Funds or Balance screen needs careful reading. It may show cash available for new orders, funds used for open orders or obligations, collateral or margin, unsettled credits and amounts that are not yet withdrawable. Brokers use different labels and may show balances differently. Do not treat every number on this screen as cash you can immediately withdraw."
+    },
+    {
+      "type": "example",
+      "value": "<strong>Example:</strong> Your app shows ₹10,000 as available for trading, ₹2,000 blocked for an open order and ₹1,500 as an unsettled credit. The exact way these amounts are displayed depends on the broker. Before placing another order or requesting a withdrawal, open the detailed funds or ledger view and check what each balance means."
+    },
+    {
+      "type": "p",
+      "value": "Learn where your broker displays the brokerage tariff, order and trade history, contract notes, funds ledger, Demat transaction statement and holdings statement. These records help you confirm what happened and what charges were applied. If the app shows a balance you cannot explain, do not assume it is available; check the ledger or contact the broker through its official support channel."
+    },
+    {
+      "type": "warning",
+      "value": "Never add money by transferring it to an employee's personal bank account or a number sent in an unsolicited message. Use only the payment methods shown inside the official broker app or website, and verify the beneficiary before paying."
+    },
+    {
       "type": "quiz",
       "question": "Which section usually lets you follow a share without buying it?",
       "choices": [
@@ -43,7 +91,8 @@
         "Funds",
         "Profile"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "A Watchlist lets you follow selected shares without buying them."
     },
     {
       "type": "quiz",
@@ -54,7 +103,8 @@
         "Profile",
         "Help"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "You can check Orders to see whether it has been completed."
     },
     {
       "type": "quiz",
@@ -65,7 +115,8 @@
         "Holdings",
         "Settings"
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "Holdings generally shows shares and other investments held in your Demat account for delivery."
     },
     {
       "type": "quiz",
@@ -76,7 +127,8 @@
         "Your list of favourite shares.",
         "Money available for trading and related balances."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "The Funds or Balance section shows money available for trading and related balances."
     },
     {
       "type": "quiz",
@@ -87,7 +139,8 @@
         "The broker has guaranteed its price.",
         "The company has opened an account for you."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "For example: You add a company's share to your Watchlist to follow its price."
     }
   ],
   "previousLesson": "l22",

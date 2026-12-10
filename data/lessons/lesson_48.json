@@ -47,7 +47,8 @@
         "When the stock has a high trading volume.",
         "When the stock closes at its 52-week high."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "If the Close is higher than the Open, the candle is called bullish ."
     },
     {
       "type": "quiz",
@@ -58,7 +59,8 @@
         "When the Close is lower than the Open.",
         "When the stock pays a dividend."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "Open ₹520 and Close ₹500 is bearish because the price finished ₹20 lower."
     },
     {
       "type": "quiz",
@@ -69,7 +71,8 @@
         "Neither; it is a weekly candle.",
         "It cannot be classified without the company's profit."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "If the Close is higher than the Open, the candle is called bullish ."
     },
     {
       "type": "quiz",
@@ -80,7 +83,8 @@
         "Whether a stock is cheap or expensive.",
         "Whether the selected period closed above or below its opening price."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "A bullish candle means the price finished above where it started; a bearish candle means it finished below where it started."
     },
     {
       "type": "quiz",
@@ -91,7 +95,8 @@
         "Candles do not show opening or closing prices.",
         "The exchange chooses candle colours randomly."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Even then, a candle is not a guarantee of what comes next."
     }
   ],
   "previousLesson": "l47",

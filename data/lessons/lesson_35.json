@@ -43,7 +43,8 @@
         "The number of people employed by the company.",
         "The future value of the stock."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Trading Volume tells you how many shares were traded during a particular period."
     },
     {
       "type": "quiz",
@@ -54,7 +55,8 @@
         "3,000 shares",
         "4,000 shares"
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "The total volume from these trades is 1,000 + 2,500 + 500 = 4,000 shares."
     },
     {
       "type": "quiz",
@@ -65,7 +67,8 @@
         "The company has no financial risk.",
         "Every trade was profitable."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "High volume means more shares were traded during that period."
     },
     {
       "type": "quiz",
@@ -76,7 +79,8 @@
         "Because volume is always estimated.",
         "Because every completed trade has both a buyer and a seller."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "But volume alone does not tell you whether investors are buying more than they are selling: every completed trade has both a buyer and a seller."
     },
     {
       "type": "quiz",
@@ -87,7 +91,8 @@
         "By ignoring the company's business.",
         "By assuming low volume means the company is loss-making."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Volume is often studied alongside price movement."
     }
   ],
   "previousLesson": "l34",

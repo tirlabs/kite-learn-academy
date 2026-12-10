@@ -43,7 +43,8 @@
         "Whenever a company pays its employees.",
         "Only when the stock exchange closes."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "A stock price may fall when sellers are willing to accept lower prices and buyers are not willing to pay as much as before."
     },
     {
       "type": "quiz",
@@ -54,7 +55,8 @@
         "A stronger business outlook.",
         "A reduction in business uncertainty."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "A company's share price may come under pressure because of falling sales, lower profits, rising costs, debt concerns, management problems, legal issues or a weaker business outlook."
     },
     {
       "type": "quiz",
@@ -65,7 +67,8 @@
         "Investors may revise their expectations and become more willing to sell.",
         "Every investor is required to sell immediately."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "For example: Suppose a company had been expected to make a profit of ₹100 crore but reports a loss instead."
     },
     {
       "type": "quiz",
@@ -76,7 +79,8 @@
         "No, but a price fall is always temporary.",
         "No, the wider market or industry may also be responsible."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "A falling price does not always mean that the company is failing."
     },
     {
       "type": "quiz",
@@ -87,7 +91,8 @@
         "Assume the company will recover tomorrow.",
         "Follow an unverified social media tip."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "When a stock falls, pause and ask: Is the problem specific to the company, the industry or the wider market?"
     }
   ],
   "previousLesson": "l32",

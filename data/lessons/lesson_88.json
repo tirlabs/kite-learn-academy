@@ -11,6 +11,34 @@
       "value": "Investment psychology is the way emotions and mental habits influence financial decisions. Fear, greed, overconfidence and the desire to follow a crowd can affect even people who understand the basics of investing. A sound process helps you notice these reactions before they drive an impulsive decision."
     },
     {
+      "type": "diagram",
+      "layout": "decision",
+      "title": "Pause before acting on a market move",
+      "start": {
+        "title": "A sudden market move",
+        "description": "A share price rises sharply or falls unexpectedly. The same event can trigger different reactions."
+      },
+      "question": "What do you do next?",
+      "options": [
+        {
+          "label": "React emotionally",
+          "title": "Fear, greed or FOMO takes over",
+          "description": "Buy because the price is rising, or sell in panic because it is falling. The decision may be made without checking the facts."
+        },
+        {
+          "label": "Pause and review",
+          "title": "Return to your investment process",
+          "description": "Revisit why you invested, check what has changed in the business and assess the risks before deciding."
+        }
+      ],
+      "finish": [
+        {
+          "title": "The better habit: decide using evidence",
+          "description": "Emotions are normal. Give yourself time to separate the market movement from the facts, then decide whether your investment case still holds."
+        }
+      ]
+    },
+    {
       "type": "story",
       "value": "<strong>Imagine This:</strong> At an amusement park, two people ride the same roller coaster. One enjoys the experience while the other panics at every sudden drop. The ride is the same, but their reactions differ. In the stock market, the same price movement can make one investor stay calm and another sell in fear."
     },
@@ -47,7 +75,8 @@
         "A stock exchange order",
         "A company financial ratio"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "This fear of missing out is often called FOMO."
     },
     {
       "type": "quiz",
@@ -58,7 +87,8 @@
         "Reviewing company results",
         "Setting a risk limit"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Herd behaviour is following what many others are doing without independent analysis."
     },
     {
       "type": "quiz",
@@ -69,7 +99,8 @@
         "Reading an annual report",
         "Setting a monthly SIP"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Anchoring is giving too much importance to a reference price, such as the price you originally paid, even when new information changes the situation."
     },
     {
       "type": "quiz",
@@ -80,7 +111,8 @@
         "Following every trending tip",
         "Buying more whenever prices fall"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Investment psychology is the way emotions and mental habits influence financial decisions."
     },
     {
       "type": "quiz",
@@ -91,7 +123,8 @@
         "Yes, if the share price is below cost",
         "Only beginners should change views"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "If new facts weaken your investment case, review it honestly."
     }
   ],
   "previousLesson": "l87",

@@ -3,7 +3,7 @@
   "title": "Selling Your First Share",
   "module": " Module 3 - Buying Your First Stock",
   "order": "Page 30 of 100",
-  "readingTime": "3 mins read",
+  "readingTime": "6 mins read",
   "difficulty": "Level: Beginner",
   "blocks": [
     {
@@ -35,6 +35,63 @@
       "value": "Before selling, check the correct share, quantity, order type and price. After placing the order, check whether it was completed. Remember that your profit or loss should include the costs of buying and selling."
     },
     {
+      "type": "p",
+      "value": "When you sell delivery shares, your broker or depository must have a valid instruction or authorisation to debit the shares from your Demat account for settlement. The exact workflow depends on your depository, broker and the authorisation you have chosen. Do not assume every investor will see the same TPIN screen."
+    },
+    {
+      "type": "p",
+      "value": "For a CDSL account using e-DIS, the process may ask you to authorise the sale using a depository-generated TPIN and an OTP or other verification step. The TPIN is used on the depository's authentication flow; the broker should not ask you to disclose it to an employee. Other workflows and depository arrangements can differ."
+    },
+    {
+      "type": "p",
+      "value": "A Demat Debit and Pledge Instruction (DDPI) is an optional authorisation that a client may choose to execute for specified purposes, including transfer of securities towards exchange delivery obligations and pledging or re-pledging for margin. It is not compulsory for opening a trading account. Read its scope before agreeing. If you have not given DDPI, you may be asked to authorise individual sale transactions through an available e-DIS or other depository process."
+    },
+    {
+      "type": "example",
+      "value": "<strong>Typical sale sequence:</strong> Select the delivery holding → enter quantity and order details → place the sell order → confirm the order is executed → complete any required depository authorisation → the shares are debited for settlement → proceeds are credited according to the settlement and broker process. The exact order of the app prompts can vary, so follow the official instructions shown for your account."
+    },
+    {
+      "type": "p",
+      "value": "The standard equity cash-market settlement is generally T+1, meaning the next working day after the trade, but holidays and eligible optional T+0 arrangements can affect timing. Sale proceeds shown as trading credit may not be identical to the amount currently available for withdrawal. Check your funds ledger and withdrawal screen for the amount and date available. Brokers may also have specific cut-off times and processes."
+    },
+    {
+      "type": "warning",
+      "value": "If a sale fails because authorisation was not completed, the shares were not available, the holding was pledged or frozen, or the order was rejected, check the exact message and contact your broker or depository through official channels. Never share OTPs, passwords or TPIN with anyone claiming they can complete the sale for you."
+    },
+    {
+      "type": "diagram",
+      "layout": "decision",
+      "title": "Authorising a share sale",
+      "start": {
+        "title": "Place the sell order",
+        "description": "Select shares from your holdings and confirm quantity, order type and price."
+      },
+      "question": "How is the debit authorised?",
+      "options": [
+        {
+          "label": "eDIS / TPIN flow",
+          "title": "Complete the depository authorisation",
+          "description": "Follow the broker’s prompt and complete the required authorisation for the selected shares."
+        },
+        {
+          "label": "DDPI enabled",
+          "title": "Follow the applicable DDPI arrangement",
+          "description": "If DDPI is active for your account, the broker follows the permitted authorisation process."
+        }
+      ],
+      "finish": [
+        {
+          "title": "Securities debit and settlement",
+          "description": "The securities debit and funds settlement follow the applicable process and timeline."
+        },
+        {
+          "title": "Check sale proceeds",
+          "description": "Review the broker ledger and confirm when the balance is available for withdrawal."
+        }
+      ],
+      "caption": "The exact authorisation prompt and timing vary by broker and account setup. TPIN/eDIS and DDPI are not interchangeable names for the same step; follow the broker and depository instructions."
+    },
+    {
       "type": "quiz",
       "question": "How do you usually begin selling shares held for delivery?",
       "choices": [
@@ -43,7 +100,8 @@
         "Contact the company's CEO.",
         "Transfer your password to another investor."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Selling is done by placing a Sell Order through your broker."
     },
     {
       "type": "quiz",
@@ -54,7 +112,8 @@
         "A suitable buyer's order must match your sell order.",
         "SEBI must choose the buyer."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "The order must be matched with a buyer before the sale is completed."
     },
     {
       "type": "quiz",
@@ -65,7 +124,8 @@
         "₹3,200 gain",
         "₹6,850 gain"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "For example: You bought one share for ₹3,200 and later sell it for ₹3,650."
     },
     {
       "type": "quiz",
@@ -76,7 +136,8 @@
         "The broker can choose any amount.",
         "Settlement timing and applicable charges can affect the available amount."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "Brokerage, taxes and other charges may also apply, so the amount you receive can be different from the sale value shown before charges."
     },
     {
       "type": "quiz",
@@ -87,7 +148,8 @@
         "Only the company's logo.",
         "Only the day's highest price."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Before selling, check the correct share, quantity, order type and price."
     }
   ],
   "previousLesson": "l29",

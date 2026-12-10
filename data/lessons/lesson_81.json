@@ -47,7 +47,8 @@
         "A fee paid to a broker",
         "A measure of company profit"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Liquidity risk means you may not be able to sell an investment quickly at a fair price."
     },
     {
       "type": "quiz",
@@ -58,7 +59,8 @@
         "A company declares a dividend",
         "Inflation slows down"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Liquidity risk means you may not be able to sell an investment quickly at a fair price."
     },
     {
       "type": "quiz",
@@ -69,7 +71,8 @@
         "Risk of a stock split",
         "Risk of an IPO allotment"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "A bank fixed deposit usually has more predictable interest and lower day-to-day price movement, but it still has risks such as inflation and limits to deposit protection."
     },
     {
       "type": "quiz",
@@ -80,7 +83,8 @@
         "₹8,000",
         "₹10,000"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "The value may rise to ₹12,000, but it may also fall to ₹8,000 if the company reports poor results or the market weakens."
     },
     {
       "type": "quiz",
@@ -91,7 +95,8 @@
         "Understand the risks and take only what you can afford",
         "Assume past returns will continue"
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "The aim is not to avoid every risk; it is to take only risks you understand and can afford."
     }
   ],
   "previousLesson": "l80",

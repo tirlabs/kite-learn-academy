@@ -11,6 +11,29 @@
       "value": "After a company earns a profit, investors often ask a simple question: how much of that profit is attributable to each equity share? This measure is called <strong>Earnings Per Share (EPS)</strong>. It helps investors understand a company's earnings on a per-share basis."
     },
     {
+      "type": "diagram",
+      "layout": "visual-grid",
+      "title": "How earnings per share is calculated",
+      "records": [
+        {
+          "title": "Profit available to equity shareholders",
+          "question": "₹100 crore",
+          "description": "₹100 crore"
+        },
+        {
+          "title": "Weighted average shares",
+          "question": "10 crore shares",
+          "description": "10 crore shares"
+        },
+        {
+          "title": "EPS",
+          "question": "₹100 crore ÷ 10 crore = ₹10 per share",
+          "description": "₹100 crore ÷ 10 crore = ₹10 per share"
+        }
+      ],
+      "caption": "Fictional numbers for explaining the basic EPS calculation. Actual EPS calculations may require adjustments."
+    },
+    {
       "type": "story",
       "value": "<strong>Imagine This:</strong> A pizza is shared among four friends. Each person gets two slices. If the same pizza is shared among eight friends, each gets only one slice. The total pizza has not changed; the number of people sharing it has. EPS works in a similar way by relating a company's earnings to its shares."
     },
@@ -47,7 +70,8 @@
         "The market price of one share.",
         "The dividend paid on every share."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "This measure is called Earnings Per Share (EPS) ."
     },
     {
       "type": "quiz",
@@ -58,7 +82,8 @@
         "₹10",
         "₹360"
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "A commonly used basic EPS calculation is: Profit attributable to equity shareholders ÷ Weighted average number of equity shares ."
     },
     {
       "type": "quiz",
@@ -69,7 +94,8 @@
         "Because it includes only promoter shares.",
         "Because it measures the share price."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "A commonly used basic EPS calculation is: Profit attributable to equity shareholders ÷ Weighted average number of equity shares ."
     },
     {
       "type": "quiz",
@@ -80,7 +106,8 @@
         "The market capitalisation.",
         "Earnings attributable to equity shareholders."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "A commonly used basic EPS calculation is: Profit attributable to equity shareholders ÷ Weighted average number of equity shares ."
     },
     {
       "type": "quiz",
@@ -91,7 +118,8 @@
         "EPS always falls when revenue rises.",
         "EPS guarantees future profits."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "EPS is one useful measure, not a complete picture of the company."
     }
   ],
   "previousLesson": "l70",

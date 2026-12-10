@@ -43,7 +43,8 @@
         "To show the company's employee attendance.",
         "To replace a company's financial statements."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "The line, bars or candles on the chart show how the stock's price changed during each selected period."
     },
     {
       "type": "quiz",
@@ -54,7 +55,8 @@
         "Time.",
         "Dividend payments."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "The line, bars or candles on the chart show how the stock's price changed during each selected period."
     },
     {
       "type": "quiz",
@@ -65,7 +67,8 @@
         "It guarantees that the stock will rise.",
         "It explains every reason behind a price change."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Start by asking three simple questions when you open a chart: What period am I looking at?"
     },
     {
       "type": "quiz",
@@ -76,7 +79,8 @@
         "That the price could never fall.",
         "How the price moved between ₹100 and ₹120."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "A chart can show the path between those prices."
     },
     {
       "type": "quiz",
@@ -87,7 +91,8 @@
         "They show only profitable trading days.",
         "They replace the need to understand a company."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Looking at one price tells you what a share is worth at that moment, but it does not show how the price reached that point."
     }
   ],
   "previousLesson": "l40",

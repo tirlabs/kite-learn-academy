@@ -47,7 +47,8 @@
         "The number of people holding the stock.",
         "The dividend paid each quarter."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "A trend describes the general direction in which a stock's price has been moving over a period of time."
     },
     {
       "type": "quiz",
@@ -58,7 +59,8 @@
         "Higher highs and higher lows.",
         "A stock that does not trade."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "One way to recognise an uptrend is to look for a sequence of higher highs and higher lows."
     },
     {
       "type": "quiz",
@@ -69,7 +71,8 @@
         "Downtrend.",
         "No trading activity."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "A Sideways Trend occurs when the price moves within a relatively similar range without a clear upward or downward direction."
     },
     {
       "type": "quiz",
@@ -80,7 +83,8 @@
         "Higher lows and higher highs.",
         "Lower highs and lower lows."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "In a downtrend, the pattern is generally lower highs and lower lows."
     },
     {
       "type": "quiz",
@@ -91,7 +95,8 @@
         "The latest price is always the trend.",
         "Charts cannot show price direction."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "One of the first things investors and traders look at on a stock chart is its trend ."
     }
   ],
   "previousLesson": "l50",

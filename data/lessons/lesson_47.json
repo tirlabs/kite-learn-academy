@@ -11,6 +11,29 @@
       "value": "A stock chart can show price movement over different periods. These selected periods are called <strong>timeframes</strong>. The timeframe determines how much time is represented by each point, bar or candlestick on the chart."
     },
     {
+      "type": "diagram",
+      "layout": "visual-grid",
+      "title": "The same market viewed through different timeframes",
+      "records": [
+        {
+          "title": "5-minute candle",
+          "question": "Represents price movement during one five-minute period.",
+          "description": "Represents price movement during one five-minute period."
+        },
+        {
+          "title": "Daily candle",
+          "question": "Represents the selected trading day.",
+          "description": "Represents the selected trading day."
+        },
+        {
+          "title": "Weekly candle",
+          "question": "Represents the selected trading week.",
+          "description": "Represents the selected trading week."
+        }
+      ],
+      "caption": "Illustrative timeframe comparison. Each candle summarises its own period."
+    },
+    {
       "type": "story",
       "value": "<strong>Imagine This:</strong> You can look at your week through a daily diary, your month through a calendar or your year through a photo album. Each view gives you a different level of detail. Stock charts work in the same way: a short timeframe shows smaller periods, while a longer timeframe gives a broader view."
     },
@@ -43,7 +66,8 @@
         "The company's age.",
         "The number of shareholders."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "The timeframe determines how much time is represented by each point, bar or candlestick on the chart."
     },
     {
       "type": "quiz",
@@ -54,7 +78,8 @@
         "Five minutes of trading.",
         "Five company announcements."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "On a 5-minute chart, each candle represents five minutes of trading."
     },
     {
       "type": "quiz",
@@ -65,7 +90,8 @@
         "Exactly 365 candles.",
         "Only one candle."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "For example: A daily chart may show 20 candles for roughly 20 trading sessions."
     },
     {
       "type": "quiz",
@@ -76,7 +102,8 @@
         "To identify the next day's exact price.",
         "To observe broader price movement over weeks, months or years."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "Longer timeframes help you observe wider trends over weeks, months or years."
     },
     {
       "type": "quiz",
@@ -87,7 +114,8 @@
         "A daily candle means you must trade daily.",
         "All timeframes show identical detail."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Neither is automatically better; the useful timeframe depends on the question you are trying to answer and the length of time you plan to hold an investment."
     }
   ],
   "previousLesson": "l46",

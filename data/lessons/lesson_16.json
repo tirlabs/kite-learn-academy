@@ -43,7 +43,8 @@
         "Household bills.",
         "A company's daily sales records."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "A Demat account is the account used to hold shares and other securities in electronic form."
     },
     {
       "type": "quiz",
@@ -54,7 +55,8 @@
         "Dematerialised",
         "Domestic market"
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "Demat is short for dematerialised ."
     },
     {
       "type": "quiz",
@@ -65,7 +67,8 @@
         "It runs the company whose shares you buy.",
         "It guarantees investment returns."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Investors access their Demat accounts through a Depository Participant (DP) , which acts as the link between the investor and the depository."
     },
     {
       "type": "quiz",
@@ -76,7 +79,8 @@
         "A Demat account is used only to pay electricity bills.",
         "A bank account stores company shares."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Your Demat account holds securities."
     },
     {
       "type": "quiz",
@@ -87,7 +91,8 @@
         "To your Demat account.",
         "To the company's bank account."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "Think of a Demat account as the place where your electronic shares are held."
     }
   ],
   "previousLesson": "l15",

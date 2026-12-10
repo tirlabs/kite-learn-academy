@@ -43,7 +43,8 @@
         "To hold your house documents.",
         "To guarantee a share price."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "A Demat account holds your shares, but you need another account to place buy and sell orders."
     },
     {
       "type": "quiz",
@@ -54,7 +55,8 @@
         "Demat Account",
         "Email account"
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "When the trade is completed and settled, the shares are credited to your Demat Account."
     },
     {
       "type": "quiz",
@@ -65,7 +67,8 @@
         "Stock exchange account",
         "Company account"
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Your bank account is used to add or receive money for transactions and other payments."
     },
     {
       "type": "quiz",
@@ -76,7 +79,8 @@
         "All three accounts do exactly the same job.",
         "Demat places orders and guarantees profits."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Remember the three jobs: Trading Account = placing orders; Demat Account = holding securities; Bank Account = holding money."
     },
     {
       "type": "quiz",
@@ -87,7 +91,8 @@
         "Trading Account",
         "Company account"
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "When you open your broker's app and tap Buy or Sell, you are using your Trading Account."
     }
   ],
   "previousLesson": "l16",

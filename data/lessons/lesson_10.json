@@ -43,7 +43,8 @@
         "A guaranteed dividend.",
         "A job in the company."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "A share represents a small unit of ownership in a company."
     },
     {
       "type": "quiz",
@@ -54,7 +55,8 @@
         "10%",
         "20%"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Let's work it out: A company has 1,000 equal shares."
     },
     {
       "type": "quiz",
@@ -65,7 +67,8 @@
         "A loan given by a shareholder to a bank.",
         "A guaranteed payment made every month."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "The company may also pay you a dividend , which is a part of its profits distributed to shareholders, if the company declares one."
     },
     {
       "type": "quiz",
@@ -76,7 +79,8 @@
         "It becomes 50%.",
         "It can never change."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "If the company later issues more shares and you do not buy any, your percentage may become smaller because the total number of shares has increased."
     },
     {
       "type": "quiz",
@@ -87,7 +91,8 @@
         "You own an interest in the company and have the rights attached to your shares.",
         "The company must always pay you a dividend."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "Your share gives you the ownership rights attached to that share, not direct ownership of each item the company has."
     }
   ],
   "previousLesson": "data/lessons/lesson_9.json",

@@ -11,6 +11,29 @@
       "value": "Every company owns resources that can provide future value and also has obligations it must meet. The resources are called <strong>Assets</strong>, while the obligations are called <strong>Liabilities</strong>. Both are shown on the company's balance sheet and help investors understand its financial position."
     },
     {
+      "type": "diagram",
+      "layout": "visual-grid",
+      "title": "A simplified balance-sheet structure",
+      "records": [
+        {
+          "title": "Assets",
+          "question": "Resources the company controls, such as cash, inventory, equipment and amounts receivable.",
+          "description": "Resources the company controls, such as cash, inventory, equipment and amounts receivable."
+        },
+        {
+          "title": "Liabilities",
+          "question": "Amounts the company owes, such as loans and supplier payments.",
+          "description": "Amounts the company owes, such as loans and supplier payments."
+        },
+        {
+          "title": "Shareholders’ equity",
+          "question": "The residual interest after liabilities are deducted from assets. Assets = Liabilities + Equity.",
+          "description": "The residual interest after liabilities are deducted from assets. Assets = Liabilities + Equity."
+        }
+      ],
+      "caption": "Simplified conceptual structure; actual balance sheets contain detailed classifications."
+    },
+    {
       "type": "story",
       "value": "<strong>Imagine This:</strong> Suppose you own a house worth ₹80 lakh and have ₹10 lakh in savings. These are your assets. If you still owe ₹20 lakh on a home loan, that loan is your liability. Looking at both gives a clearer picture than looking only at what you own."
     },
@@ -47,7 +70,8 @@
         "The company's yearly sales.",
         "The number of its shareholders."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "Every company owns resources that can provide future value and also has obligations it must meet."
     },
     {
       "type": "quiz",
@@ -58,7 +82,8 @@
         "A bank loan the company must repay.",
         "Inventory held for sale."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "Liabilities can include bank loans, bonds, unpaid supplier bills, employee obligations and other amounts the company must pay."
     },
     {
       "type": "quiz",
@@ -69,7 +94,8 @@
         "Assets = Revenue − Tax.",
         "Profit = Assets + Debt."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "The basic accounting equation is: Assets = Liabilities + Shareholders' Equity ."
     },
     {
       "type": "quiz",
@@ -80,7 +106,8 @@
         "A loan due to be repaid after ten years.",
         "Inventory expected to be sold in the normal operating cycle."
       ],
-      "correctAnswer": 3
+      "correctAnswer": 3,
+      "explanation": "Current Assets are expected to be realised, sold or used within the normal operating cycle or generally within 12 months."
     },
     {
       "type": "quiz",
@@ -91,7 +118,8 @@
         "Because liabilities are always bad.",
         "To predict the exact dividend."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "The resources are called Assets , while the obligations are called Liabilities ."
     }
   ],
   "previousLesson": "l68",

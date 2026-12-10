@@ -39,7 +39,8 @@
         "Everyone receiving a higher salary.",
         "The price of every share falling."
       ],
-      "correctAnswer": 0
+      "correctAnswer": 0,
+      "explanation": "This general rise in the prices of goods and services is called inflation ."
     },
     {
       "type": "quiz",
@@ -50,7 +51,8 @@
         "10%",
         "15%"
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Look at the numbers: Imagine a basket of everyday items costs ₹1,000 this year and ₹1,050 next year."
     },
     {
       "type": "quiz",
@@ -61,7 +63,8 @@
         "It decreases.",
         "It becomes unlimited."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "When prices rise, the purchasing power of money falls."
     },
     {
       "type": "quiz",
@@ -72,7 +75,8 @@
         "All prices have returned to their old levels.",
         "Money has stopped working."
       ],
-      "correctAnswer": 1
+      "correctAnswer": 1,
+      "explanation": "Lower inflation means prices are rising more slowly; it does not mean prices are falling."
     },
     {
       "type": "quiz",
@@ -83,7 +87,8 @@
         "It falls by about 2%.",
         "It doubles."
       ],
-      "correctAnswer": 2
+      "correctAnswer": 2,
+      "explanation": "When prices rise, the purchasing power of money falls."
     }
   ],
   "previousLesson": "data/lessons/lesson_3.json",
