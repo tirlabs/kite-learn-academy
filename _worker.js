@@ -6,10 +6,6 @@ const PASSWORD_HASH_VERSION = "pbkdf2-sha256";
 const encoder = new TextEncoder();
 
 export default {
-  async scheduled(controller, env, ctx) {
-    ctx.waitUntil(runEngagementEmailJob(env));
-  },
-
   async fetch(request, env) {
     try {
       const url = new URL(request.url);

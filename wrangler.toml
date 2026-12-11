@@ -14,8 +14,3 @@ preview_database_id = "DB"
 binding = "DB"
 database_name = "kitelearn-db"
 database_id = "ccd384b8-45e8-454b-a88b-d9ef9cff16cc"
-[triggers]
-crons = ["30 3 * * *"]
-
-[env.production.triggers]
-crons = ["30 3 * * *"]
