@@ -6,6 +6,10 @@ const PASSWORD_HASH_VERSION = "pbkdf2-sha256";
 const encoder = new TextEncoder();
 
 export default {
+  async scheduled(controller, env, ctx) {
+    ctx.waitUntil(runEngagementEmailJob(env));
+  },
+
   async fetch(request, env) {
     try {
       const url = new URL(request.url);
@@ -129,6 +133,16 @@ async function handleApiRequest(request, env) {
 
   if (url.pathname === "/api/progress/lesson" && request.method === "POST") {
     return updateLessonProgress(request, env);
+  }
+
+  if (url.pathname === "/api/email-preferences" && request.method === "GET") {
+    return getEmailPreferences(request, env);
+  }
+  if (url.pathname === "/api/email-preferences" && request.method === "POST") {
+    return updateEmailPreferences(request, env);
+  }
+  if (url.pathname === "/api/email/unsubscribe" && request.method === "POST") {
+    return unsubscribeFromLearningEmails(request, env);
   }
 
   // Admin APIs: every request is independently authenticated and authorized.
@@ -1772,6 +1786,7 @@ async function registerStudent(request, env) {
     ? body.password
     : "";
   const adultConfirmed = body.adultConfirmed === true;
+  const learningEmails = body.learningEmails === true;
 
   if (!adultConfirmed) {
     return jsonResponse({ error: "KiteLearn is intended for adults aged 18 or older." }, 400);
@@ -1811,7 +1826,6 @@ async function registerStudent(request, env) {
 
   const passwordHash = await hashPassword(password);
   const verificationTokenHash = await hashToken(verificationToken);
-
   const expiresAt = new Date(
     Date.now() + 24 * 60 * 60 * 1000
   ).toISOString();
@@ -1822,10 +1836,12 @@ async function registerStudent(request, env) {
       env.DB.prepare(`
                 INSERT INTO users (
                     id, name, email, email_normalized, password_hash,
-                    adult_confirmed_at, terms_version, privacy_version
+                    adult_confirmed_at, terms_version, privacy_version,
+                    email_learning_opt_in, email_learning_opt_in_at
                 )
-                VALUES (?, ?, ?, ?, ?, ?, ?, ?)
-            `).bind(userId, name, email, email, passwordHash, adultConfirmedAt, "2026-11-20", "2026-11-20"),
+                VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+            `).bind(userId, name, email, email, passwordHash, adultConfirmedAt, "2026-11-20", "2026-12-11",
+              learningEmails ? 1 : 0, learningEmails ? adultConfirmedAt : null),
 
       env.DB.prepare(`
                 INSERT INTO auth_tokens (
@@ -1842,7 +1858,8 @@ async function registerStudent(request, env) {
       env.DB.prepare(`
                 INSERT INTO user_preferences (user_id)
                 VALUES (?)
-            `).bind(userId)
+            `).bind(userId),
+
     ]);
   } catch (error) {
     console.error("Registration database error:", error);
@@ -2358,5 +2375,284 @@ async function resetStudentPassword(request, env) {
   } catch (error) {
     console.error("Reset password error:", error);
     return jsonResponse({ error: "Unable to reset your password. Please try again." }, 500);
+  }
+}
+
+
+// ============================================================
+// LEARNER EMAIL ENGAGEMENT
+// ============================================================
+
+const ENGAGEMENT_DAILY_LIMIT = 20; // Reserve the rest of Resend's 100/day allowance for auth and operational mail.
+const ENGAGEMENT_MIN_GAP_DAYS = 7;
+const ENGAGEMENT_FROM = "KiteLearn <accounts@mail.kitelearn.in>";
+
+async function getEmailPreferences(request, env) {
+  const auth = await requireVerifiedStudent(request, env);
+  if (auth.error) return auth.error;
+  try {
+    const row = await env.DB.prepare(`
+      SELECT email_learning_opt_in, email_learning_opt_in_at
+      FROM users WHERE id = ? LIMIT 1
+    `).bind(auth.user.user_id).first();
+    return jsonResponse({
+      ok: true,
+      learningEmails: row?.email_learning_opt_in === 1,
+      consentUpdatedAt: row?.email_learning_opt_in_at || null
+    });
+  } catch (error) {
+    console.error("Get email preferences error:", error);
+    return jsonResponse({ error: "Unable to load email preferences." }, 500);
+  }
+}
+
+async function updateEmailPreferences(request, env) {
+  if (!isSameOriginRequest(request)) return jsonResponse({ error: "Invalid request origin." }, 403);
+  const auth = await requireVerifiedStudent(request, env);
+  if (auth.error) return auth.error;
+  let body;
+  try { body = await readJsonBody(request, 1024); }
+  catch { return jsonResponse({ error: "Invalid request body." }, 400); }
+  if (typeof body.learningEmails !== "boolean") {
+    return jsonResponse({ error: "Choose whether to receive learning emails." }, 400);
+  }
+  try {
+    const userId = auth.user.user_id;
+    const now = new Date().toISOString();
+    if (body.learningEmails) {
+      await env.DB.prepare(`UPDATE users SET email_learning_opt_in = 1, email_learning_opt_in_at = ?, updated_at = ? WHERE id = ?`)
+        .bind(now, now, userId).run();
+    } else {
+      await env.DB.batch([
+        env.DB.prepare(`UPDATE users SET email_learning_opt_in = 0, email_learning_opt_in_at = ?, updated_at = ? WHERE id = ?`)
+          .bind(now, now, userId),
+        env.DB.prepare(`DELETE FROM email_unsubscribe_tokens WHERE user_id = ?`).bind(userId)
+      ]);
+    }
+    return jsonResponse({ ok: true, learningEmails: body.learningEmails });
+  } catch (error) {
+    console.error("Update email preferences error:", error);
+    return jsonResponse({ error: "Unable to update email preferences." }, 500);
+  }
+}
+
+async function unsubscribeFromLearningEmails(request, env) {
+  if (!isSameOriginRequest(request)) return jsonResponse({ error: "Invalid request origin." }, 403);
+  let body;
+  try { body = await readJsonBody(request, 1024); }
+  catch { return jsonResponse({ error: "Invalid request body." }, 400); }
+  const token = typeof body.token === "string" ? body.token : "";
+  if (!/^[A-Za-z0-9_-]{20,200}$/.test(token)) {
+    return jsonResponse({ error: "This unsubscribe link is invalid or expired." }, 400);
+  }
+  try {
+    const tokenHash = await hashToken(token);
+    const row = await env.DB.prepare(`
+      SELECT user_id FROM email_unsubscribe_tokens WHERE token_hash = ? LIMIT 1
+    `).bind(tokenHash).first();
+    if (!row) return jsonResponse({ error: "This unsubscribe link is invalid or has already been used." }, 400);
+    const now = new Date().toISOString();
+    await env.DB.batch([
+      env.DB.prepare(`UPDATE users SET email_learning_opt_in = 0, email_learning_opt_in_at = ?, updated_at = ? WHERE id = ?`)
+        .bind(now, now, row.user_id),
+      env.DB.prepare(`DELETE FROM email_unsubscribe_tokens WHERE user_id = ?`).bind(row.user_id)
+    ]);
+    return jsonResponse({ ok: true, message: "You have been unsubscribed from KiteLearn learning emails." });
+  } catch (error) {
+    console.error("Unsubscribe error:", error);
+    return jsonResponse({ error: "Unable to process your unsubscribe request." }, 500);
+  }
+}
+
+function getIsoWeekKey(date) {
+  const d = new Date(Date.UTC(date.getUTCFullYear(), date.getUTCMonth(), date.getUTCDate()));
+  const day = d.getUTCDay() || 7;
+  d.setUTCDate(d.getUTCDate() + 4 - day);
+  const yearStart = new Date(Date.UTC(d.getUTCFullYear(), 0, 1));
+  const week = Math.ceil((((d - yearStart) / 86400000) + 1) / 7);
+  return `${d.getUTCFullYear()}-${String(week).padStart(2, "0")}`;
+}
+
+function getLearningInsight(date) {
+  const insights = [
+    {
+      subject: "KiteLearn concept: What owning a share really means",
+      title: "A share is a small piece of ownership",
+      body: "When you buy a share, you own a small part of that company. Your return is not guaranteed: the value can rise or fall as the business and market conditions change.",
+      takeaway: "Before considering a share, understand the business behind it—not just its price.",
+      lesson: "What is a Share?",
+      lessonPath: "/?lesson=l10"
+    },
+    {
+      subject: "KiteLearn concept: Market orders and limit orders",
+      title: "The price you see is not always the price you get",
+      body: "A market order prioritises execution at the best available prices. A limit order sets the maximum price you are willing to pay when buying, or the minimum you are willing to accept when selling. A limit order may not execute.",
+      takeaway: "Know the difference between controlling execution and controlling price.",
+      lesson: "Market Order and Limit Order",
+      lessonPath: "/?lesson=l25"
+    },
+    {
+      subject: "KiteLearn concept: Why diversification matters",
+      title: "Avoid putting all your eggs in one basket",
+      body: "Diversification means spreading investments across different assets or businesses. It can reduce the impact of one holding performing poorly, but it cannot eliminate market risk or guarantee a profit.",
+      takeaway: "Diversification manages concentration risk; it does not remove risk.",
+      lesson: "Diversification",
+      lessonPath: "/?lesson=l82"
+    },
+    {
+      subject: "KiteLearn concept: Understand volatility",
+      title: "Volatility describes how much prices move",
+      body: "A volatile share can experience larger or more frequent price changes. Volatility describes movement; it does not by itself tell you whether an investment is good or bad.",
+      takeaway: "Understand the risk you are taking before deciding whether it suits your goals.",
+      lesson: "Volatility",
+      lessonPath: "/?lesson=l40"
+    }
+  ];
+  const weekNumber = Math.floor(date.getTime() / (7 * 86400000));
+  return insights[((weekNumber % insights.length) + insights.length) % insights.length];
+}
+
+function buildEngagementEmail(user, type, insight, unsubscribeUrl, appBaseUrl) {
+  const safeName = escapeHtml((user.name || "learner").split(/\s+/)[0]);
+  const safeTitle = escapeHtml(insight.title);
+  const safeBody = escapeHtml(insight.body);
+  const safeTakeaway = escapeHtml(insight.takeaway);
+  const safeLesson = escapeHtml(insight.lesson);
+  const lessonUrl = new URL(insight.lessonPath, appBaseUrl).toString();
+  let subject = insight.subject;
+  let intro = `<p>Hello ${safeName},</p><p>Here is one useful idea from your KiteLearn learning path.</p>`;
+  if (type.startsWith("return-")) {
+    const days = type === "return-7d" ? "about a week" : type === "return-14d" ? "a couple of weeks" : "some time";
+    subject = type === "return-7d"
+      ? "Your KiteLearn learning journey is ready when you are"
+      : type === "return-14d"
+        ? "A small step can restart your learning"
+        : "Your KiteLearn learning path is still here";
+    intro = `<p>Hello ${safeName},</p><p>It has been ${days} since your last learning activity. There is no pressure to rush—your progress is saved, and you can continue whenever it suits you.</p>`;
+  }
+  const html = `
+    <div style="font-family:Arial,sans-serif;max-width:600px;margin:auto;padding:24px;color:#14213D;line-height:1.6">
+      <div style="font-size:13px;font-weight:bold;letter-spacing:.08em;color:#2563EB">KITELEARN</div>
+      ${intro}
+      <div style="background:#F4F7FC;border-radius:12px;padding:20px;margin:24px 0">
+        <div style="font-size:12px;color:#52627A;text-transform:uppercase;letter-spacing:.06em">A concept worth knowing</div>
+        <h2 style="margin:8px 0 12px;font-size:22px">${safeTitle}</h2>
+        <p style="margin:0">${safeBody}</p>
+        <p style="margin:16px 0 0"><strong>Remember:</strong> ${safeTakeaway}</p>
+      </div>
+      <p>Continue with: <a href="${lessonUrl}" style="color:#2563EB">${safeLesson}</a></p>
+      <p style="margin-top:28px">Learn at your own pace,<br><strong>Team KiteLearn</strong></p>
+      <hr style="border:0;border-top:1px solid #E5E7EB;margin:28px 0">
+      <p style="font-size:12px;color:#64748B">KiteLearn — A Personal Tutor for the Stock Market. Educational information only; not investment advice.</p>
+      <p style="font-size:12px;color:#64748B">You are receiving this because you opted in to KiteLearn learning emails. <a href="${unsubscribeUrl}" style="color:#64748B">Unsubscribe</a>.</p>
+    </div>`;
+  return { subject, html };
+}
+
+async function sendEngagementEmail(env, user, type, insight, now) {
+  const appBase = new URL(env.APP_BASE_URL);
+  const unsubscribeToken = generateSecureToken();
+  const unsubscribeHash = await hashToken(unsubscribeToken);
+  // Keep a distinct hash for each sent email so unsubscribe links in older messages remain valid.
+  await env.DB.prepare(`
+    INSERT INTO email_unsubscribe_tokens (token_hash, user_id, updated_at)
+    VALUES (?, ?, ?)
+  `).bind(unsubscribeHash, user.id, now.toISOString()).run();
+  const unsubscribeUrl = new URL("/email-preferences.html", appBase);
+  unsubscribeUrl.searchParams.set("token", unsubscribeToken);
+  const content = buildEngagementEmail(user, type, insight, unsubscribeUrl.toString(), appBase);
+  try {
+    const response = await fetch("https://api.resend.com/emails", {
+      method: "POST",
+      headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, "Content-Type": "application/json" },
+      body: JSON.stringify({
+        from: ENGAGEMENT_FROM,
+        to: [user.email],
+        subject: content.subject,
+        html: content.html
+      })
+    });
+    const result = await response.json().catch(() => ({}));
+    return { ok: response.ok, status: response.status, id: result.id || null };
+  } catch (error) {
+    console.error("Engagement email delivery failed:", error);
+    return { ok: false, status: 0 };
+  }
+}
+
+async function runEngagementEmailJob(env) {
+  if (!env.DB || !env.RESEND_API_KEY || !env.APP_BASE_URL) {
+    console.error("Engagement email job skipped: missing DB, RESEND_API_KEY or APP_BASE_URL.");
+    return;
+  }
+  const now = new Date();
+  const todayStart = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate())).toISOString();
+  const dailySent = await env.DB.prepare(`
+    SELECT COUNT(*) AS total FROM email_notification_log WHERE sent_at >= ?
+  `).bind(todayStart).first();
+  let remaining = Math.max(0, ENGAGEMENT_DAILY_LIMIT - Number(dailySent?.total || 0));
+  if (!remaining) return;
+
+  const users = await env.DB.prepare(`
+    SELECT u.id, u.name, u.email, u.created_at,
+      COALESCE((SELECT MAX(lp.last_accessed_at) FROM lesson_progress lp WHERE lp.user_id = u.id), '') AS last_lesson_at,
+      COALESCE((SELECT MAX(qa.attempted_at) FROM quiz_attempts qa WHERE qa.user_id = u.id), '') AS last_quiz_at,
+      (SELECT lp.lesson_id FROM lesson_progress lp WHERE lp.user_id = u.id ORDER BY lp.last_accessed_at DESC LIMIT 1) AS last_lesson_id,
+      (SELECT COUNT(*) FROM lesson_progress lp WHERE lp.user_id = u.id AND lp.status = 'completed') AS lessons_completed
+    FROM users u
+    WHERE u.status = 'active' AND u.role = 'student'
+      AND u.email_verified = 1 AND u.email_learning_opt_in = 1
+    ORDER BY u.created_at ASC
+    LIMIT 500
+  `).all();
+  const rows = users.results || [];
+  const weekKey = getIsoWeekKey(now);
+  const insight = getLearningInsight(now);
+  const appBase = new URL(env.APP_BASE_URL);
+  const lessonCatalog = await env.ASSETS.fetch(new Request(new URL("/data/curriculum.json", appBase)));
+  let lessonTitleById = {};
+  if (lessonCatalog.ok) {
+    const modules = await lessonCatalog.json();
+    for (const module of modules) for (const lesson of (module.lessons || [])) lessonTitleById[lesson.id] = lesson.title;
+  }
+
+  for (const user of rows) {
+    if (remaining <= 0) break;
+    const activity = [user.last_lesson_at, user.last_quiz_at].filter(Boolean).sort().pop() || user.created_at;
+    const inactiveDays = Math.floor((now.getTime() - new Date(activity).getTime()) / 86400000);
+    const lastSent = await env.DB.prepare(`
+      SELECT sent_at FROM email_notification_log WHERE user_id = ? ORDER BY sent_at DESC LIMIT 1
+    `).bind(user.id).first();
+    if (lastSent?.sent_at && now.getTime() - new Date(lastSent.sent_at).getTime() < ENGAGEMENT_MIN_GAP_DAYS * 86400000) continue;
+
+    let notificationKey = "";
+    let type = "";
+    if (inactiveDays >= 30) { type = "return-30d"; notificationKey = `${type}`; }
+    else if (inactiveDays >= 14) { type = "return-14d"; notificationKey = `${type}`; }
+    else if (inactiveDays >= 8) { type = "return-7d"; notificationKey = `${type}`; }
+    else if (inactiveDays <= 7 && (user.last_lesson_at || user.last_quiz_at)) {
+      type = "weekly-insight";
+      notificationKey = `weekly-insight-${weekKey}`;
+    } else continue;
+
+    const alreadySent = await env.DB.prepare(`
+      SELECT 1 AS present FROM email_notification_log WHERE user_id = ? AND notification_key = ? LIMIT 1
+    `).bind(user.id, notificationKey).first();
+    if (alreadySent) continue;
+
+    let selectedInsight = insight;
+    if (user.last_lesson_id && lessonTitleById[user.last_lesson_id] && type.startsWith("return-")) {
+      selectedInsight = { ...insight, lesson: lessonTitleById[user.last_lesson_id], lessonPath: "/?lesson=" + encodeURIComponent(user.last_lesson_id) };
+    }
+    const sent = await sendEngagementEmail(env, user, type, selectedInsight, now);
+    if (!sent.ok) {
+      if (!sent.skipped) console.error("Engagement email not sent for user", user.id, sent.status);
+      continue;
+    }
+    await env.DB.prepare(`
+      INSERT OR IGNORE INTO email_notification_log (id, user_id, notification_key, notification_type, sent_at, resend_id)
+      VALUES (?, ?, ?, ?, ?, ?)
+    `).bind(crypto.randomUUID(), user.id, notificationKey, type, now.toISOString(), sent.id).run();
+    remaining--;
   }
 }

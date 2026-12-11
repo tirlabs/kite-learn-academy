@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Email preferences | KiteLearn</title>
+  <style>
+    :root{font-family:Arial,sans-serif;color:#14213d;background:#f6f8fc}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px}
+    main{width:min(100%,560px);background:#fff;border:1px solid #e5eaf2;border-radius:16px;padding:32px;box-shadow:0 12px 36px #14213d0d}
+    .brand{font-size:13px;font-weight:700;letter-spacing:.1em;color:#2563eb}
+    h1{font-size:25px;margin:12px 0}
+    p{line-height:1.6;color:#52627a}
+    label{display:flex;gap:12px;align-items:flex-start;margin:24px 0;line-height:1.5}
+    input{width:18px;height:18px;flex:none;margin-top:2px}
+    button{border:0;border-radius:8px;background:#2563eb;color:#fff;padding:12px 18px;font-weight:600;cursor:pointer}
+    button:disabled{opacity:.55;cursor:wait}
+    a{color:#2563eb}
+    #status{margin-top:18px;min-height:24px}
+    .hidden{display:none}
+  </style>
+</head>
+<body>
+<main>
+  <div class="brand">KITELEARN</div>
+  <h1>Email preferences</h1>
+  <p>Choose whether KiteLearn may send you occasional educational emails containing useful stock-market concepts and learning guidance. These are separate from essential account emails.</p>
+  <section id="unsubscribe-panel" class="hidden">
+    <p id="unsubscribe-copy">Use the button below to stop receiving KiteLearn learning emails.</p>
+    <button id="unsubscribe-button" type="button">Unsubscribe from learning emails</button>
+  </section>
+  <section id="settings-panel" class="hidden">
+    <label><input type="checkbox" id="learning-emails">
+      <span>I'd like to receive occasional KiteLearn learning emails. I can unsubscribe at any time.</span>
+    </label>
+    <button id="save-button" type="button">Save preferences</button>
+  </section>
+  <p id="status" role="status" aria-live="polite">Loading your preferences…</p>
+  <p><a href="/?auth=login">Sign in to manage preferences</a> · <a href="/">Return to KiteLearn</a></p>
+</main>
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const params = new URLSearchParams(location.search);
+  const token = params.get("token");
+  const status = $("status");
+  const setStatus = message => { status.textContent = message; };
+  async function post(path, body) {
+    const response = await fetch(path, {
+      method: "POST", credentials: "same-origin",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(body)
+    });
+    const data = await response.json().catch(() => ({}));
+    if (!response.ok || !data.ok) throw new Error(data.error || "Unable to save your preference.");
+    return data;
+  }
+  if (token) {
+    $("unsubscribe-panel").classList.remove("hidden");
+    setStatus("Confirm that you want to unsubscribe.");
+    $("unsubscribe-button").addEventListener("click", async () => {
+      const button = $("unsubscribe-button");
+      button.disabled = true;
+      try {
+        const result = await post("/api/email/unsubscribe", { token });
+        $("unsubscribe-panel").classList.add("hidden");
+        setStatus(result.message || "You have been unsubscribed.");
+        history.replaceState({}, "", location.pathname);
+      } catch (error) {
+        setStatus(error.message);
+        button.disabled = false;
+      }
+    });
+    return;
+  }
+  fetch("/api/email-preferences", { credentials: "same-origin" })
+    .then(async response => {
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok || !data.ok) throw new Error("Please sign in to manage your learning email preferences.");
+      $("learning-emails").checked = data.learningEmails === true;
+      $("settings-panel").classList.remove("hidden");
+      setStatus("Your current preference is loaded.");
+    })
+    .catch(error => setStatus(error.message));
+  $("save-button").addEventListener("click", async () => {
+    const button = $("save-button");
+    button.disabled = true;
+    try {
+      const result = await post("/api/email-preferences", { learningEmails: $("learning-emails").checked });
+      setStatus(result.learningEmails ? "Your learning email preference has been enabled." : "Your learning email preference has been disabled.");
+    } catch (error) { setStatus(error.message); }
+    finally { button.disabled = false; }
+  });
+})();
+</script>
+</body>
+</html>
