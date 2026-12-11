@@ -1374,6 +1374,48 @@ function constantTimeStringEqual(a, b) {
   return difference === 0;
 }
 
+function buildKiteLearnEmail({ title, greeting, paragraphs = [], actionLabel, actionUrl, note, footerNote }) {
+  const asText = value => String(value ?? "");
+  const safe = value => escapeHtml(asText(value));
+  const plainTitle = asText(title);
+  const plainGreeting = asText(greeting || "Hello,");
+  const plainParagraphs = paragraphs.map(asText);
+  const plainNote = note ? asText(note) : "";
+  const plainFooterNote = footerNote ? asText(footerNote) : "";
+
+  const body = plainParagraphs
+    .map(text => `<p style="margin:0 0 16px;color:#334155;font-size:15px;line-height:1.7">${safe(text)}</p>`)
+    .join("");
+  const action = actionLabel && actionUrl
+    ? `<p style="margin:28px 0"><a href="${safe(actionUrl)}" style="display:inline-block;background:#2563EB;color:#FFFFFF;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:8px">${safe(actionLabel)}</a></p>`
+    : "";
+  const noteHtml = plainNote
+    ? `<p style="margin:18px 0;color:#475569;font-size:14px;line-height:1.6">${safe(plainNote)}</p>`
+    : "";
+  const footer = plainFooterNote
+    ? `<p style="font-size:12px;color:#64748B;line-height:1.6">${safe(plainFooterNote)}</p>`
+    : "";
+  const html = `<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body style="margin:0;background:#F4F7FB;font-family:Arial,Helvetica,sans-serif;color:#14213D"><div style="max-width:600px;margin:0 auto;padding:28px 16px"><div style="background:#FFFFFF;border:1px solid #E5EAF2;border-radius:14px;overflow:hidden"><div style="padding:24px 28px;border-bottom:1px solid #E5EAF2"><div style="font-size:18px;font-weight:700;letter-spacing:1.5px;color:#2563EB">KITELEARN</div><div style="margin-top:5px;font-size:12px;color:#64748B">A Personal Tutor for the Stock Market</div></div><div style="padding:28px"><h1 style="margin:0 0 22px;font-size:23px;line-height:1.3;color:#14213D">${safe(plainTitle)}</h1><p style="margin:0 0 16px;color:#334155;font-size:15px;line-height:1.7">${safe(plainGreeting)}</p>${body}${action}${noteHtml}<p style="margin:28px 0 0;color:#334155;font-size:15px;line-height:1.6">Learn at your own pace,<br><strong>Team KiteLearn</strong></p></div></div><div style="padding:18px 12px;text-align:center;color:#64748B;font-size:12px;line-height:1.6">KiteLearn - A Personal Tutor for the Stock Market.${footer}</div></div></body></html>`;
+  const text = [
+    "KITELEARN",
+    "A Personal Tutor for the Stock Market",
+    "",
+    plainTitle,
+    "",
+    plainGreeting,
+    ...plainParagraphs,
+    actionLabel && actionUrl ? `${asText(actionLabel)}: ${asText(actionUrl)}` : "",
+    plainNote,
+    "",
+    "Learn at your own pace,",
+    "Team KiteLearn",
+    "",
+    "KiteLearn - A Personal Tutor for the Stock Market.",
+    plainFooterNote
+  ].filter(Boolean).join("\n\n");
+  return { html, text };
+}
+
 async function deliverAdminInvitation(env, email, token) {
   if (!env.RESEND_API_KEY || !env.APP_BASE_URL) {
     throw new Error("Admin invitation email is not configured.");
@@ -1394,7 +1436,14 @@ async function deliverAdminInvitation(env, email, token) {
       from: "KiteLearn <accounts@mail.kitelearn.in>",
       to: [email],
       subject: "Your KiteLearn administrator invitation",
-      html: `<div style="font-family:Arial,sans-serif;max-width:560px;margin:auto;color:#14213D"><h2>KiteLearn administrator access</h2><p>You have been invited to administer KiteLearn.</p><p style="margin:28px 0"><a href="${invitationUrl.toString()}" style="background:#2563EB;color:#fff;padding:13px 22px;text-decoration:none;border-radius:7px;display:inline-block">Set up administrator account</a></p><p>This invitation expires in 24 hours and can only be used once.</p><p>If you were not expecting this invitation, you can ignore this email.</p><hr><p style="font-size:12px;color:#666">KiteLearn - A Personal Tutor for the Stock Market</p></div>`
+      ...buildKiteLearnEmail({
+        title: "KiteLearn administrator access",
+        greeting: "You have been invited to administer KiteLearn.",
+        paragraphs: ["Use the secure link below to set up your administrator account."],
+        actionLabel: "Set up administrator account",
+        actionUrl: invitationUrl.toString(),
+        note: "This invitation expires in 24 hours and can only be used once. If you were not expecting this invitation, you can ignore this email."
+      })
     })
   });
   if (!response.ok) throw new Error(`Invitation email delivery failed (${response.status}).`);
@@ -1956,23 +2005,14 @@ async function sendVerificationEmail(
           from: "KiteLearn <accounts@mail.kitelearn.in>",
           to: [email],
           subject: "Verify your KiteLearn account",
-          html: `
-                        <div style="font-family:Arial,sans-serif;max-width:560px;margin:auto;color:#14213D">
-                            <h2>Welcome to KiteLearn, ${escapeHtml(name)}!</h2>
-                            <p>You're one step away from starting your stock market learning journey.</p>
-                            <p>Please verify your email address:</p>
-                            <p style="margin:28px 0">
-                                <a href="${verificationUrl}"
-                                   style="background:#2563EB;color:#fff;padding:13px 22px;text-decoration:none;border-radius:7px;display:inline-block">
-                                   Verify Email Address
-                                </a>
-                            </p>
-                            <p>This link expires in 24 hours and can only be used once.</p>
-                            <p>If you didn't create this account, you can ignore this email.</p>
-                            <hr>
-                            <p style="font-size:12px;color:#666">KiteLearn - A Personal Tutor for the Stock Market</p>
-                        </div>
-                    `
+          ...buildKiteLearnEmail({
+            title: `Welcome to KiteLearn, ${name}!`,
+            greeting: "You are one step away from starting your stock market learning journey.",
+            paragraphs: ["Please verify your email address to activate your account."],
+            actionLabel: "Verify email address",
+            actionUrl: verificationUrl,
+            note: "This link expires in 24 hours and can only be used once. If you did not create this account, you can ignore this email."
+          })
         })
       }
     );
@@ -2299,7 +2339,14 @@ async function sendPasswordResetEmail(apiKey, email, name, resetUrl) {
         from: "KiteLearn <accounts@mail.kitelearn.in>",
         to: [email],
         subject: "Reset your KiteLearn password",
-        html: `<div style="font-family:Arial,sans-serif;max-width:560px;margin:auto;color:#14213D"><h2>Password reset</h2><p>Hello ${escapeHtml(name)},</p><p>We received a request to reset your KiteLearn password.</p><p style="margin:28px 0"><a href="${resetUrl}" style="background:#2563EB;color:#fff;padding:13px 22px;text-decoration:none;border-radius:7px;display:inline-block">Reset Password</a></p><p>This link expires in one hour and can only be used once. If you did not request this, ignore this email.</p><hr><p style="font-size:12px;color:#666">KiteLearn - A Personal Tutor for the Stock Market</p></div>`
+        ...buildKiteLearnEmail({
+          title: "Password reset",
+          greeting: `Hello ${name},`,
+          paragraphs: ["We received a request to reset your KiteLearn password."],
+          actionLabel: "Reset password",
+          actionUrl: resetUrl,
+          note: "This link expires in one hour and can only be used once. If you did not request this, you can ignore this email."
+        })
       })
     });
     return { ok: response.ok, status: response.status };
@@ -2509,40 +2556,23 @@ function getLearningInsight(date) {
 }
 
 function buildEngagementEmail(user, type, insight, unsubscribeUrl, appBaseUrl) {
-  const safeName = escapeHtml((user.name || "learner").split(/\s+/)[0]);
-  const safeTitle = escapeHtml(insight.title);
-  const safeBody = escapeHtml(insight.body);
-  const safeTakeaway = escapeHtml(insight.takeaway);
-  const safeLesson = escapeHtml(insight.lesson);
+  const firstName = String((user.name || "learner").split(/\s+/)[0]);
+  const safe = value => escapeHtml(String(value ?? ""));
+  const safeTitle = safe(insight.title);
+  const safeBody = safe(insight.body);
+  const safeTakeaway = safe(insight.takeaway);
+  const safeLesson = safe(insight.lesson);
   const lessonUrl = new URL(insight.lessonPath, appBaseUrl).toString();
   let subject = insight.subject;
-  let intro = `<p>Hello ${safeName},</p><p>Here is one useful idea from your KiteLearn learning path.</p>`;
+  let intro = `Hello ${firstName}, here is one useful idea from your KiteLearn learning path.`;
   if (type.startsWith("return-")) {
     const days = type === "return-7d" ? "about a week" : type === "return-14d" ? "a couple of weeks" : "some time";
-    subject = type === "return-7d"
-      ? "Your KiteLearn learning journey is ready when you are"
-      : type === "return-14d"
-        ? "A small step can restart your learning"
-        : "Your KiteLearn learning path is still here";
-    intro = `<p>Hello ${safeName},</p><p>It has been ${days} since your last learning activity. There is no pressure to rush—your progress is saved, and you can continue whenever it suits you.</p>`;
+    subject = type === "return-7d" ? "Your KiteLearn learning journey is ready when you are" : type === "return-14d" ? "A small step can restart your learning" : "Your KiteLearn learning path is still here";
+    intro = `Hello ${firstName}, it has been ${days} since your last learning activity. There is no pressure to rush - your progress is saved, and you can continue whenever it suits you.`;
   }
-  const html = `
-    <div style="font-family:Arial,sans-serif;max-width:600px;margin:auto;padding:24px;color:#14213D;line-height:1.6">
-      <div style="font-size:13px;font-weight:bold;letter-spacing:.08em;color:#2563EB">KITELEARN</div>
-      ${intro}
-      <div style="background:#F4F7FC;border-radius:12px;padding:20px;margin:24px 0">
-        <div style="font-size:12px;color:#52627A;text-transform:uppercase;letter-spacing:.06em">A concept worth knowing</div>
-        <h2 style="margin:8px 0 12px;font-size:22px">${safeTitle}</h2>
-        <p style="margin:0">${safeBody}</p>
-        <p style="margin:16px 0 0"><strong>Remember:</strong> ${safeTakeaway}</p>
-      </div>
-      <p>Continue with: <a href="${lessonUrl}" style="color:#2563EB">${safeLesson}</a></p>
-      <p style="margin-top:28px">Learn at your own pace,<br><strong>Team KiteLearn</strong></p>
-      <hr style="border:0;border-top:1px solid #E5E7EB;margin:28px 0">
-      <p style="font-size:12px;color:#64748B">KiteLearn — A Personal Tutor for the Stock Market. Educational information only; not investment advice.</p>
-      <p style="font-size:12px;color:#64748B">You are receiving this because you opted in to KiteLearn learning emails. <a href="${unsubscribeUrl}" style="color:#64748B">Unsubscribe</a>.</p>
-    </div>`;
-  return { subject, html };
+  const html = `<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body style="margin:0;background:#F4F7FB;font-family:Arial,Helvetica,sans-serif;color:#14213D"><div style="max-width:600px;margin:0 auto;padding:28px 16px"><div style="background:#FFFFFF;border:1px solid #E5EAF2;border-radius:14px;overflow:hidden"><div style="padding:24px 28px;border-bottom:1px solid #E5EAF2"><div style="font-size:18px;font-weight:700;letter-spacing:1.5px;color:#2563EB">KITELEARN</div><div style="margin-top:5px;font-size:12px;color:#64748B">A Personal Tutor for the Stock Market</div></div><div style="padding:28px"><p style="margin:0 0 22px;color:#334155;font-size:15px;line-height:1.7">${safe(intro)}</p><div style="background:#F1F5FB;border-radius:12px;padding:22px;margin:20px 0"><div style="font-size:11px;font-weight:700;color:#52627A;text-transform:uppercase;letter-spacing:1px">A concept worth knowing</div><h1 style="margin:10px 0 12px;font-size:22px;line-height:1.35">${safeTitle}</h1><p style="margin:0;color:#334155;font-size:15px;line-height:1.7">${safeBody}</p><p style="margin:16px 0 0;color:#14213D;font-size:14px;line-height:1.6"><strong>Remember:</strong> ${safeTakeaway}</p></div><p style="margin:24px 0"><a href="${safe(lessonUrl)}" style="display:inline-block;background:#2563EB;color:#FFFFFF;text-decoration:none;font-weight:600;padding:13px 20px;border-radius:8px">Continue learning: ${safeLesson}</a></p><p style="margin:28px 0 0;color:#334155;font-size:15px;line-height:1.6">Learn at your own pace,<br><strong>Team KiteLearn</strong></p></div></div><div style="padding:18px 12px;text-align:center;color:#64748B;font-size:12px;line-height:1.7">KiteLearn - A Personal Tutor for the Stock Market.<br>Educational information only; not investment advice.<br>You are receiving this because you opted in to KiteLearn learning emails. <a href="${safe(unsubscribeUrl)}" style="color:#475569">Unsubscribe</a>.</div></div></body></html>`;
+  const text = `KITELEARN\nA Personal Tutor for the Stock Market\n\n${intro}\n\n${insight.title}\n${insight.body}\n\nRemember: ${insight.takeaway}\n\nContinue learning: ${insight.lesson}\n${lessonUrl}\n\nLearn at your own pace,\nTeam KiteLearn\n\nEducational information only; not investment advice.\nYou are receiving this because you opted in to KiteLearn learning emails.\nUnsubscribe: ${unsubscribeUrl}`;
+  return { subject, html, text };
 }
 
 async function sendEngagementEmail(env, user, type, insight, now) {
@@ -2565,7 +2595,8 @@ async function sendEngagementEmail(env, user, type, insight, now) {
         from: ENGAGEMENT_FROM,
         to: [user.email],
         subject: content.subject,
-        html: content.html
+        html: content.html,
+        text: content.text
       })
     });
     const result = await response.json().catch(() => ({}));
