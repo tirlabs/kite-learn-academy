@@ -73,6 +73,7 @@
             if (granted) {
                 loadGoogleAnalytics();
                 this.trackReturnVisit();
+                document.dispatchEvent(new CustomEvent("kitelearn:analytics-consent-granted"));
             }
             const banner = document.getElementById("kitelearn-analytics-consent");
             if (banner) banner.hidden = true;
@@ -117,11 +118,42 @@
         window.fbq("track", "PageView");
     }
 
-    const banner = document.getElementById("kitelearn-analytics-consent");
-    const accept = document.getElementById("kitelearn-analytics-accept");
-    const reject = document.getElementById("kitelearn-analytics-reject");
-    if (accept) accept.addEventListener("click", () => window.KiteLearnAnalytics.setAnalyticsConsent(true));
-    if (reject) reject.addEventListener("click", () => window.KiteLearnAnalytics.setAnalyticsConsent(false));
-    if (banner && !safeStore.get("kitelearn_analytics_consent")) banner.hidden = false;
+    function ensureConsentBanner() {
+        let banner = document.getElementById("kitelearn-analytics-consent");
+        if (!banner) {
+            const style = document.createElement("style");
+            style.id = "kitelearn-analytics-consent-style";
+            style.textContent = `
+                .kitelearn-consent-banner{position:fixed;z-index:10000;left:50%;bottom:16px;transform:translateX(-50%);width:min(92vw,780px);box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:16px;border:1px solid #e2e8f0;border-radius:14px;background:#fff;color:#111827;box-shadow:0 12px 36px rgba(15,23,42,.18);font:14px/1.45 Arial,sans-serif}
+                .kitelearn-consent-banner[hidden]{display:none!important}.kitelearn-consent-banner p{margin:4px 0 0;color:#475569}.kitelearn-consent-banner a{color:#2563eb}.kitelearn-consent-actions{display:flex;gap:8px;flex-shrink:0}.kitelearn-consent-actions button{border:1px solid #d1d5db;border-radius:8px;padding:9px 13px;background:#fff;color:#111827;font-weight:600;cursor:pointer}.kitelearn-consent-actions button:last-child{background:#111827;border-color:#111827;color:#fff}
+                @media(max-width:620px){.kitelearn-consent-banner{left:12px;right:12px;bottom:12px;transform:none;width:auto;display:block}.kitelearn-consent-actions{margin-top:12px;justify-content:flex-end}}
+            `;
+            document.head.appendChild(style);
+            banner = document.createElement("section");
+            banner.id = "kitelearn-analytics-consent";
+            banner.className = "kitelearn-consent-banner";
+            banner.setAttribute("aria-label", "Analytics preferences");
+            banner.hidden = true;
+            banner.innerHTML = '<div><strong>Help improve KiteLearn?</strong><p>Allow optional Google Analytics to measure visits and learning engagement. Essential sign-in and learning functions work either way. <a href="/privacy.html">Read the Privacy Policy</a>.</p></div><div class="kitelearn-consent-actions"><button type="button" id="kitelearn-analytics-reject">No thanks</button><button type="button" id="kitelearn-analytics-accept">Allow analytics</button></div>';
+            document.body.appendChild(banner);
+        }
+        const accept = document.getElementById("kitelearn-analytics-accept");
+        const reject = document.getElementById("kitelearn-analytics-reject");
+        if (accept && !accept.dataset.analyticsBound) {
+            accept.dataset.analyticsBound = "1";
+            accept.addEventListener("click", () => window.KiteLearnAnalytics.setAnalyticsConsent(true));
+        }
+        if (reject && !reject.dataset.analyticsBound) {
+            reject.dataset.analyticsBound = "1";
+            reject.addEventListener("click", () => window.KiteLearnAnalytics.setAnalyticsConsent(false));
+        }
+        if (!safeStore.get("kitelearn_analytics_consent")) banner.hidden = false;
+    }
+
+    if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", ensureConsentBanner, { once: true });
+    } else {
+        ensureConsentBanner();
+    }
     if (hasAnalyticsConsent()) window.KiteLearnAnalytics.trackReturnVisit();
 })();

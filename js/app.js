@@ -700,9 +700,30 @@ document.addEventListener("DOMContentLoaded", () => {
 
             // Track meaningful learning activity after the lesson content loads.
             window.KiteLearnAnalytics?.track("lesson_start", { lesson_id: assetId });
-            if (!localStorage.getItem("kl_first_lesson_started")) {
+
+            // Record the first lesson only after analytics consent. If the learner
+            // grants consent while this lesson is still open, record it then.
+            const trackFirstLessonStarted = () => {
+                if (localStorage.getItem("kl_first_lesson_started")) return;
+                if (!window.KiteLearnAnalytics?.getAnalyticsConsent()) return;
+
+                window.KiteLearnAnalytics.track("first_lesson_started", { lesson_id: assetId });
                 localStorage.setItem("kl_first_lesson_started", "1");
-                window.KiteLearnAnalytics?.track("first_lesson_started", { lesson_id: assetId });
+                document.removeEventListener(
+                    "kitelearn:analytics-consent-granted",
+                    trackFirstLessonStarted
+                );
+            };
+
+            if (!localStorage.getItem("kl_first_lesson_started")) {
+                if (window.KiteLearnAnalytics?.getAnalyticsConsent()) {
+                    trackFirstLessonStarted();
+                } else {
+                    document.addEventListener(
+                        "kitelearn:analytics-consent-granted",
+                        trackFirstLessonStarted
+                    );
+                }
             }
 
             // Save the student's last accessed lesson

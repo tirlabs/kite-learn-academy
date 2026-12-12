@@ -302,16 +302,22 @@
     <script src="js/auth-pages.js"></script>
 <script>
 (function () {
-  const key = "kitelearn_analytics_consent";
   const status = document.getElementById("privacy-analytics-status");
-  function set(value) {
-    try { localStorage.setItem(key, value); } catch (_) {}
-    if (status) status.textContent = value === "granted" ? " Analytics enabled for future visits." : " Analytics disabled for future visits.";
+  function setConsent(granted) {
+    if (window.KiteLearnAnalytics) {
+      window.KiteLearnAnalytics.setAnalyticsConsent(granted);
+    }
+    if (status) {
+      status.textContent = granted
+        ? " Analytics enabled."
+        : " Analytics disabled.";
+    }
   }
-  document.getElementById("privacy-analytics-enable")?.addEventListener("click", () => set("granted"));
-  document.getElementById("privacy-analytics-disable")?.addEventListener("click", () => set("denied"));
+  document.getElementById("privacy-analytics-enable")?.addEventListener("click", () => setConsent(true));
+  document.getElementById("privacy-analytics-disable")?.addEventListener("click", () => setConsent(false));
 })();
 </script>
+<script src="/js/analytics.js"></script>
 </body>
 
 </html>
