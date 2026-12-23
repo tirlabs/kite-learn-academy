@@ -156,4 +156,10 @@
         ensureConsentBanner();
     }
     if (hasAnalyticsConsent()) window.KiteLearnAnalytics.trackReturnVisit();
+
+    // Load the independent PWA installation helper on all pages using this shared script.
+    const installHelper = document.createElement("script");
+    installHelper.src = "/js/pwa-install.js";
+    installHelper.async = true;
+    document.head.appendChild(installHelper);
 })();

@@ -4826,12 +4826,76 @@ html.dark .quiz-feedback.is-incorrect { color:#fca5a5; }
   .brilliant-navbar .kl-main-nav-link { font-size: 13px; }
 }
 @media (max-width: 560px) {
-  .brilliant-navbar { flex-wrap: wrap; }
-  .brilliant-navbar .nav-left-wrapper { flex: 0 0 auto; }
-  .brilliant-navbar .nav-right { order: 3; flex: 1 1 100%; max-width: 100%; padding: 4px 0 2px; justify-content: flex-start; }
-  .kitelearn-header-logo { width: 158px; }
+  /* Keep the homepage header to one predictable row on phones. */
+  .brilliant-navbar {
+    box-sizing: border-box;
+    height: 68px;
+    min-height: 68px;
+    padding: 0 14px;
+    gap: 8px;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .brilliant-navbar .nav-left-wrapper {
+    flex: 0 1 auto;
+    min-width: 0;
+    gap: 0;
+  }
+  .brilliant-navbar .nav-left {
+    min-width: 0;
+  }
+  .brilliant-navbar .kitelearn-header-logo {
+    display: block;
+    width: clamp(116px, 38vw, 146px);
+    max-width: 100%;
+    height: auto;
+  }
+  .brilliant-navbar .nav-right {
+    order: initial;
+    display: flex;
+    flex: 0 0 auto;
+    width: auto;
+    max-width: none;
+    min-width: 0;
+    padding: 0;
+    margin-left: auto;
+    gap: 6px;
+    justify-content: flex-end;
+    align-items: center;
+    overflow: visible;
+    flex-wrap: nowrap;
+  }
+  .brilliant-navbar #nav-auth-trigger,
+  .brilliant-navbar #nav-signout-trigger,
+  .brilliant-navbar #nav-dashboard-back-btn,
+  .brilliant-navbar #nav-profile-trigger {
+    flex: 0 0 auto;
+    min-height: 36px;
+    padding: 8px 12px;
+    font-size: 12px;
+    white-space: nowrap;
+  }
   .modal-box { padding: 2rem 1.35rem; }
 }
+
+/* The marketing page sits below the fixed navigation, never underneath it. */
+#marketing-canvas.view-panel {
+  box-sizing: border-box;
+  margin-top: 0;
+  padding-top: 64px;
+}
+
+@media (max-width: 560px) {
+  #marketing-canvas.view-panel {
+    padding-top: 68px;
+  }
+  #marketing-canvas .home-hero {
+    margin-top: 0;
+    padding: 18px 20px 0;
+  }
+}
+
 
 
 /* v1.2: align the shared marketing/legal header to the same centered content grid as public learning pages. */
@@ -5526,4 +5590,13 @@ body.learner-reading-mode .sidebar-lessons-li:focus-visible { outline: 3px solid
     /* Keep the lesson header focused; account actions remain available from Dashboard. */
     body.learner-reading-mode #nav-profile-trigger,
     body.learner-reading-mode #nav-signout-trigger { display: none !important; }
+}
+
+
+/* Narrow phones: retain a readable hero without clipping or horizontal overflow. */
+@media (max-width: 360px) {
+  #marketing-canvas .home-hero { padding-left: 16px; padding-right: 16px; }
+  #marketing-canvas .hero-title { font-size: clamp(34px, 10.5vw, 40px); line-height: 1.06; letter-spacing: -1.2px; overflow-wrap: normal; }
+  #marketing-canvas .hero-description { font-size: 16px; line-height: 1.5; }
+  #marketing-canvas .hero-button { padding: 13px 20px; font-size: 16px; }
 }
